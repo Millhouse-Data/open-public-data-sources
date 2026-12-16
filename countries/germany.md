@@ -1,0 +1,68 @@
+# Germany — Open Public Data Sources
+
+[← Back to Catalog](../README.md) · [Live API Status](https://millhousedata.com/api-status/) · [All Badges](../BADGES.md)
+
+| Observatory | Schedule | Live Badge | Tracker |
+|---|---|---|---|
+| [Amtliche Wetterwarnungen Deutschland (DWD)](#wetterwarnungen) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/) | [Live](https://millhousedata.com/wetterwarnungen/) |
+| [Ladesäulen & Ladestationen in Deutschland](#ladesaeulen) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/) | [Live](https://millhousedata.com/ladesaeulen/) |
+| [Pegelstände & Hochwasser in Deutschland](#hochwasser) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json)](https://millhousedata.com/hochwasser/) | [Live](https://millhousedata.com/hochwasser/) |
+
+---
+
+### <a id="wetterwarnungen"></a>Amtliche Wetterwarnungen Deutschland (DWD)
+
+[![Amtliche Wetterwarnungen Deutschland (DWD)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/)
+
+- **Live Tracker:** https://millhousedata.com/wetterwarnungen/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `de` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Deutscher Wetterdienst (DWD)** — [DWD Open Data Wetterwarnungen (CAP)](https://opendata.dwd.de/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip`
+
+**Field Gotcha:** `www.dwd.de` is disallowed by `robots.txt`; pull CAP ZIPs from `opendata.dwd.de`.
+
+### <a id="ladesaeulen"></a>Ladesäulen & Ladestationen in Deutschland
+
+[![Ladesäulen & Ladestationen in Deutschland](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/)
+
+- **Live Tracker:** https://millhousedata.com/ladesaeulen/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Bundesnetzagentur** — [Ladesäulenregister der Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html`
+
+**Field Gotcha:** Apply strict GDPR filtering on `Betreiber`: mask sole proprietors/private individuals and truncate coordinates to 3 decimals.
+
+### <a id="hochwasser"></a>Pegelstände & Hochwasser in Deutschland
+
+[![Pegelstände & Hochwasser in Deutschland](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json)](https://millhousedata.com/hochwasser/)
+
+- **Live Tracker:** https://millhousedata.com/hochwasser/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `de` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)** — [PEGELONLINE (WSV)](https://www.pegelonline.wsv.de/gast/nutzungsbedingungen) (`https://www.govdata.de/dl-de/zero-2-0`)
+- **Deutscher Wetterdienst (DWD)** — [DWD Open Data Wetterwarnungen (CAP)](https://opendata.dwd.de/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)** — [BBK warnung.bund.de (MoWaS / NINA API)](https://warnung.bund.de/) (`https://warnung.bund.de/api31/appdata/gsb/html/DE/website/impressum.html`)
+- **Hochwasserzentralen der Länder (LHP)** — [Länderübergreifendes Hochwasserportal (LHP)](https://www.hochwasserzentralen.de/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations.json?includeTimeseries=true&includeCurrentMeasurement=true&includeCharacteristicValues=true`
+- `https://warnung.bund.de/api31/lhp/mapData.json`
+- `https://warnung.bund.de/api31/mowas/mapData.json`
+- `https://warnung.bund.de/api31/dwd/mapData.json`
+- `https://warnung.bund.de/api31/warnings/{id}.json`
+- `https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip`

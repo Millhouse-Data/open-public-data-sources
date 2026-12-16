@@ -1,0 +1,82 @@
+# Open Public Data Sources (Keyless & Commercial-Safe)
+
+[![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+
+A verified, field-tested directory of **76 official government, transit, weather, safety, education, and scientific open-data feeds** across **16 countries & global scopes** (124 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+
+- **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
+- **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
+- **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
+- **Live Shields.io Status Badges for all 76 trackers:** [`BADGES.md`](BADGES.md)
+
+---
+
+## Browse by Country
+
+| Country / Scope | Code | Trackers |
+|---|---|---:|
+| [United States](countries/united-states.md) | `US` | 16 |
+| [Italy](countries/italy.md) | `IT` | 15 |
+| [France](countries/france.md) | `FR` | 9 |
+| [United Kingdom](countries/united-kingdom.md) | `GB` | 9 |
+| [World & Global](countries/world.md) | `XX` | 7 |
+| [Canada](countries/canada.md) | `CA` | 6 |
+| [Germany](countries/germany.md) | `DE` | 3 |
+| [Australia](countries/australia.md) | `AU` | 2 |
+| [Norway](countries/norway.md) | `NO` | 2 |
+| [Austria](countries/austria.md) | `AT` | 1 |
+| [Finland](countries/finland.md) | `FI` | 1 |
+| [Ireland](countries/ireland.md) | `IE` | 1 |
+| [Netherlands](countries/netherlands.md) | `NL` | 1 |
+| [New Zealand](countries/new-zealand.md) | `NZ` | 1 |
+| [Spain](countries/spain.md) | `ES` | 1 |
+| [Switzerland](countries/switzerland.md) | `CH` | 1 |
+
+## Browse by Topic Hub
+
+| Topic | Trackers | Live Hub |
+|---|---:|---|
+| [Energy & Fuel](topics/energy-fuel.md) | 7 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
+| [Schools & Colleges](topics/schools-colleges.md) | 6 | [Official School Rankings, Exam Scores, Colleges & Salaries](https://millhousedata.com/schools-colleges/) |
+| [Flights, Rail & Strikes](topics/flights-trains-strikes.md) | 20 | [Live Flight Delays, Train Status & Strike Trackers](https://millhousedata.com/flights-trains-strikes/) |
+| [Weather & Earthquakes](topics/weather-earthquakes.md) | 25 | [Live Earthquakes, Weather Warnings, Floods & Snow Trackers](https://millhousedata.com/weather-earthquakes/) |
+| [Recalls & Safety](topics/recalls-safety.md) | 10 | [Product Recalls, Car Safety Defects & Food Hygiene Ratings](https://millhousedata.com/recalls-safety/) |
+| [Space, Sky & Civic](topics/space-sky.md) | 8 | [Rocket Launches, Aurora Forecast, Asteroids & Civic Calendars](https://millhousedata.com/space-sky/) |
+
+---
+
+## Field Notes Highlights
+
+Many official government portals block automated HTTP clients at the CDN/WAF layer (`403` Akamai/Cloudflare) or disallow `/api/` in `robots.txt` while exposing clean bulk files or alternate APIs elsewhere. Highlights documented in [`GOTCHAS.md`](GOTCHAS.md):
+
+- **US NOAA / NWS / USGS:** `api.weather.gov` and `api.waterdata.usgs.gov` are disallowed in `robots.txt`; use `mapservices.weather.noaa.gov`, `api.water.noaa.gov/nwps/v1/gauges`, and `waterservices.usgs.gov/nwis/iv/`.
+- **US FAA & CBP:** `www.faa.gov` and `www.cbp.gov` return `403`; use `nasstatus.faa.gov/api/*` and `bwt.cbp.gov/api/waittimes`.
+- **France Ministries:** `data.education.gouv.fr/api/` and `dgal.opendatasoft.com` are disallowed in `robots.txt`; pull the official datasets via `tabular-api.data.gouv.fr` / Parquet Hydra.
+- **Canada ECCC & Transport Canada:** `api.weather.gc.ca` disallows `/collections/*/items` (use anonymous AMQPS `dd.weather.gc.ca:5671`); `data.tc.gc.ca` returns `500` (use `opendatatc.tc.canada.ca` CSVs).
+- **Rate Limits:** Istat SDMX enforces `5 req/min` per IP; Entur enforces `4 req/min`; Launch Library 2 caps free calls at `15 req/hour`.
+
+---
+
+## Quick-Start Shields.io Badges
+
+All trackers expose a cached Shields.io endpoint (`/badges/<slug>.json`, refreshed every 30 minutes). Full copy-paste gallery in [`BADGES.md`](BADGES.md).
+
+```markdown
+[![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
+```
+
+```markdown
+[![Australia Bushfires Tracker](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json)](https://millhousedata.com/bushfires/)
+```
+```markdown
+[![Australia Transit & Rail Alerts](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-transit-alerts.json)](https://millhousedata.com/australia-transit-alerts/)
+```
+```markdown
+[![Öffi-Störungen & Baustellen Wien](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wien-verkehr.json)](https://millhousedata.com/wien-verkehr/)
+```
+
+---
+
+Maintained by [Millhouse Data](https://millhousedata.com/) · Contact: `contatti@millhousedata.com` · License: [CC BY 4.0](LICENSE)

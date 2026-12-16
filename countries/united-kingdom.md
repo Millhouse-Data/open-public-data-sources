@@ -1,0 +1,185 @@
+# United Kingdom — Open Public Data Sources
+
+[← Back to Catalog](../README.md) · [Live API Status](https://millhousedata.com/api-status/) · [All Badges](../BADGES.md)
+
+| Observatory | Schedule | Live Badge | Tracker |
+|---|---|---|---|
+| [England Flood Warnings & River Levels](#uk-floods) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-floods.json)](https://millhousedata.com/uk-floods/) | [Live](https://millhousedata.com/uk-floods/) |
+| [England Schools: Ofsted & Exam Results](#uk-schools) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-schools.json)](https://millhousedata.com/uk-schools/) | [Live](https://millhousedata.com/uk-schools/) |
+| [England Sewage Spills](#uk-sewage) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-sewage.json)](https://millhousedata.com/uk-sewage/) | [Live](https://millhousedata.com/uk-sewage/) |
+| [Great Britain Electricity Grid & Carbon Intensity](#uk-grid) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-grid.json)](https://millhousedata.com/uk-grid/) | [Live](https://millhousedata.com/uk-grid/) |
+| [London Tube Status](#london-tube) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/london-tube.json)](https://millhousedata.com/london-tube/) | [Live](https://millhousedata.com/london-tube/) |
+| [UK Food Hygiene Ratings](#food-hygiene) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json)](https://millhousedata.com/food-hygiene/) | [Live](https://millhousedata.com/food-hygiene/) |
+| [UK Food Recalls & Alerts](#food-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json)](https://millhousedata.com/food-alerts/) | [Live](https://millhousedata.com/food-alerts/) |
+| [UK MOT Pass Rates & Car Reliability](#uk-mot-pass-rates) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-mot-pass-rates.json)](https://millhousedata.com/uk-mot-pass-rates/) | [Live](https://millhousedata.com/uk-mot-pass-rates/) |
+| [UK Product Safety Alerts & Recalls](#uk-product-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-product-recalls.json)](https://millhousedata.com/uk-product-recalls/) | [Live](https://millhousedata.com/uk-product-recalls/) |
+
+---
+
+### <a id="uk-floods"></a>England Flood Warnings & River Levels
+
+[![England Flood Warnings & River Levels](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-floods.json)](https://millhousedata.com/uk-floods/)
+
+- **Live Tracker:** https://millhousedata.com/uk-floods/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Environment Agency (UK)** — [Environment Agency Real-Time Flood-Monitoring API (Beta)](https://environment.data.gov.uk/flood-monitoring/doc/reference) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://environment.data.gov.uk/flood-monitoring/id/floods`
+- `https://environment.data.gov.uk/flood-monitoring/data/readings?latest`
+- `https://environment.data.gov.uk/flood-monitoring/id/stations?_view=full&_limit=10000`
+
+**Field Gotcha:** Use `_limit=10000` / `20000` for station registries and `/data/readings?latest` for 5,419 readings; covers England only (Wales NRW requires API key).
+
+### <a id="uk-schools"></a>England Schools: Ofsted & Exam Results
+
+[![England Schools: Ofsted & Exam Results](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-schools.json)](https://millhousedata.com/uk-schools/)
+
+- **Live Tracker:** https://millhousedata.com/uk-schools/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [schools-colleges](../topics/schools-colleges.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ofsted** — [Monthly Management Information: Ofsted's School Inspections Outcomes](https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Department for Education (DfE)** — [Department for Education Statistics API v1 (Key Stage 4 & 16-19 Outcomes)](https://api.education.gov.uk/statistics/docs/) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.gov.uk/api/content/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes`
+- `https://api.education.gov.uk/statistics/v1/data-sets/19e39901-a96c-be76-b9c2-6af54ae076d2/csv`
+- `https://api.education.gov.uk/statistics/v1/data-sets/019c2960-81e3-70c2-8d65-72c3718ae4fd/csv`
+
+**Field Gotcha:** GIAS is blocked (`Disallow: /` and `403`); use GOV.UK Content API + Ofsted CSV + DfE Statistics API v1 (decompress gzip magic bytes `\x1f\x8b`).
+
+### <a id="uk-sewage"></a>England Sewage Spills
+
+[![England Sewage Spills](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-sewage.json)](https://millhousedata.com/uk-sewage/)
+
+- **Live Tracker:** https://millhousedata.com/uk-sewage/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Stream / English Water and Sewerage Companies** — [Stream — The National Storm Overflow Hub for England](https://www.streamwaterdata.co.uk/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
+
+**Field Gotcha:** EA Bathing Water API is disallowed in `robots.txt`; use Stream / National Storm Overflow Hub ArcGIS `FeatureServer/0` feeds across English water companies.
+
+### <a id="uk-grid"></a>Great Britain Electricity Grid & Carbon Intensity
+
+[![Great Britain Electricity Grid & Carbon Intensity](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-grid.json)](https://millhousedata.com/uk-grid/)
+
+- **Live Tracker:** https://millhousedata.com/uk-grid/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Great Britain Electricity System Operator** — [Official Carbon Intensity API for Great Britain](https://carbonintensity.org.uk/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.carbonintensity.org.uk/intensity/date`
+- `https://api.carbonintensity.org.uk/generation`
+- `https://api.carbonintensity.org.uk/intensity/factors`
+- `https://api.carbonintensity.org.uk/regional/intensity/{from_iso}/fw48h`
+
+### <a id="london-tube"></a>London Tube Status
+
+[![London Tube Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/london-tube.json)](https://millhousedata.com/london-tube/)
+
+- **Live Tracker:** https://millhousedata.com/london-tube/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Transport for London (TfL)** — [Transport for London Unified API](https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.tfl.gov.uk/Line/Mode/tube,overground,dlr,elizabeth-line/Status?detail=true`
+- `https://api.tfl.gov.uk/Line/{ids}/Status/{da}/to/{a}`
+- `https://api.tfl.gov.uk/StopPoint/Mode/tube,overground,dlr,elizabeth-line/Disruption`
+- `https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service`
+
+### <a id="food-hygiene"></a>UK Food Hygiene Ratings
+
+[![UK Food Hygiene Ratings](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json)](https://millhousedata.com/food-hygiene/)
+
+- **Live Tracker:** https://millhousedata.com/food-hygiene/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Food Standards Agency (UK)** — [FSA Food Hygiene Rating Scheme (FHRS) Open Data](https://ratings.food.gov.uk/open-data) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.ratings.food.gov.uk/Authorities`
+
+### <a id="food-alerts"></a>UK Food Recalls & Alerts
+
+[![UK Food Recalls & Alerts](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json)](https://millhousedata.com/food-alerts/)
+
+- **Live Tracker:** https://millhousedata.com/food-alerts/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Food Standards Agency (UK)** — [Food Standards Agency Food Alerts API](https://data.food.gov.uk/food-alerts/id.json) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.food.gov.uk/food-alerts/id.json`
+- `https://data.food.gov.uk/food-alerts/id/{notation}.json`
+- `https://data.food.gov.uk/food-alerts/ui/reference`
+- `https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`
+
+**Field Gotcha:** `alerts.food.gov.uk` returns `403`; on `data.food.gov.uk/food-alerts/id.json` use `mineq-created=`/`mineq-modified=` (`since=` returns HTTP `400`). Never republish `relatedMedia` PDFs.
+
+### <a id="uk-mot-pass-rates"></a>UK MOT Pass Rates & Car Reliability
+
+[![UK MOT Pass Rates & Car Reliability](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-mot-pass-rates.json)](https://millhousedata.com/uk-mot-pass-rates/)
+
+- **Live Tracker:** https://millhousedata.com/uk-mot-pass-rates/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Driver and Vehicle Standards Agency (DVSA)** — [MOT testing data for Great Britain](https://www.gov.uk/government/statistical-data-sets/mot-testing-data-for-great-britain) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Driver and Vehicle Standards Agency (DVSA)** — [Anonymised MOT tests and results](https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475cc9b2f/anonymised-mot-tests-and-results) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.gov.uk/api/content/government/statistical-data-sets/mot-testing-data-for-great-britain`
+- `https://www.data.gov.uk/api/action/package_show?id=anonymised-mot-tests-and-results`
+
+**Field Gotcha:** DVSA CSV uses backslash escapes (`escapechar='\\'`).
+
+### <a id="uk-product-recalls"></a>UK Product Safety Alerts & Recalls
+
+[![UK Product Safety Alerts & Recalls](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-product-recalls.json)](https://millhousedata.com/uk-product-recalls/)
+
+- **Live Tracker:** https://millhousedata.com/uk-product-recalls/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Office for Product Safety and Standards (Department for Business and Trade, UK)** — [GOV.UK Product Safety Alerts, Reports and Recalls (OPSS)](https://www.gov.uk/product-safety-alerts-reports-recalls) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.gov.uk/api/content/product-safety-alerts-reports-recalls`
+- `https://www.gov.uk/api/search.json`
+- `https://www.gov.uk/product-safety-alerts-reports-recalls.atom`
+- `https://www.gov.uk/api/content{link}`
+- `https://www.gov.uk`
+- `https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`
+
+**Field Gotcha:** Strip Outlook SafeLinks and DBT staff emails/phones from OPSS Atom/Content API payloads; never download third-party `assets.publishing.service.gov.uk` PDFs.

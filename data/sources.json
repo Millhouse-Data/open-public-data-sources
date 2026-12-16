@@ -1,0 +1,2628 @@
+{
+  "name": "Millhouse Data Open Public Data Sources",
+  "repository": "https://github.com/Millhouse-Data/open-public-data-sources",
+  "status_url": "https://millhousedata.com/api-status/",
+  "network_data_url": "https://millhousedata.com/network-data.json",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "counts": {
+    "trackers": 76,
+    "countries": 16,
+    "primary_sources": 124
+  },
+  "trackers": [
+    {
+      "slug": "bushfires",
+      "name": "Australia Bushfires Tracker",
+      "country": "AU",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/bushfires/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json",
+      "badge_endpoint": "https://millhousedata.com/badges/bushfires.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "VicEmergency Events & OSOM GeoJSON Feeds",
+          "editore": "Emergency Management Victoria (State Government of Victoria)",
+          "url": "https://emergency.vic.gov.au/public/events-geojson.json",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Queensland Fire Department Current Bushfire Incidents Feed",
+          "editore": "Queensland Fire Department (State of Queensland)",
+          "url": "https://www.data.qld.gov.au/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "NSW Rural Fire Service Current Incidents & Fire Danger Ratings Feeds",
+          "editore": "NSW Rural Fire Service (State of New South Wales)",
+          "url": "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://emergency.vic.gov.au/public/events-geojson.json",
+        "https://emergency.vic.gov.au/public/osom-geojson.json",
+        "https://publiccontent-gis-psba-qld-gov-au.s3.amazonaws.com/content/Feeds/BushfireCurrentIncidents/bushfireAlert.json",
+        "https://www.rfs.nsw.gov.au/feeds/majorIncidents.json",
+        "https://www.rfs.nsw.gov.au/feeds/fdrToban.xml"
+      ],
+      "field_gotcha": "Filter out `cap.contact` staff emails and structural fires (`Building`/`STRUCTURE`); Queensland `www.fire.qld.gov.au` is behind Incapsula (use the S3 `bushfireAlert.json` feed)."
+    },
+    {
+      "slug": "australia-transit-alerts",
+      "name": "Australia Transit & Rail Alerts",
+      "country": "AU",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/australia-transit-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-transit-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/australia-transit-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Translink Queensland GTFS-Realtime Service Alerts (SEQ & Cairns)",
+          "editore": "State of Queensland (Department of Transport and Main Roads / Translink)",
+          "url": "https://translink.com.au/about-translink/open-data",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Adelaide Metro GTFS-Realtime Service Alerts",
+          "editore": "Government of South Australia (Department for Infrastructure and Transport / Adelaide Metro)",
+          "url": "https://data.sa.gov.au/data/dataset/https-gtfs-adelaidemetro-com-au",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://gtfsrt.api.translink.com.au/api/realtime/SEQ/alerts",
+        "https://gtfsrt.api.translink.com.au/api/realtime/CNS/alerts",
+        "https://gtfsrt.api.translink.com.au/GTFS/SEQ_GTFS.zip",
+        "https://gtfsrt.api.translink.com.au/GTFS/CNS_GTFS.zip",
+        "https://gtfs.adelaidemetro.com.au/v1/realtime/service_alerts",
+        "https://gtfs.adelaidemetro.com.au/v1/static/latest/google_transit.zip"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "wien-verkehr",
+      "name": "Öffi-Störungen & Baustellen Wien",
+      "country": "AT",
+      "language": "de",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/wien-verkehr/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wien-verkehr.json",
+      "badge_endpoint": "https://millhousedata.com/badges/wien-verkehr.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Wiener Linien Echtzeitdaten via Datendrehscheibe Wien",
+          "editore": "Stadt Wien / Wiener Linien",
+          "url": "https://www.data.gv.at/api/hub/repo/datasets/cfba4373-a654-3e0b-80f8-348738169f95",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/deed.de"
+        },
+        {
+          "nome": "Open Data Portal Stadt Wien",
+          "editore": "Stadt Wien",
+          "url": "https://digitales.wien.gv.at/open-data/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/deed.de"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.wienerlinien.at/ogd_realtime/trafficInfoList?name=stoerunglang&name=stoerungkurz&name=aufzugsinfo&name=fahrtreppeninfo",
+        "https://www.wienerlinien.at/ogd_realtime/newsList",
+        "https://data.wien.gv.at/csv/wienerlinien-ogd-linien.csv",
+        "https://data.wien.gv.at/csv/wienerlinien-ogd-haltestellen.csv",
+        "https://data.wien.gv.at/csv/wienerlinien-ogd-steige.csv",
+        "https://digitales.wien.gv.at/open-data/",
+        "https://www.data.gv.at/api/hub/repo/datasets/cfba4373-a654-3e0b-80f8-348738169f95"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "canada-car-recalls",
+      "name": "Canada Car & Vehicle Recalls",
+      "country": "CA",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/canada-car-recalls/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-car-recalls.json",
+      "badge_endpoint": "https://millhousedata.com/badges/canada-car-recalls.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Motor Vehicle Safety Recalls Database (VRDB)",
+          "editore": "Transport Canada",
+          "url": "https://open.canada.ca/data/en/dataset/1ec92326-47ef-4110-b7ca-959fab03f96d",
+          "licenza": "https://open.canada.ca/en/open-government-licence-canada"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv",
+        "https://opendatatc.tc.canada.ca/vrdb_60days_daily.csv",
+        "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/menu.aspx?lang=eng"
+      ],
+      "field_gotcha": "Legacy `data.tc.gc.ca` API returns HTTP `500`; use `opendatatc.tc.canada.ca/vrdb_full_monthly.csv` + `vrdb_60days_daily.csv`."
+    },
+    {
+      "slug": "canada-recalls",
+      "name": "Canada Food & Product Recalls",
+      "country": "CA",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/canada-recalls/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-recalls.json",
+      "badge_endpoint": "https://millhousedata.com/badges/canada-recalls.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Recalls and Safety Alerts Open Data",
+          "editore": "Health Canada & Canadian Food Inspection Agency (CFIA)",
+          "url": "https://open.canada.ca/data/en/dataset/d38de914-c94c-429b-8ab1-8776c31643e3",
+          "licenza": "https://open.canada.ca/en/open-government-licence-canada"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json"
+      ],
+      "field_gotcha": "Filter `HCRSAMOpenData.json` strictly to `CFIA` and `Consumer product safety` (exclude medical devices/drugs and cannabis), and scrub emails/phones."
+    },
+    {
+      "slug": "canada-transit-alerts",
+      "name": "Canada Transit & Subway Alerts",
+      "country": "CA",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/canada-transit-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-transit-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/canada-transit-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "TTC GTFS-Realtime Service Alerts",
+          "editore": "Toronto Transit Commission / City of Toronto Open Data",
+          "url": "https://www.toronto.ca/city-government/data-research-maps/open-data/open-data-licence/",
+          "licenza": "https://www.toronto.ca/city-government/data-research-maps/open-data/open-data-licence/"
+        },
+        {
+          "nome": "Calgary Transit GTFS-RT Service Alerts",
+          "editore": "City of Calgary / Calgary Transit",
+          "url": "https://data.calgary.ca/stories/s/u45n-7awa",
+          "licenza": "https://data.calgary.ca/stories/s/u45n-7awa"
+        },
+        {
+          "nome": "Edmonton Transit Service (ETS) GTFS-RT Service Alerts",
+          "editore": "City of Edmonton / Edmonton Transit Service",
+          "url": "https://data.edmonton.ca/stories/s/Open-Data-Terms-of-Use/msh8-2v7z",
+          "licenza": "https://data.edmonton.ca/stories/s/Open-Data-Terms-of-Use/msh8-2v7z"
+        },
+        {
+          "nome": "Halifax Transit GTFS-RT Service Alerts",
+          "editore": "Halifax Regional Municipality / Halifax Transit",
+          "url": "https://data-hrm.hub.arcgis.com/pages/open-data-licence",
+          "licenza": "https://data-hrm.hub.arcgis.com/pages/open-data-licence"
+        },
+        {
+          "nome": "Guelph Transit GTFS-RT Service Alerts",
+          "editore": "City of Guelph / Guelph Transit",
+          "url": "https://explore.guelph.ca/pages/open-data-license",
+          "licenza": "https://explore.guelph.ca/pages/open-data-license"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://gtfsrt.ttc.ca/alerts/all?format=binary",
+        "https://alerts.ttc.ca/api/alerts/live-alerts",
+        "https://data.calgary.ca/download/jhgn-ynqj/application%2Foctet-stream",
+        "https://gtfs.edmonton.ca/TMGTFSRealTimeWebService/Alert/Alerts.pb",
+        "https://gtfs.edmonton.ca/TMGTFSRealTimeWebService/GTFS/gtfs.zip",
+        "https://gtfs.halifax.ca/realtime/Alert/Alerts.pb",
+        "https://gtfs.halifax.ca/static/google_transit.zip",
+        "https://glphprdtmgtfs.glphtrpcloud.com/tmgtfsrealtimewebservice/alert/alerts.pb"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "canada-weather-alerts",
+      "name": "Canada Weather Alerts & Air Quality",
+      "country": "CA",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/canada-weather-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-weather-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/canada-weather-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "ECCC MSC Datamart — Weather Alerts (CAP) & AQHI",
+          "editore": "Environment and Climate Change Canada (ECCC)",
+          "url": "https://eccc-msc.github.io/open-data/msc-data/alerts/readme_alerts-datamart_en/",
+          "licenza": "https://eccc-msc.github.io/open-data/licence/readme_en/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://dd.weather.gc.ca/today/air_quality/doc/AQHI_XML_File_List.xml",
+        "https://dd.weather.gc.ca/today/air_quality/aqhi/{zone}/observation/realtime/xml/AQ_OBS_{cgndb}_CURRENT.xml",
+        "https://dd.weather.gc.ca/today/air_quality/aqhi/{zone}/forecast/realtime/xml/AQ_FCST_{cgndb}_CURRENT.xml"
+      ],
+      "field_gotcha": "`api.weather.gc.ca` disallows `/collections/*/items`; use anonymous AMQPS `dd.weather.gc.ca:5671` for CAP XML and `AQHI_XML_File_List.xml`."
+    },
+    {
+      "slug": "greves-canada",
+      "name": "Grèves & arrêts de travail au Canada",
+      "country": "CA",
+      "language": "fr",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/greves-canada/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/greves-canada.json",
+      "badge_endpoint": "https://millhousedata.com/badges/greves-canada.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Liste non regroupée et liste regroupée des arrêts de travail au Québec",
+          "editore": "Ministère du Travail du Québec (Données Québec)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/liste-non-regroupee-des-arrets-de-travail-au-quebec",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Arrêts de travail au Canada, selon la sphère de compétence et l'industrie (tableau 14-10-0350-01)",
+          "editore": "Statistique Canada et Emploi et Développement social Canada (EDSC – Programme du travail)",
+          "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100350-fra.zip",
+          "licenza": "https://open.canada.ca/en/open-government-licence-canada"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://open.canada.ca/data/api/3/action/package_show",
+        "https://www150.statcan.gc.ca/n1/tbl/csv/14100350-fra.zip"
+      ],
+      "field_gotcha": "`donneesquebec.ca/recherche/api/` is disallowed in `robots.txt`; resolve via `open.canada.ca` `package_show` (`Crawl-delay: 20`) and strip street/ZIP from `Adresse_employeur`."
+    },
+    {
+      "slug": "ontario-schools",
+      "name": "Ontario Schools & EQAO",
+      "country": "CA",
+      "language": "en",
+      "hub": "schools-colleges",
+      "tracker_url": "https://millhousedata.com/ontario-schools/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ontario-schools.json",
+      "badge_endpoint": "https://millhousedata.com/badges/ontario-schools.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "School Information and Student Demographics (Ontario Open Data)",
+          "editore": "Ministry of Education of Ontario",
+          "url": "https://data.ontario.ca/dataset/school-information-and-student-demographics",
+          "licenza": "https://www.ontario.ca/page/open-government-licence-ontario"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.ontario.ca/dataset/school-information-and-student-demographics"
+      ],
+      "field_gotcha": "`data.ontario.ca/api/` is disallowed in `robots.txt` with `Crawl-Delay: 10`; fetch the XLSX URL from the dataset HTML page."
+    },
+    {
+      "slug": "finland-trains",
+      "name": "Finland Trains & Roads",
+      "country": "FI",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/finland-trains/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/finland-trains.json",
+      "badge_endpoint": "https://millhousedata.com/badges/finland-trains.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Fintraffic Digitraffic Rail & Road APIs v1/v2",
+          "editore": "Fintraffic",
+          "url": "https://www.digitraffic.fi/en/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://rata.digitraffic.fi/api/v1/live-trains",
+        "https://rata.digitraffic.fi/api/v1/passenger-information/active",
+        "https://rata.digitraffic.fi/api/v1/metadata/stations",
+        "https://tie.digitraffic.fi/api/weather/v2/forecast-sections-simple/forecasts"
+      ],
+      "field_gotcha": "Digitraffic requires `Accept-Encoding: gzip` and a custom `Digitraffic-User` header; `tie.digitraffic.fi` v1 road endpoints are deprecated (use `weather/v2/`)."
+    },
+    {
+      "slug": "bornes",
+      "name": "Bornes de recharge en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/bornes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/bornes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Base nationale des points de recharge pour véhicules électriques en France (IRVE)",
+          "editore": "Point d'Accès National transport.data.gouv.fr (Ministère chargé des Transports)",
+          "url": "https://www.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://proxy.transport.data.gouv.fr/resource/consolidation-transport-irve-statique",
+        "https://www.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve/",
+        "https://transport.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve"
+      ],
+      "field_gotcha": "Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`)."
+    },
+    {
+      "slug": "hygiene-alimentaire",
+      "name": "Hygiène Alimentaire France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/hygiene-alimentaire/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json",
+      "badge_endpoint": "https://millhousedata.com/badges/hygiene-alimentaire.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Résultats des contrôles officiels sanitaires (data.gouv.fr)",
+          "editore": "Ministère de l'Agriculture et de la Souveraineté alimentaire",
+          "url": "https://www.data.gouv.fr/datasets/resultats-des-controles-officiels-sanitaires-dispositif-dinformation-alimconfiance/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.data.gouv.fr/api/1/datasets/5593aab9c751df35d8a453ba/"
+      ],
+      "field_gotcha": "`dgal.opendatasoft.com` and `alimconfiance.agriculture.gouv.fr` are disallowed in `robots.txt`; download Hydra Parquet via `tabular-api.data.gouv.fr` and purge records older than 365 days."
+    },
+    {
+      "slug": "trafic",
+      "name": "Info trafic & perturbations SNCF",
+      "country": "FR",
+      "language": "fr",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/trafic/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic.json",
+      "badge_endpoint": "https://millhousedata.com/badges/trafic.json",
+      "schedule": "hourly",
+      "output_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "sources": [
+        {
+          "nome": "Horaires SNCF — SIRI Lite Situation Exchange et GTFS statique",
+          "editore": "SNCF Voyageurs via transport.data.gouv.fr",
+          "url": "https://transport.data.gouv.fr/datasets/horaires-sncf",
+          "licenza": "https://opendatacommons.org/licenses/odbl/1-0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://proxy.transport.data.gouv.fr/resource/sncf-siri-lite-situation-exchange",
+        "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip",
+        "https://transport.data.gouv.fr/datasets/horaires-sncf"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "lycees-colleges",
+      "name": "Lycées et collèges en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "schools-colleges",
+      "tracker_url": "https://millhousedata.com/lycees-colleges/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/lycees-colleges.json",
+      "badge_endpoint": "https://millhousedata.com/badges/lycees-colleges.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Indicateurs de valeur ajoutée des lycées (IVAL) et des collèges (IVAC)",
+          "editore": "Ministère de l'Éducation nationale (DEPP)",
+          "url": "https://www.data.gouv.fr/fr/datasets/indicateurs-de-valeur-ajoutee-des-lycees-denseignement-general-et-technologique-2/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Annuaire de l'éducation et Indices de position sociale (IPS 2022-2023)",
+          "editore": "Ministère de l'Éducation nationale (DEPP)",
+          "url": "https://www.data.gouv.fr/fr/datasets/annuaire-de-leducation/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://hydra.s3.rbx.io.cloud.ovh.net/parquet/b22f04bf-64a8-495d-b8bb-d84dbc4c7983.parquet",
+        "https://hydra.s3.rbx.io.cloud.ovh.net/parquet/a230247a-8aea-4112-be41-bc008c0d6966.parquet",
+        "https://hydra.s3.rbx.io.cloud.ovh.net/parquet/f760ea3061a9d0d19abc215554cbedd8.parquet",
+        "https://hydra.s3.rbx.io.cloud.ovh.net/parquet/5a3569bae1b5fee28785444083ae24d6.parquet",
+        "https://tabular-api.data.gouv.fr/api/resources/4204242b-1812-4609-a2f0-f8d720f5b060/data/"
+      ],
+      "field_gotcha": "`data.education.gouv.fr/api/` is disallowed in `robots.txt`; use `tabular-api.data.gouv.fr` / Parquet Hydra and exclude `Telephone`/`Mail`."
+    },
+    {
+      "slug": "transports-urbains",
+      "name": "Perturbations & grèves transports urbains",
+      "country": "FR",
+      "language": "fr",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/transports-urbains/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/transports-urbains.json",
+      "badge_endpoint": "https://millhousedata.com/badges/transports-urbains.json",
+      "schedule": "hourly",
+      "output_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "sources": [
+        {
+          "nome": "Catalogue national GTFS-RT (service_alerts) et archives GTFS — Point d'Accès National",
+          "editore": "Autorités organisatrices de mobilité et opérateurs via transport.data.gouv.fr",
+          "url": "https://transport.data.gouv.fr/",
+          "licenza": "https://opendatacommons.org/licenses/odbl/1-0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://transport.data.gouv.fr/api/datasets",
+        "https://transport.data.gouv.fr/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "carburants",
+      "name": "Prix des carburants en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/carburants/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/carburants.json",
+      "badge_endpoint": "https://millhousedata.com/badges/carburants.json",
+      "schedule": "hourly",
+      "output_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "sources": [
+        {
+          "nome": "Prix des carburants en France – Flux instantané",
+          "editore": "Ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique",
+          "url": "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "OpenStreetMap",
+          "editore": "Contributeurs d'OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "licenza": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "nome": "Découpage administratif (Code officiel géographique, codes postaux)",
+          "editore": "INSEE, La Poste, DINUM",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://donnees.roulez-eco.fr/opendata/instantane_ruptures",
+        "https://overpass-api.de/api/interpreter",
+        "https://www.openstreetmap.org/edit",
+        "https://wiki.openstreetmap.org/wiki/FR:Tag:amenity%3Dfuel"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "eau",
+      "name": "Qualité de l'eau du robinet en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/eau/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eau.json",
+      "badge_endpoint": "https://millhousedata.com/badges/eau.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Résultats du contrôle sanitaire de l'eau distribuée commune par commune (SISE-Eaux)",
+          "editore": "Ministère chargé de la Santé / Agences Régionales de Santé (ARS)",
+          "url": "https://www.data.gouv.fr/fr/datasets/resultats-du-controle-sanitaire-de-leau-distribuee-commune-par-commune/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Données sécheresse — VigiEau",
+          "editore": "Ministère de la Transition écologique (DGALN)",
+          "url": "https://www.data.gouv.fr/fr/datasets/donnee-secheresse-vigieau/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.data.gouv.fr/api/1/datasets/resultats-du-controle-sanitaire-de-leau-distribuee-commune-par-commune/",
+        "https://api.vigieau.gouv.fr/api/departements",
+        "https://api.vigieau.gouv.fr/api/arretes_restrictions"
+      ],
+      "field_gotcha": "Use `static.data.gouv.fr` SISE-Eaux `dis-YYYY.zip` archives per Hub'Eau CGU art. 5.2.2."
+    },
+    {
+      "slug": "rappels",
+      "name": "Rappels de produits (RappelConso)",
+      "country": "FR",
+      "language": "fr",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/rappels/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/rappels.json",
+      "badge_endpoint": "https://millhousedata.com/badges/rappels.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "RappelConso V2 - Rappels de produits",
+          "editore": "DGCCRF, DGAL, DGEC, DGPR",
+          "url": "https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces",
+        "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json",
+        "https://rappel.conso.gouv.fr/",
+        "https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "vigilance",
+      "name": "Vigilance Météo-France & qualité de l'air",
+      "country": "FR",
+      "language": "fr",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/vigilance/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vigilance.json",
+      "badge_endpoint": "https://millhousedata.com/badges/vigilance.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Vigilance météorologique",
+          "editore": "Météo-France",
+          "url": "https://www.data.gouv.fr/datasets/vigilance-meteorologique/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Données temps réel de mesure des concentrations de polluants atmosphériques réglementés",
+          "editore": "LCSQA / Ineris et les 18 AASQA",
+          "url": "https://www.data.gouv.fr/datasets/donnees-temps-reel-de-mesure-des-concentrations-de-polluants-atmospheriques-reglementes-1/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://files.data.gouv.fr/meteofrance/data/vigilance/vigilance-hexagone-tree.json",
+        "https://files.data.gouv.fr/meteofrance/data/vigilance/metropole/",
+        "https://www.data.gouv.fr/datasets/vigilance-meteorologique/",
+        "https://files.data.gouv.fr/ineris/lcsqa/concentrations-de-polluants-atmospheriques-reglementes/temps-reel/{anno}/FR_E2_{data}.csv",
+        "https://www.data.gouv.fr/api/1/datasets/donnees-temps-reel-de-mesure-des-concentrations-de-polluants-atmospheriques-reglementes-1/",
+        "https://www.data.gouv.fr/datasets/donnees-temps-reel-de-mesure-des-concentrations-de-polluants-atmospheriques-reglementes-1/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "wetterwarnungen",
+      "name": "Amtliche Wetterwarnungen Deutschland (DWD)",
+      "country": "DE",
+      "language": "de",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/wetterwarnungen/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json",
+      "badge_endpoint": "https://millhousedata.com/badges/wetterwarnungen.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "DWD Open Data Wetterwarnungen (CAP)",
+          "editore": "Deutscher Wetterdienst (DWD)",
+          "url": "https://opendata.dwd.de/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip"
+      ],
+      "field_gotcha": "`www.dwd.de` is disallowed by `robots.txt`; pull CAP ZIPs from `opendata.dwd.de`."
+    },
+    {
+      "slug": "ladesaeulen",
+      "name": "Ladesäulen & Ladestationen in Deutschland",
+      "country": "DE",
+      "language": "de",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/ladesaeulen/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json",
+      "badge_endpoint": "https://millhousedata.com/badges/ladesaeulen.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Ladesäulenregister der Bundesnetzagentur",
+          "editore": "Bundesnetzagentur",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html"
+      ],
+      "field_gotcha": "Apply strict GDPR filtering on `Betreiber`: mask sole proprietors/private individuals and truncate coordinates to 3 decimals."
+    },
+    {
+      "slug": "hochwasser",
+      "name": "Pegelstände & Hochwasser in Deutschland",
+      "country": "DE",
+      "language": "de",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/hochwasser/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json",
+      "badge_endpoint": "https://millhousedata.com/badges/hochwasser.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "PEGELONLINE (WSV)",
+          "editore": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)",
+          "url": "https://www.pegelonline.wsv.de/gast/nutzungsbedingungen",
+          "licenza": "https://www.govdata.de/dl-de/zero-2-0"
+        },
+        {
+          "nome": "DWD Open Data Wetterwarnungen (CAP)",
+          "editore": "Deutscher Wetterdienst (DWD)",
+          "url": "https://opendata.dwd.de/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "BBK warnung.bund.de (MoWaS / NINA API)",
+          "editore": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)",
+          "url": "https://warnung.bund.de/",
+          "licenza": "https://warnung.bund.de/api31/appdata/gsb/html/DE/website/impressum.html"
+        },
+        {
+          "nome": "Länderübergreifendes Hochwasserportal (LHP)",
+          "editore": "Hochwasserzentralen der Länder (LHP)",
+          "url": "https://www.hochwasserzentralen.de/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations.json?includeTimeseries=true&includeCurrentMeasurement=true&includeCharacteristicValues=true",
+        "https://warnung.bund.de/api31/lhp/mapData.json",
+        "https://warnung.bund.de/api31/mowas/mapData.json",
+        "https://warnung.bund.de/api31/dwd/mapData.json",
+        "https://warnung.bund.de/api31/warnings/{id}.json",
+        "https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "ireland-weather-warnings",
+      "name": "Ireland Weather Warnings",
+      "country": "IE",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/ireland-weather-warnings/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ireland-weather-warnings.json",
+      "badge_endpoint": "https://millhousedata.com/badges/ireland-weather-warnings.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Met Éireann Open Data — Weather Warnings & Forecasts",
+          "editore": "Met Éireann",
+          "url": "https://www.met.ie/about-us/specialised-services/open-data",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.met.ie/Open_Data/json/warning_ALL.json",
+        "https://www.met.ie/Open_Data/json/",
+        "https://www.met.ie/Open_Data/json/coastal.json"
+      ],
+      "field_gotcha": "Met Éireann Custom/CC BY 4.0 license mandates keeping the 7 core fields unaltered and removing expired warnings immediately."
+    },
+    {
+      "slug": "scioperi",
+      "name": "Calendario scioperi trasporti",
+      "country": "IT",
+      "language": "it",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://calendarioscioperi.it/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scioperi.json",
+      "badge_endpoint": "https://millhousedata.com/badges/scioperi.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Calendario degli scioperi",
+          "editore": "Ministero delle Infrastrutture e dei Trasporti",
+          "url": "https://scioperi.mit.gov.it/scioperi",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://scioperi.mit.gov.it/scioperi",
+        "https://scioperi.mit.gov.it/mit2/public/scioperi"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "colonnine",
+      "name": "Colonnine di ricarica in Veneto",
+      "country": "IT",
+      "language": "it",
+      "hub": "energy-fuel",
+      "tracker_url": "https://colonnineoggi.it/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json",
+      "badge_endpoint": "https://millhousedata.com/badges/colonnine.json",
+      "schedule": "hourly",
+      "output_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "sources": [
+        {
+          "nome": "OpenStreetMap",
+          "editore": "Contributori di OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "licenza": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "nome": "Open Charge Map",
+          "editore": "Open Charge Map",
+          "url": "https://openchargemap.org/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://overpass-api.de/api/interpreter",
+        "https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf",
+        "https://api.github.com/repos/openchargemap/ocm-export/git/trees/{sha}",
+        "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/{percorso}",
+        "https://www.openstreetmap.org/edit",
+        "https://wiki.openstreetmap.org/wiki/IT:Tag:amenity%3Dcharging_station"
+      ],
+      "field_gotcha": "ODbL license requires visible attribution and downloadable CSV extract."
+    },
+    {
+      "slug": "dolomiten-ski",
+      "name": "Dolomiten & Südtirol Skigebiete",
+      "country": "IT",
+      "language": "de",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/dolomiten-ski/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomiten-ski.json",
+      "badge_endpoint": "https://millhousedata.com/badges/dolomiten-ski.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Open Data Hub Südtirol — SkiArea, ODHActivityPoi, SnowReport, Weather, WebcamInfo",
+          "editore": "NOI Techpark / IDM Südtirol / Dolomiti Superski / LTS",
+          "url": "https://tourism.api.opendatahub.com/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Euregio Lawinenlagebericht (CAAMLv6)",
+          "editore": "Euregio (Tirol, Südtirol, Trentino)",
+          "url": "https://avalanche.report/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "AINEVA Lawinenlageberichte (CAAMLv6)",
+          "editore": "AINEVA / Regionale Lawinenwarndienste",
+          "url": "https://bollettini.aineva.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "ARPA Lombardia Schneemessstationen",
+          "editore": "ARPA Lombardia / Regione Lombardia",
+          "url": "https://www.dati.lombardia.it/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://tourism.api.opendatahub.com/v1",
+        "https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
+        "https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json",
+        "https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200",
+        "https://www.dati.lombardia.it/resource/647i-nhxk.json"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "dolomites-ski",
+      "name": "Dolomites & South Tyrol Ski Status",
+      "country": "IT",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/dolomites-ski/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomites-ski.json",
+      "badge_endpoint": "https://millhousedata.com/badges/dolomites-ski.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Open Data Hub Südtirol — SkiArea, ODHActivityPoi, SnowReport, Weather, WebcamInfo",
+          "editore": "NOI Techpark / IDM Südtirol / Dolomiti Superski / LTS",
+          "url": "https://tourism.api.opendatahub.com/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Euregio Avalanche Bulletins (CAAMLv6)",
+          "editore": "Euregio (Tyrol, South Tyrol, Trentino)",
+          "url": "https://avalanche.report/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "AINEVA Avalanche Bulletins (CAAMLv6)",
+          "editore": "AINEVA / Italian Regional Avalanche Services",
+          "url": "https://bollettini.aineva.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "ARPA Lombardia Real-Time Snow Depth Gauges",
+          "editore": "ARPA Lombardia / Regione Lombardia",
+          "url": "https://www.dati.lombardia.it/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://tourism.api.opendatahub.com/v1",
+        "https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
+        "https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json",
+        "https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200",
+        "https://www.dati.lombardia.it/resource/647i-nhxk.json"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "elezioni",
+      "name": "Elezioni e referendum in Italia",
+      "country": "IT",
+      "language": "it",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/elezioni/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elezioni.json",
+      "badge_endpoint": "https://millhousedata.com/badges/elezioni.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Eligendo – Archivio storico elettorale (open data)",
+          "editore": "Ministero dell'Interno – Dipartimento per gli Affari Interni e Territoriali (DAIT)",
+          "url": "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Amministratori locali in carica (maggiororgano.csv e commissari)",
+          "editore": "Ministero dell'Interno – Dipartimento per gli Affari Interni e Territoriali (DAIT)",
+          "url": "https://dait.interno.gov.it/elezioni/open-data/amministratori-locali-in-carica",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Elenco dei comuni italiani",
+          "editore": "ISTAT – Istituto Nazionale di Statistica",
+          "url": "https://www.istat.it/classificazioni-e-codici/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://elezionistorico.interno.gov.it/eligendo/opendata.php",
+        "https://elezionistorico.interno.gov.it/daithome/documenti/opendata/",
+        "https://dait.interno.gov.it/documenti/maggiororgano.csv",
+        "https://dait.interno.gov.it/documenti/organistraordinariincarica.csv",
+        "https://elezioni.interno.gov.it/"
+      ],
+      "field_gotcha": "Eligendo Live API is behind Akamai `403`; use historical ZIPs on `elezionistorico.interno.gov.it` + `dait.interno.gov.it/documenti/maggiororgano.csv`."
+    },
+    {
+      "slug": "eventi",
+      "name": "Eventi, mostre e concerti",
+      "country": "IT",
+      "language": "it",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/eventi/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eventi.json",
+      "badge_endpoint": "https://millhousedata.com/badges/eventi.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Open Data Hub South Tyrol – Event API v1",
+          "editore": "NOI Techpark / Open Data Hub",
+          "url": "https://tourism.opendatahub.com/v1/Event",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "DMS Regione Puglia – Eventi e attività",
+          "editore": "Regione Puglia / Pugliapromozione",
+          "url": "https://osservatorio.dms.puglia.it/opendata/puglia_eventi_attivita/eventi_attivita.csv",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://tourism.opendatahub.com/v1/Event",
+        "https://osservatorio.dms.puglia.it/opendata/puglia_eventi_attivita/eventi_attivita.csv"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "italy-strikes",
+      "name": "Italy Transport Strikes",
+      "country": "IT",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/italy-strikes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/italy-strikes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/italy-strikes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Calendario degli scioperi",
+          "editore": "Ministero delle Infrastrutture e dei Trasporti",
+          "url": "https://scioperi.mit.gov.it/scioperi",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://scioperi.mit.gov.it/scioperi"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "mercati",
+      "name": "Mercati settimanali in Lombardia",
+      "country": "IT",
+      "language": "it",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/mercati/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/mercati.json",
+      "badge_endpoint": "https://millhousedata.com/badges/mercati.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Mercati su aree pubbliche",
+          "editore": "Regione Lombardia – Open Data",
+          "url": "https://www.dati.lombardia.it/resource/68zx-njaw",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.dati.lombardia.it/resource/68zx-njaw.json"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "bolletta",
+      "name": "Offerte luce e gas oggi",
+      "country": "IT",
+      "language": "it",
+      "hub": "energy-fuel",
+      "tracker_url": "https://bollettaoggi.it/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bolletta.json",
+      "badge_endpoint": "https://millhousedata.com/badges/bolletta.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sources": [
+        {
+          "nome": "Portale Offerte: dati aperti delle offerte luce e gas",
+          "editore": "Acquirente Unico",
+          "url": "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+          "licenza": ""
+        },
+        {
+          "nome": "Prezzi dell'energia elettrica e del gas per le famiglie",
+          "editore": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Anagrafica operatori",
+          "editore": "ARERA – Autorità di Regolazione per Energia Reti e Ambiente",
+          "url": "https://www.arera.it/area-operatori/ricerca-operatori",
+          "licenza": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "nome": "Prezzi settimanali dei combustibili da riscaldamento",
+          "editore": "Ministero dell'ambiente e della sicurezza energetica – Direzione generale fonti energetiche e titoli abilitativi",
+          "url": "https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Indici dei prezzi al consumo NIC e FOI per capoluogo (SDMX)",
+          "editore": "Istat",
+          "url": "https://esploradati.istat.it/SDMXWS/rest/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.ilportaleofferte.it",
+        "https://www.ilportaleofferte.it/portaleOfferte/it/open-data.page",
+        "https://www.ilportaleofferte.it/portaleOfferte/it/confronto-tariffe-prezzi-luce-gas.page",
+        "https://www.ilportaleofferte.it/portaleOfferte/it/placet-offerte-energia-gas-luce.page",
+        "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{dataset}?format=JSON&lang=EN&geo=IT&geo=EU27_2020&geo=DE&geo=FR&geo=ES&nrg_cons={fascia}&unit=KWH&tax=I_TAX&tax=X_TAX&currency=EUR&sinceTimePeriod={dal}",
+        "https://www.arera.it/area-operatori/ricerca-operatori",
+        "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
+        "https://sisen.mase.gov.it/dgsaie/api/v1/weekly-prices/report/export?type=ALL&format=JSON&lang=it",
+        "https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti",
+        "https://esploradati.istat.it/SDMXWS/rest/data/IT1,167_745_DF_DCSP_NIC1B2025_1,1.0/M..85.4+6+7.00+04/?startPeriod=2025-01",
+        "https://esploradati.istat.it/SDMXWS/rest/data/IT1,167_745_DF_DCSP_NIC1B2025_3,1.0/M..85.4+6+7.045/?startPeriod=2025-01",
+        "https://esploradati.istat.it/SDMXWS/rest/data/IT1,169_748_DF_DCSP_FOI1B2025_1,1.0/M..101.4+6+7.00/?startPeriod=2025-01",
+        "https://www.istat.it/"
+      ],
+      "field_gotcha": "ARERA operator registry moved (`308` redirect) to `/area-operatori/ricerca-operatori`; MASE heating fuel `GPL` row is automotive LPG only; Istat SDMX enforces a strict `5 req/min` per-IP limit (24–48h block if exceeded)."
+    },
+    {
+      "slug": "piste-sci",
+      "name": "Piste da sci e neve Dolomiti e Alto Adige",
+      "country": "IT",
+      "language": "it",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/piste-sci/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/piste-sci.json",
+      "badge_endpoint": "https://millhousedata.com/badges/piste-sci.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Open Data Hub Südtirol — SkiArea, ODHActivityPoi, SnowReport, Weather, WebcamInfo",
+          "editore": "NOI Techpark / IDM Südtirol / Dolomiti Superski / LTS",
+          "url": "https://tourism.api.opendatahub.com/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Bollettini valanghe Euregio CAAMLv6",
+          "editore": "Euregio (Tirolo, Alto Adige, Trentino)",
+          "url": "https://avalanche.report/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Bollettini valanghe AINEVA CAAMLv6",
+          "editore": "AINEVA / Servizi Valanghe Regionali",
+          "url": "https://bollettini.aineva.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Nivometri in tempo reale ARPA Lombardia",
+          "editore": "ARPA Lombardia / Regione Lombardia",
+          "url": "https://www.dati.lombardia.it/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://tourism.api.opendatahub.com/v1",
+        "https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
+        "https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json",
+        "https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200",
+        "https://www.dati.lombardia.it/resource/647i-nhxk.json"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "carburanti",
+      "name": "Prezzi carburanti Italia",
+      "country": "IT",
+      "language": "it",
+      "hub": "energy-fuel",
+      "tracker_url": "https://pienooggi.it/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/carburanti.json",
+      "badge_endpoint": "https://millhousedata.com/badges/carburanti.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Carburanti: prezzi praticati e anagrafica degli impianti",
+          "editore": "Ministero delle Imprese e del Made in Italy",
+          "url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
+          "licenza": "https://www.dati.gov.it/iodl/2.0/"
+        },
+        {
+          "nome": "Passi e strade di montagna (bollettino del traffico)",
+          "editore": "Provincia autonoma di Bolzano – Alto Adige, Centrale viabilità provinciale",
+          "url": "https://data.civis.bz.it/it/dataset/passi-e-strade-di-montagna",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Weekly Oil Bulletin",
+          "editore": "Commissione europea – DG Energy",
+          "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+        "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv",
+        "https://static-verkehr.provinz.bz.it/publications/traffic/traffic.json",
+        "https://traffico.provincia.bz.it/it/home",
+        "https://www.venetostrade.it/myportal/VSSPA/infoviabilita",
+        "https://www.viaggiareintrentino.it/",
+        "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+        "https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en",
+        "https://energy.ec.europa.eu/document/download/78311f92-68f8-4b82-b5cf-1293beeaae77_en",
+        "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en"
+      ],
+      "field_gotcha": "MIMIT CSVs use `|` delimiter with an `Estrazione del YYYY-MM-DD` header line; Alto Adige mountain passes (`traffic.json`) skip overnight updates."
+    },
+    {
+      "slug": "respiro",
+      "name": "Qualità dell'aria, allerta meteo e terremoti oggi",
+      "country": "IT",
+      "language": "it",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://respirooggi.it/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/respiro.json",
+      "badge_endpoint": "https://millhousedata.com/badges/respiro.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Dati ARPAV in formato XML",
+          "editore": "ARPAV – Agenzia Regionale per la Prevenzione e Protezione Ambientale del Veneto",
+          "url": "https://www.arpa.veneto.it/dati-ambientali/open-data/dati-arpav-in-formato-xml",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Dati sensori aria",
+          "editore": "ARPA Lombardia – Agenzia Regionale per la Protezione dell'Ambiente della Lombardia",
+          "url": "https://www.dati.lombardia.it/Ambiente/Dati-sensori-aria/nicp-bhqi",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Open data della qualità dell'aria di ARPA Puglia",
+          "editore": "ARPA Puglia – Agenzia Regionale per la Prevenzione e la Protezione dell'Ambiente della Puglia",
+          "url": "https://dati.arpa.puglia.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Bollettino di criticità nazionale/allerta",
+          "editore": "Dipartimento della Protezione Civile – Presidenza del Consiglio dei Ministri",
+          "url": "https://github.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Italian Seismological Instrumental and Parametric Database (ISIDe), servizio FDSN degli eventi",
+          "editore": "INGV – Istituto Nazionale di Geofisica e Vulcanologia, Osservatorio Nazionale Terremoti",
+          "url": "https://terremoti.ingv.it/webservices_and_software",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "EFFIS – Punti caldi (active fires) e aree bruciate (burnt areas), servizi WFS",
+          "editore": "Commissione europea, Joint Research Centre – EFFIS, servizio di gestione delle emergenze Copernicus",
+          "url": "https://forest-fire.emergency.copernicus.eu/applications/data-and-services",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Indice UV previsto (UVI_MAX_CL), modello ICON-EU",
+          "editore": "DWD – Deutscher Wetterdienst",
+          "url": "https://opendata.dwd.de/climate_environment/health/forecasts/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "CAMS European air quality forecasts, polveri al suolo (WMS di ECMWF)",
+          "editore": "Copernicus Atmosphere Monitoring Service (CAMS), attuato da ECMWF per la Commissione europea",
+          "url": "https://atmosphere.copernicus.eu/",
+          "licenza": "https://apps.ecmwf.int/datasets/licences/cams"
+        },
+        {
+          "nome": "Bollettino livelli di allerta PM10 (Veneto)",
+          "editore": "ARPAV – Agenzia Regionale per la Prevenzione e Protezione Ambientale del Veneto",
+          "url": "https://www.arpa.veneto.it/dati-ambientali/bollettini/aria/bollettino-livelli-di-allerta-pm10",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Semaforo qualità dell'aria (Piemonte)",
+          "editore": "Arpa Piemonte",
+          "url": "https://www.arpa.piemonte.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Bollettino misure emergenziali Liberiamo l'aria (Emilia-Romagna)",
+          "editore": "Arpae Emilia-Romagna",
+          "url": "https://www.arpae.it/it/temi-ambientali/aria/liberiamo-laria/bollettino-misure-emergenziali",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www2.arpa.veneto.it/aria-json/exported/aria/stats.json",
+        "https://www2.arpa.veneto.it/aria-json/exported/aria/data.json",
+        "https://www.arpa.veneto.it/risorse/data-bollettini/meteo/bollettini/it/xml/bollettino_widget.xml",
+        "https://www.arpa.veneto.it/risorse/data-meteo/pollini/pollini.json",
+        "https://www.arpa.veneto.it/risorse/data-meteo/pollini/",
+        "https://www.arpa.veneto.it/dati-ambientali/open-data/dati-arpav-in-formato-xml",
+        "https://www.arpa.veneto.it/dati-ambientali/dati-in-diretta",
+        "https://www.arpa.veneto.it/dati-ambientali/bollettini/pollini/allergenici",
+        "https://www.arpa.veneto.it/dati-ambientali/bollettini/meteo",
+        "https://www.arpalombardia.it/temi-ambientali/aria/",
+        "https://www.dati.lombardia.it/resource/ib47-atvt.json",
+        "https://www.dati.lombardia.it/resource/nicp-bhqi.json",
+        "https://www.arpa.puglia.it/pagina3078_aria.html",
+        "https://dati.arpa.puglia.it/api/v1/measurements",
+        "https://www.arpa.veneto.it/risorse/data-bollettini/nevevalanghe/bollettini/it/xml/dolomiti_nevevalanghe.xml",
+        "https://www.arpa.veneto.it/dati-ambientali/bollettini/neve/neve-e-valanghe",
+        "https://bollettini.aineva.it/",
+        "https://www.arpa.veneto.it/api/risorse/data-meteo/xml/Ultime48ore.xml",
+        "https://www.arpa.veneto.it/dati-ambientali/dati-in-diretta/meteo-idro-nivo/variabili_idro",
+        "https://www.regione.veneto.it/web/protezione-civile/cfd",
+        "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/",
+        "https://github.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica",
+        "https://mappe.protezionecivile.gov.it/it/mappe-rischi/bollettino-di-criticita/",
+        "https://rischi.protezionecivile.gov.it/it/meteo-idro/allertamento/",
+        "https://webservices.ingv.it/fdsnws/event/1/query",
+        "https://terremoti.ingv.it/event/",
+        "https://terremoti.ingv.it/",
+        "https://terremoti.ingv.it/webservices_and_software",
+        "https://doi.org/10.13127/ISIDE",
+        "https://rischi.protezionecivile.gov.it/it/sismico/",
+        "https://mappe.protezionecivile.gov.it/it/mappe-e-dashboard-rischi/mappa-livelli-di-allerta-vulcani-italia/",
+        "https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/campi-flegrei/",
+        "https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/boll-sett-flegrei",
+        "https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-cf",
+        "https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/vesuvio/",
+        "https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-ves",
+        "https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/ischia/",
+        "https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/bollett-mensili-ischia",
+        "https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/etna/",
+        "https://www.ct.ingv.it/index.php/monitoraggio-e-sorveglianza/prodotti-del-monitoraggio/bollettini-settimanali-multidisciplinari?filter%5Bsearch%5D=etna",
+        "https://maps.effis.emergency.copernicus.eu/gwis",
+        "https://maps.effis.emergency.copernicus.eu/effis",
+        "https://forest-fire.emergency.copernicus.eu/",
+        "https://forest-fire.emergency.copernicus.eu/apps/effis_current_situation/",
+        "https://forest-fire.emergency.copernicus.eu/about-effis/technical-background/active-fire-detection",
+        "https://forest-fire.emergency.copernicus.eu/about-effis/technical-background/rapid-damage-assessment",
+        "https://forest-fire.emergency.copernicus.eu/about-effis/data-license",
+        "https://opendata.dwd.de/climate_environment/health/forecasts/",
+        "https://www.dwd.de/EN/service/legal_notice/legal_notice_node.html",
+        "https://eccharts.ecmwf.int/wms/",
+        "https://atmosphere.copernicus.eu/",
+        "https://apps.ecmwf.int/datasets/licences/cams",
+        "https://www.arpa.veneto.it/api/risorse/data-aria/PM10Bul/CSVBULPM10.csv",
+        "https://www.arpa.veneto.it/api/risorse/data-aria/PM10Bul/Bollettino_PM10_Today.kml",
+        "https://www.arpa.veneto.it/api/risorse/data-aria/PM10Bul/Bollettino_PM10_Tomorrow.kml",
+        "https://www.arpa.veneto.it/dati-ambientali/bollettini/aria/bollettino-livelli-di-allerta-pm10",
+        "https://staticaria.arpa.piemonte.it/aria_production/semaforo.json",
+        "https://www.arpa.piemonte.it/",
+        "https://apps.arpae.it/REST/qa_limitazioni_traffico",
+        "https://www.arpae.it/it/temi-ambientali/aria/liberiamo-laria/bollettino-misure-emergenziali"
+      ],
+      "field_gotcha": "Emilia-Romagna ARPAE `dati.arpae.it` is blocked in `robots.txt` (use `apps.arpae.it/REST/qa_limitazioni_traffico`); ARPAV XML uses `ISO-8859-1`; Lombardia InfoAria requires prior authorization and is excluded."
+    },
+    {
+      "slug": "richiami",
+      "name": "Richiami alimentari e prodotti ritirati oggi",
+      "country": "IT",
+      "language": "it",
+      "hub": "recalls-safety",
+      "tracker_url": "https://richiamioggi.it/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/richiami.json",
+      "badge_endpoint": "https://millhousedata.com/badges/richiami.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Safety Gate: allerte sui prodotti non alimentari pericolosi",
+          "editore": "Commissione europea",
+          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "RASFF Window: allerte su alimenti e mangimi",
+          "editore": "Commissione europea",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/search",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://ec.europa.eu/safety-gate-alerts/public/api/notification/mostRecent/?",
+        "https://ec.europa.eu/safety-gate-alerts/public/api/notification/{id}?language=it",
+        "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/{id}?lang=it",
+        "https://ec.europa.eu/safety-gate-alerts/screen/webReport",
+        "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/it",
+        "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/{id}?language=it&search=WEB_REPORT%7C:%7C{id},",
+        "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/it/",
+        "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/{id}/it/",
+        "https://webgate.ec.europa.eu/rasff-window/screen/notification/{id}",
+        "https://webgate.ec.europa.eu/rasff-window/screen/search",
+        "https://www.salute.gov.it/new/it/avvisi/avvisi-e-richiami-di-prodotti-alimentari/"
+      ],
+      "field_gotcha": "Safety Gate API omits ~50% of alerts — always combine with the weekly XML reports on `data.europa.eu`."
+    },
+    {
+      "slug": "sagre-fiere",
+      "name": "Sagre e fiere in Italia",
+      "country": "IT",
+      "language": "it",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/sagre-fiere/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sagre-fiere.json",
+      "badge_endpoint": "https://millhousedata.com/badges/sagre-fiere.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Sagre e fiere su area pubblica (S&FeM)",
+          "editore": "Regione Lombardia – Open Data",
+          "url": "https://www.dati.lombardia.it/resource/hs8z-dcey.json",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Fiere Internazionali, Nazionali e Regionali",
+          "editore": "Regione Lombardia – Open Data",
+          "url": "https://www.dati.lombardia.it/resource/evp6-cunn.json",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "Calendario Regionale delle Manifestazioni Fieristiche",
+          "editore": "Regione Puglia",
+          "url": "https://sistema.regione.puglia.it/opendata/gestionefiere/fiere.csv",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.dati.lombardia.it/resource/hs8z-dcey.json",
+        "https://www.dati.lombardia.it/resource/evp6-cunn.json",
+        "https://sistema.regione.puglia.it/opendata/gestionefiere/fiere.csv"
+      ],
+      "field_gotcha": "Skip Veneto (non-commercial) and stale regional portals; filter out P.IVA and sole-proprietor names from organizers."
+    },
+    {
+      "slug": "scuole",
+      "name": "Scuole in Italia: anagrafica, indirizzi e tempo pieno",
+      "country": "IT",
+      "language": "it",
+      "hub": "schools-colleges",
+      "tracker_url": "https://millhousedata.com/scuole/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scuole.json",
+      "badge_endpoint": "https://millhousedata.com/badges/scuole.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Anagrafica scuole statali e paritarie",
+          "editore": "Ministero dell'Istruzione e del Merito (MIM)",
+          "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT",
+          "licenza": "https://www.dati.gov.it/content/italian-open-data-license-v20"
+        },
+        {
+          "nome": "Alunni per indirizzo di studio (secondaria II grado)",
+          "editore": "Ministero dell'Istruzione e del Merito (MIM)",
+          "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0070ALUSECGRADOINDSTA",
+          "licenza": "https://www.dati.gov.it/content/italian-open-data-license-v20"
+        },
+        {
+          "nome": "Alunni per tempo scuola (tempo pieno e normale)",
+          "editore": "Ministero dell'Istruzione e del Merito (MIM)",
+          "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0090ALUTEMPOSCUOLASTA",
+          "licenza": "https://www.dati.gov.it/content/italian-open-data-license-v20"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0410SCUANAGRAFEPAR",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0070ALUSECGRADOINDSTA",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0090ALUTEMPOSCUOLASTA",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFESTAT20262720260901.csv",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFEPAR20262720260901.csv",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/ALUSECGRADOINDSTA20242520250831.csv",
+        "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/ALUTEMPOSCUOLASTA20242520250831.csv"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "ov-storingen",
+      "name": "OV-storingen & treinen in Nederland",
+      "country": "NL",
+      "language": "nl",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/ov-storingen/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ov-storingen.json",
+      "badge_endpoint": "https://millhousedata.com/badges/ov-storingen.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "OVapi GTFS-Realtime (alerts.pb en trainUpdates.pb) & GTFS-NL",
+          "editore": "Stichting OpenGeo / OVapi op basis van NDOV (Nationale Databank Openbaar Vervoer)",
+          "url": "https://gtfs.ovapi.nl/nl/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://gtfs.ovapi.nl/nl/alerts.pb",
+        "https://gtfs.ovapi.nl/nl/trainUpdates.pb",
+        "https://gtfs.ovapi.nl/nl/gtfs-nl.zip",
+        "https://gtfs.ovapi.nl/nl/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "nz-volcanoes-quakes",
+      "name": "NZ Earthquakes & Volcanoes (GeoNet)",
+      "country": "NZ",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/nz-volcanoes-quakes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nz-volcanoes-quakes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/nz-volcanoes-quakes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "GeoNet API v2 (Volcano VAL, Quake Catalogue, CAP Alerts, Felt Intensity)",
+          "editore": "Earth Sciences New Zealand (GeoNet)",
+          "url": "https://api.geonet.org.nz/",
+          "licenza": "https://creativecommons.org/licenses/by/3.0/nz/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.geonet.org.nz/volcano/val",
+        "https://api.geonet.org.nz/volcano/quake/{volcano_id}",
+        "https://api.geonet.org.nz/quake?MMI=3",
+        "https://api.geonet.org.nz/quake/stats",
+        "https://api.geonet.org.nz/cap/1.2/GPA1.0/feed/atom1.0/quake",
+        "https://api.geonet.org.nz/intensity?type=reported&publicID={public_id}"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "norway-weather-alerts",
+      "name": "Norway Weather & Marine Alerts",
+      "country": "NO",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/norway-weather-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/norway-weather-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/norway-weather-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "MET Norway MetAlerts 2.0 API",
+          "editore": "Norwegian Meteorological Institute (MET Norway)",
+          "url": "https://api.met.no/weatherapi/metalerts/2.0/documentation",
+          "licenza": "https://api.met.no/doc/License"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.met.no/weatherapi/metalerts/2.0/current.json?lang=en"
+      ],
+      "field_gotcha": "MET Norway requires an identifying `User-Agent` and off-the-hour cron scheduling (never `:00`)."
+    },
+    {
+      "slug": "trafikk",
+      "name": "Trafikkmeldinger og avvik i Norge",
+      "country": "NO",
+      "language": "no",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/trafikk/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafikk.json",
+      "badge_endpoint": "https://millhousedata.com/badges/trafikk.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Entur SIRI-SX Sanntidsavvik og JourneyPlanner v3 GraphQL",
+          "editore": "Entur AS",
+          "url": "https://developer.entur.org/",
+          "licenza": "https://data.norge.no/nlod/en/2.0"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.entur.io/realtime/v1/rest/sx",
+        "https://api.entur.io/journey-planner/v3/graphql",
+        "https://developer.entur.org/"
+      ],
+      "field_gotcha": "Entur SIRI-SX requires `ET-Client-Name` header and `<= 4 req/min`; strip support phone/email strings from alert descriptions."
+    },
+    {
+      "slug": "trenes-espana",
+      "name": "Trenes en España: incidencias y huelgas",
+      "country": "ES",
+      "language": "es",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/trenes-espana/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trenes-espana.json",
+      "badge_endpoint": "https://millhousedata.com/badges/trenes-espana.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Incidencias y avisos del servicio ferroviario (GTFS-RT y GTFS estático)",
+          "editore": "Renfe Operadora",
+          "url": "https://data.renfe.com/dataset/incidencias-avisos",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://gtfsrt.renfe.com/alerts.json",
+        "https://gtfsrt.renfe.com/trip_updates.json",
+        "https://gtfsrt.renfe.com/trip_updates_LD.json",
+        "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
+        "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
+        "https://data.renfe.com/dataset/incidencias-avisos"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "swiss-avalanches",
+      "name": "Swiss Avalanches & Natural Hazards",
+      "country": "CH",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/swiss-avalanches/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/swiss-avalanches.json",
+      "badge_endpoint": "https://millhousedata.com/badges/swiss-avalanches.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "WSL/SLF Avalanche Bulletin (CAAML v6 JSON)",
+          "editore": "WSL Institute for Snow and Avalanche Research SLF",
+          "url": "https://aws.slf.ch/api/bulletin/caaml/en/json",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "BAFU Forest Fire Danger Warning (ch.bafu.gefahren-waldbrand_warnung)",
+          "editore": "Federal Office for the Environment (FOEN / BAFU) / swisstopo",
+          "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bafu.gefahren-waldbrand_warnung",
+          "licenza": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi"
+        },
+        {
+          "nome": "BAFU Drought Warning Map (ch.bafu.trockenheitswarnkarte)",
+          "editore": "Federal Office for the Environment (FOEN / BAFU) / swisstopo",
+          "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.bafu.trockenheitswarnkarte",
+          "licenza": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://aws.slf.ch/api/bulletin/caaml/en/json",
+        "https://data.geo.admin.ch/ch.bafu.gefahren-waldbrand_warnung/gefahren-waldbrand_warnung/gefahren-waldbrand_warnung_2056.geojson",
+        "https://data.geo.admin.ch/ch.bafu.trockenheitswarnkarte/trockenheitswarnkarte/trockenheitswarnkarte_2056.json"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "uk-floods",
+      "name": "England Flood Warnings & River Levels",
+      "country": "GB",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/uk-floods/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-floods.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-floods.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Environment Agency Real-Time Flood-Monitoring API (Beta)",
+          "editore": "Environment Agency (UK)",
+          "url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://environment.data.gov.uk/flood-monitoring/id/floods",
+        "https://environment.data.gov.uk/flood-monitoring/data/readings?latest",
+        "https://environment.data.gov.uk/flood-monitoring/id/stations?_view=full&_limit=10000"
+      ],
+      "field_gotcha": "Use `_limit=10000` / `20000` for station registries and `/data/readings?latest` for 5,419 readings; covers England only (Wales NRW requires API key)."
+    },
+    {
+      "slug": "uk-schools",
+      "name": "England Schools: Ofsted & Exam Results",
+      "country": "GB",
+      "language": "en",
+      "hub": "schools-colleges",
+      "tracker_url": "https://millhousedata.com/uk-schools/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-schools.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-schools.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Monthly Management Information: Ofsted's School Inspections Outcomes",
+          "editore": "Ofsted",
+          "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Department for Education Statistics API v1 (Key Stage 4 & 16-19 Outcomes)",
+          "editore": "Department for Education (DfE)",
+          "url": "https://api.education.gov.uk/statistics/docs/",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.gov.uk/api/content/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
+        "https://api.education.gov.uk/statistics/v1/data-sets/19e39901-a96c-be76-b9c2-6af54ae076d2/csv",
+        "https://api.education.gov.uk/statistics/v1/data-sets/019c2960-81e3-70c2-8d65-72c3718ae4fd/csv"
+      ],
+      "field_gotcha": "GIAS is blocked (`Disallow: /` and `403`); use GOV.UK Content API + Ofsted CSV + DfE Statistics API v1 (decompress gzip magic bytes `\\x1f\\x8b`)."
+    },
+    {
+      "slug": "uk-sewage",
+      "name": "England Sewage Spills",
+      "country": "GB",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/uk-sewage/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-sewage.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-sewage.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Stream — The National Storm Overflow Hub for England",
+          "editore": "Stream / English Water and Sewerage Companies",
+          "url": "https://www.streamwaterdata.co.uk/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": "EA Bathing Water API is disallowed in `robots.txt`; use Stream / National Storm Overflow Hub ArcGIS `FeatureServer/0` feeds across English water companies."
+    },
+    {
+      "slug": "uk-grid",
+      "name": "Great Britain Electricity Grid & Carbon Intensity",
+      "country": "GB",
+      "language": "en",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/uk-grid/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-grid.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-grid.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Official Carbon Intensity API for Great Britain",
+          "editore": "Great Britain Electricity System Operator",
+          "url": "https://carbonintensity.org.uk/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.carbonintensity.org.uk/intensity/date",
+        "https://api.carbonintensity.org.uk/generation",
+        "https://api.carbonintensity.org.uk/intensity/factors",
+        "https://api.carbonintensity.org.uk/regional/intensity/{from_iso}/fw48h"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "london-tube",
+      "name": "London Tube Status",
+      "country": "GB",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/london-tube/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/london-tube.json",
+      "badge_endpoint": "https://millhousedata.com/badges/london-tube.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Transport for London Unified API",
+          "editore": "Transport for London (TfL)",
+          "url": "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.tfl.gov.uk/Line/Mode/tube,overground,dlr,elizabeth-line/Status?detail=true",
+        "https://api.tfl.gov.uk/Line/{ids}/Status/{da}/to/{a}",
+        "https://api.tfl.gov.uk/StopPoint/Mode/tube,overground,dlr,elizabeth-line/Disruption",
+        "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "food-hygiene",
+      "name": "UK Food Hygiene Ratings",
+      "country": "GB",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/food-hygiene/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json",
+      "badge_endpoint": "https://millhousedata.com/badges/food-hygiene.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "FSA Food Hygiene Rating Scheme (FHRS) Open Data",
+          "editore": "Food Standards Agency (UK)",
+          "url": "https://ratings.food.gov.uk/open-data",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.ratings.food.gov.uk/Authorities"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "food-alerts",
+      "name": "UK Food Recalls & Alerts",
+      "country": "GB",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/food-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/food-alerts.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Food Standards Agency Food Alerts API",
+          "editore": "Food Standards Agency (UK)",
+          "url": "https://data.food.gov.uk/food-alerts/id.json",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.food.gov.uk/food-alerts/id.json",
+        "https://data.food.gov.uk/food-alerts/id/{notation}.json",
+        "https://data.food.gov.uk/food-alerts/ui/reference",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "field_gotcha": "`alerts.food.gov.uk` returns `403`; on `data.food.gov.uk/food-alerts/id.json` use `mineq-created=`/`mineq-modified=` (`since=` returns HTTP `400`). Never republish `relatedMedia` PDFs."
+    },
+    {
+      "slug": "uk-mot-pass-rates",
+      "name": "UK MOT Pass Rates & Car Reliability",
+      "country": "GB",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/uk-mot-pass-rates/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-mot-pass-rates.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-mot-pass-rates.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "MOT testing data for Great Britain",
+          "editore": "Driver and Vehicle Standards Agency (DVSA)",
+          "url": "https://www.gov.uk/government/statistical-data-sets/mot-testing-data-for-great-britain",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Anonymised MOT tests and results",
+          "editore": "Driver and Vehicle Standards Agency (DVSA)",
+          "url": "https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475cc9b2f/anonymised-mot-tests-and-results",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.gov.uk/api/content/government/statistical-data-sets/mot-testing-data-for-great-britain",
+        "https://www.data.gov.uk/api/action/package_show?id=anonymised-mot-tests-and-results"
+      ],
+      "field_gotcha": "DVSA CSV uses backslash escapes (`escapechar='\\\\'`)."
+    },
+    {
+      "slug": "uk-product-recalls",
+      "name": "UK Product Safety Alerts & Recalls",
+      "country": "GB",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/uk-product-recalls/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-product-recalls.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-product-recalls.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "GOV.UK Product Safety Alerts, Reports and Recalls (OPSS)",
+          "editore": "Office for Product Safety and Standards (Department for Business and Trade, UK)",
+          "url": "https://www.gov.uk/product-safety-alerts-reports-recalls",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.gov.uk/api/content/product-safety-alerts-reports-recalls",
+        "https://www.gov.uk/api/search.json",
+        "https://www.gov.uk/product-safety-alerts-reports-recalls.atom",
+        "https://www.gov.uk/api/content{link}",
+        "https://www.gov.uk",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "field_gotcha": "Strip Outlook SafeLinks and DBT staff emails/phones from OPSS Atom/Content API payloads; never download third-party `assets.publishing.service.gov.uk` PDFs."
+    },
+    {
+      "slug": "california-roads",
+      "name": "California Roads & Passes",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/california-roads/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/california-roads.json",
+      "badge_endpoint": "https://millhousedata.com/badges/california-roads.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Caltrans Commercial Wholesale Web Portal (CWWP2)",
+          "editore": "California Department of Transportation (Caltrans)",
+          "url": "https://cwwp2.dot.ca.gov/",
+          "licenza": "https://dot.ca.gov/conditions-of-use"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://cwwp2.dot.ca.gov/data/d{d}/cc/ccStatusD{dd}.csv",
+        "https://cwwp2.dot.ca.gov/data/d{d}/rwis/rwisStatusD{dd}.csv",
+        "https://cwwp2.dot.ca.gov/data/d{d}/lcs/lcsStatusD{dd}.csv"
+      ],
+      "field_gotcha": "Avoid `rwisStatusD10.json` (malformed JSON) — parse `.csv` instead; query chain-control `cc` only on the 9 districts that publish chain points."
+    },
+    {
+      "slug": "nyc-subway-alerts",
+      "name": "NYC Subway & Transit Service Alerts",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/nyc-subway-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-subway-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/nyc-subway-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "MTA Real-Time Data Feeds (Service Alerts & NYCT Elevator/Escalator Status)",
+          "editore": "Metropolitan Transportation Authority (MTA)",
+          "url": "https://www.mta.info/developers",
+          "licenza": "https://www.mta.info/developers/terms-and-conditions"
+        },
+        {
+          "nome": "MTA Subway Stations",
+          "editore": "New York State Open Data / MTA",
+          "url": "https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f",
+          "licenza": "https://www.mta.info/developers/terms-and-conditions"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fall-alerts.json",
+        "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene.json",
+        "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene_equipments.json",
+        "https://data.ny.gov/api/views/39hk-dx4f/rows.csv?accessType=DOWNLOAD",
+        "https://www.mta.info/developers/terms-and-conditions",
+        "https://www.mta.info/developers"
+      ],
+      "field_gotcha": "MTA GTFS-RT requires zero MTA graphic IP (never use registered circular/diamond line bullets)."
+    },
+    {
+      "slug": "us-airports",
+      "name": "US Airport & Flight Delays Today",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/us-airports/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-airports.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-airports.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "FAA National Airspace System (NAS) Status API",
+          "editore": "Federal Aviation Administration (U.S. Department of Transportation)",
+          "url": "https://nasstatus.faa.gov/",
+          "licenza": "https://www.faa.gov/regulations_policies/web_policies"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://nasstatus.faa.gov/api/airport-events",
+        "https://nasstatus.faa.gov/api/pacing-airports",
+        "https://nasstatus.faa.gov/api/operations-plan",
+        "https://nasstatus.faa.gov/api/enroute-events"
+      ],
+      "field_gotcha": "`www.faa.gov` returns `403` (Akamai WAF); use `nasstatus.faa.gov/api/*` (`robots.txt` open) and filter out general-aviation `freeForm` NOTAM phone numbers."
+    },
+    {
+      "slug": "border-wait-times",
+      "name": "US Border Wait Times",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/border-wait-times/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/border-wait-times.json",
+      "badge_endpoint": "https://millhousedata.com/badges/border-wait-times.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "CBP Border Wait Times API",
+          "editore": "U.S. Customs and Border Protection",
+          "url": "https://bwt.cbp.gov/api/waittimes",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "Current Border Wait Times (CBSA)",
+          "editore": "Canada Border Services Agency",
+          "url": "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv",
+          "licenza": "https://open.canada.ca/en/open-government-licence-canada"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://bwt.cbp.gov/api/waittimes",
+        "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv"
+      ],
+      "field_gotcha": "`www.cbp.gov` returns `403`; use `bwt.cbp.gov/api/waittimes` paired with Canada CBSA `bwt-eng.csv`."
+    },
+    {
+      "slug": "recalls",
+      "name": "US Car & Vehicle Recalls",
+      "country": "US",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/recalls/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/recalls.json",
+      "badge_endpoint": "https://millhousedata.com/badges/recalls.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Recalls, investigations and complaints flat files",
+          "editore": "National Highway Traffic Safety Administration (NHTSA)",
+          "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "5-Star Safety Ratings (NCAP)",
+          "editore": "National Highway Traffic Safety Administration (NHTSA)",
+          "url": "https://www.nhtsa.gov/ratings",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "Recalls Data",
+          "editore": "U.S. Department of Transportation",
+          "url": "https://data.transportation.gov/d/6axg-epim",
+          "licenza": "https://www.usa.gov/government-works"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip",
+        "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
+        "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip",
+        "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_{da}-{a}.zip",
+        "https://data.transportation.gov/resource/6axg-epim.json?$select=nhtsa_id,subject,completion_rate&$limit=60000",
+        "https://www.nhtsa.gov/recalls?nhtsaId={campagna}",
+        "https://www.nhtsa.gov/recalls",
+        "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+        "https://static.nhtsa.gov/nhtsa/downloads/Safercar/Safercar_data.csv",
+        "https://api.nhtsa.gov/SafetyRatings"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-colleges",
+      "name": "US Colleges & Universities",
+      "country": "US",
+      "language": "en",
+      "hub": "schools-colleges",
+      "tracker_url": "https://millhousedata.com/us-colleges/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-colleges.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-colleges.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. Department of Education — College Scorecard",
+          "editore": "U.S. Department of Education",
+          "url": "https://collegescorecard.ed.gov/data/",
+          "licenza": "https://raw.githubusercontent.com/RTICWDT/open-data-maker/master/LICENSE.md"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://collegescorecard.ed.gov/data/"
+      ],
+      "field_gotcha": "Avoid Urban Institute API (`Disallow: /api/`) and legacy `app.cloud.gov` (`404`); fetch dynamic bulk ZIP links from `collegescorecard.ed.gov/data/`."
+    },
+    {
+      "slug": "us-drought",
+      "name": "US Drought Monitor & Reservoir Levels",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-drought/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-drought.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-drought.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. Drought Monitor REST Data Services",
+          "editore": "National Drought Mitigation Center (NDMC), USDA, NOAA, and NASA",
+          "url": "https://droughtmonitor.unl.edu/About/Permission.aspx",
+          "licenza": "https://droughtmonitor.unl.edu/About/Permission.aspx"
+        },
+        {
+          "nome": "USGS Instantaneous Values Water Services (Lakes & Reservoirs)",
+          "editore": "U.S. Geological Survey",
+          "url": "https://waterservices.usgs.gov/",
+          "licenza": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://usdmdataservices.unl.edu/api",
+        "https://waterservices.usgs.gov/nwis/iv/"
+      ],
+      "field_gotcha": "USDM `/data/` PNG/GIF maps are disallowed in `robots.txt`; use `usdmdataservices.unl.edu` REST JSON/CSV."
+    },
+    {
+      "slug": "us-transit-alerts",
+      "name": "US Metro & Rail Transit Alerts",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/us-transit-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-transit-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-transit-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "MBTA GTFS-Realtime Enhanced Alerts & V3 API",
+          "editore": "MassDOT / Massachusetts Bay Transportation Authority (MBTA)",
+          "url": "https://cdn.mbta.com/realtime/Alerts_enhanced.json",
+          "licenza": "https://cdn.mbta.com/sites/default/files/2023-08/mbta-massdot-develop-license-agreement.pdf"
+        },
+        {
+          "nome": "CTA Customer Alerts & Route Status API",
+          "editore": "Chicago Transit Authority (CTA)",
+          "url": "https://lapi.transitchicago.com/api/1.0/alerts.aspx?outputType=JSON",
+          "licenza": "https://www.transitchicago.com/developers/terms/"
+        },
+        {
+          "nome": "BART GTFS-Realtime Service Alerts & GTFS",
+          "editore": "San Francisco Bay Area Rapid Transit District (BART)",
+          "url": "https://www.bart.gov/",
+          "licenza": "https://www.bart.gov/schedules/developers/developer-license-agreement"
+        },
+        {
+          "nome": "Metro Transit GTFS-Realtime Alerts & NexTrip Routes",
+          "editore": "Metro Transit / Metropolitan Council (Minneapolis–St. Paul)",
+          "url": "https://svc.metrotransit.org/mtgtfs/alerts.pb",
+          "licenza": "https://gis.data.mn.gov/"
+        },
+        {
+          "nome": "RTD Denver GTFS-Realtime Service Alerts & GTFS",
+          "editore": "Regional Transportation District (RTD Denver)",
+          "url": "https://open-data.rtd-denver.com/files/gtfs-rt/rtd/Alerts.pb",
+          "licenza": "https://www.rtd-denver.com/open-records/open-spatial-information/gtfs-realtime-license-agreement"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://cdn.mbta.com/realtime/Alerts_enhanced.json",
+        "https://api-v3.mbta.com/routes",
+        "https://api-v3.mbta.com/facilities?filter[type]=ELEVATOR,ESCALATOR",
+        "https://lapi.transitchicago.com/api/1.0/alerts.aspx?outputType=JSON",
+        "https://lapi.transitchicago.com/api/1.0/routes.aspx?outputType=JSON",
+        "https://api.bart.gov/gtfsrt/alerts.aspx",
+        "https://www.bart.gov/dev/schedules/google_transit.zip",
+        "https://svc.metrotransit.org/mtgtfs/alerts.pb",
+        "https://svc.metrotransit.org/nextrip/routes",
+        "https://open-data.rtd-denver.com/files/gtfs-rt/rtd/Alerts.pb",
+        "https://www.rtd-denver.com/files/gtfs/google_transit.zip"
+      ],
+      "field_gotcha": "`api.bart.gov/api/` is disallowed in `robots.txt` — use `api.bart.gov/gtfsrt/alerts.aspx`."
+    },
+    {
+      "slug": "us-rivers",
+      "name": "US River Levels & Flood Stages",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-rivers/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rivers.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-rivers.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "NOAA National Water Prediction Service (NWPS) API",
+          "editore": "National Oceanic and Atmospheric Administration (NOAA / NWS)",
+          "url": "https://api.water.noaa.gov/nwps/v1/gauges",
+          "licenza": "https://www.weather.gov/disclaimer"
+        },
+        {
+          "nome": "USGS Instantaneous Values Water Services",
+          "editore": "U.S. Geological Survey",
+          "url": "https://waterservices.usgs.gov/nwis/iv/",
+          "licenza": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.water.noaa.gov/nwps/v1/gauges",
+        "https://waterservices.usgs.gov/nwis/iv/"
+      ],
+      "field_gotcha": "`api.weather.gov` and `api.waterdata.usgs.gov` are disallowed by `robots.txt`; use `api.water.noaa.gov/nwps/v1/gauges` by bounding box + `waterservices.usgs.gov/nwis/iv/`."
+    },
+    {
+      "slug": "us-salaries",
+      "name": "US Salaries & Wages by Job, State & City",
+      "country": "US",
+      "language": "en",
+      "hub": "schools-colleges",
+      "tracker_url": "https://millhousedata.com/us-salaries/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-salaries.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-salaries.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Occupational Employment and Wage Statistics (OEWS) Tables",
+          "editore": "U.S. Bureau of Labor Statistics (BLS)",
+          "url": "https://www.bls.gov/oes/tables.htm",
+          "licenza": "https://www.usa.gov/government-works"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.bls.gov/oes/tables.htm",
+        "https://www.bls.gov/oes/special-requests/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-strikes",
+      "name": "US Strikes & Union Contract Expirations",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/us-strikes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-strikes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-strikes.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. BLS Work Stoppages Program (Current Year, Monthly 1993–Present & Annual 1947–Present)",
+          "editore": "U.S. Bureau of Labor Statistics (BLS)",
+          "url": "https://www.bls.gov/wsp/",
+          "licenza": "https://www.bls.gov/bls/linksite.htm"
+        },
+        {
+          "nome": "FMCS Form F-7 Collective Bargaining Notices",
+          "editore": "Federal Mediation and Conciliation Service (FMCS)",
+          "url": "https://www.fmcs.gov/resources/documents-and-data/",
+          "licenza": "https://www.fmcs.gov/resources/documents-and-data/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.bls.gov/wsp/publications/monthly-details/XLSX/work-stoppages-{anno}.xlsx",
+        "https://www.bls.gov/web/wkstp/monthly-listing.xlsx",
+        "https://www.bls.gov/web/wkstp/annual-listing.xlsx",
+        "https://www.fmcs.gov/resources/documents-and-data/"
+      ],
+      "field_gotcha": "`api.bls.gov` is disallowed in `robots.txt`; fetch BLS XLSX publications directly and drop `Employer Rep`/`Union Rep` PII columns from FMCS F-7."
+    },
+    {
+      "slug": "us-tides",
+      "name": "US Tide Times, Water Temperatures & Buoys",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-tides/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-tides.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-tides.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "NOAA CO-OPS MDAPI & Data Retrieval API",
+          "editore": "NOAA Center for Operational Oceanographic Products and Services (CO-OPS)",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+          "licenza": "https://tidesandcurrents.noaa.gov/disclaimers.html"
+        },
+        {
+          "nome": "NOAA NDBC Active Stations & Latest Observations",
+          "editore": "NOAA National Data Buoy Center (NDBC)",
+          "url": "https://www.ndbc.noaa.gov/about.shtml",
+          "licenza": "https://www.weather.gov/disclaimer"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=tidepredictions",
+        "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=waterlevels",
+        "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=watertemp",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://www.ndbc.noaa.gov/activestations.xml",
+        "https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt"
+      ],
+      "field_gotcha": "NOAA NDBC `latest_obs.txt`: exclude `pgm == 'International Partners'` and `type == 'oilrig'`; pass `application=` parameter to NOAA CO-OPS."
+    },
+    {
+      "slug": "us-uv-index",
+      "name": "US UV Index Forecast Today",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-uv-index/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-uv-index.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-uv-index.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. Environmental Protection Agency (EPA) and National Weather Service (NWS) Envirofacts UV Index",
+          "editore": "U.S. Environmental Protection Agency (EPA)",
+          "url": "https://www.epa.gov/enviro/web-services",
+          "licenza": "https://www.epa.gov/web-policies-and-procedures"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.epa.gov/dmapservice/getEnvirofactsUVDAILY/ZIP/{zip_code}/JSON",
+        "https://data.epa.gov/dmapservice/getEnvirofactsUVHOURLY/ZIP/{zip_code}/JSON"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "volcanoes",
+      "name": "US Volcanoes Alert Tracker",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/volcanoes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/volcanoes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/volcanoes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "USGS Volcano Hazards Program HANS Public API",
+          "editore": "U.S. Geological Survey (USGS)",
+          "url": "https://volcanoes.usgs.gov/hans-public/api/",
+          "licenza": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://volcanoes.usgs.gov/hans-public/api/volcano/getMonitoredVolcanoes",
+        "https://volcanoes.usgs.gov/hans-public/api/volcano/getVolcano/{vnum}",
+        "https://volcanoes.usgs.gov/hans-public/api/notice/getNotice/{notice_id}"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-weather-alerts",
+      "name": "US Weather Alerts Today",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-weather-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-weather-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-weather-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "NOAA NWS Watch/Warning/Advisory MapServer (WWA)",
+          "editore": "National Oceanic and Atmospheric Administration (NOAA / NWS)",
+          "url": "https://mapservices.weather.noaa.gov/eventdriven/rest/services/WWA/watch_warn_adv/MapServer",
+          "licenza": "https://www.weather.gov/disclaimer"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://mapservices.weather.noaa.gov/eventdriven/rest/services/WWA/watch_warn_adv/MapServer/0/query",
+        "https://mapservices.weather.noaa.gov/eventdriven/rest/services/WWA/watch_warn_adv/MapServer/1/query"
+      ],
+      "field_gotcha": "`api.weather.gov` is disallowed by `robots.txt`; query NOAA/NWS WWA MapServer on `mapservices.weather.noaa.gov`."
+    },
+    {
+      "slug": "us-wildfires",
+      "name": "US Wildfires Tracker",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-wildfires/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-wildfires.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-wildfires.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "WFIGS Current Wildland Fire Incident Locations & Perimeters",
+          "editore": "National Interagency Fire Center (NIFC)",
+          "url": "https://data-nifc.opendata.arcgis.com/",
+          "licenza": "https://www.usa.gov/government-works"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Current/FeatureServer/0/query",
+        "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters_Current/FeatureServer/0/query",
+        "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Last24h/FeatureServer/0/query"
+      ],
+      "field_gotcha": "Filter NIFC WFIGS strictly to `IncidentTypeCategory = 'WF'` to exclude prescribed burns (`RX`)."
+    },
+    {
+      "slug": "asteroids",
+      "name": "Asteroids & Fireballs",
+      "country": "XX",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/asteroids/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/asteroids.json",
+      "badge_endpoint": "https://millhousedata.com/badges/asteroids.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "NASA/JPL CNEOS APIs (CAD, Fireball, Sentry)",
+          "editore": "NASA / Jet Propulsion Laboratory (JPL) / Caltech",
+          "url": "https://ssd-api.jpl.nasa.gov/",
+          "licenza": "https://api.nasa.gov/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://ssd-api.jpl.nasa.gov/cad.api",
+        "https://ssd-api.jpl.nasa.gov/fireball.api",
+        "https://ssd-api.jpl.nasa.gov/sentry.api"
+      ],
+      "field_gotcha": "NASA/JPL CNEOS (`ssd-api.jpl.nasa.gov`) must be queried strictly sequentially (one request at a time)."
+    },
+    {
+      "slug": "aurora",
+      "name": "Aurora & Northern Lights Forecast",
+      "country": "XX",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/aurora/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/aurora.json",
+      "badge_endpoint": "https://millhousedata.com/badges/aurora.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "NOAA Space Weather Prediction Center (SWPC) Products",
+          "editore": "National Oceanic and Atmospheric Administration (NOAA)",
+          "url": "https://services.swpc.noaa.gov/",
+          "licenza": "https://www.weather.gov/disclaimer"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+        "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+        "https://services.swpc.noaa.gov/products/noaa-scales.json",
+        "https://services.swpc.noaa.gov/products/alerts.json",
+        "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json"
+      ],
+      "field_gotcha": "NOAA SWPC `services.swpc.noaa.gov` JSON feeds require no key; avoid scraping HTML dashboards."
+    },
+    {
+      "slug": "earthquakes",
+      "name": "Earthquakes Worldwide",
+      "country": "XX",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/earthquakes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/earthquakes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/earthquakes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "FDSN Earthquake Parameters",
+          "editore": "Euro-Mediterranean Seismological Centre (EMSC-CSEM)",
+          "url": "https://www.seismicportal.eu/fdsn-wsevent.html",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.seismicportal.eu/fdsnws/event/1/query",
+        "https://www.seismicportal.eu/eventdetails.html?unid={unid}",
+        "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id={source_id}",
+        "https://www.seismicportal.eu",
+        "https://www.seismicportal.eu/fdsn-wsevent.html",
+        "https://www.seismicportal.eu/terms.html"
+      ],
+      "field_gotcha": "EMSC FDSN `fdsnws/event/1/query` returns HTTP `204` (empty body) when zero events match; depth is positive in properties and negative in GeoJSON geometry; Terms prohibit full-archive mirroring (keep rolling 365 days, M4.5+)."
+    },
+    {
+      "slug": "travel-advisories",
+      "name": "Global Travel Advisories",
+      "country": "XX",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/travel-advisories/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/travel-advisories.json",
+      "badge_endpoint": "https://millhousedata.com/badges/travel-advisories.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. Department of State Travel Advisories API",
+          "editore": "U.S. Department of State — Bureau of Consular Affairs",
+          "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+          "licenza": "https://www.usa.gov/government-copyright"
+        },
+        {
+          "nome": "UK FCDO Foreign Travel Advice (GOV.UK Content API)",
+          "editore": "Foreign, Commonwealth & Development Office (UK)",
+          "url": "https://www.gov.uk/api/content/foreign-travel-advice",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://cadataapi.state.gov/api/TravelAdvisories",
+        "https://travel.state.gov/_res/rss/TAsTWs.xml",
+        "https://www.gov.uk/api/content/foreign-travel-advice",
+        "https://www.gov.uk/api/content/foreign-travel-advice/{slug}"
+      ],
+      "field_gotcha": "State Dept HTML pages return `403` Cloudflare (use `cadataapi.state.gov`); exclude UK FCDO PDF/JPG maps containing Royal Arms."
+    },
+    {
+      "slug": "hurricanes-tsunamis",
+      "name": "Hurricane & Tsunami Tracker",
+      "country": "XX",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/hurricanes-tsunamis/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hurricanes-tsunamis.json",
+      "badge_endpoint": "https://millhousedata.com/badges/hurricanes-tsunamis.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "NOAA National Hurricane Center (NHC)",
+          "editore": "National Oceanic and Atmospheric Administration (NOAA)",
+          "url": "https://www.nhc.noaa.gov/",
+          "licenza": "https://www.weather.gov/disclaimer"
+        },
+        {
+          "nome": "U.S. Tsunami Warning System (NTWC / PTWC)",
+          "editore": "National Oceanic and Atmospheric Administration (NOAA)",
+          "url": "https://www.tsunami.gov/",
+          "licenza": "https://www.weather.gov/disclaimer"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.nhc.noaa.gov/CurrentStorms.json",
+        "https://www.nhc.noaa.gov/gtwo.xml",
+        "https://www.nhc.noaa.gov/index-at.xml",
+        "https://www.nhc.noaa.gov/index-ep.xml",
+        "https://www.nhc.noaa.gov/index-cp.xml",
+        "https://www.nhc.noaa.gov/archive/2026/",
+        "https://www.tsunami.gov/events/xml/PAAQCAP.xml",
+        "https://www.tsunami.gov/events/xml/PHEBCAP.xml"
+      ],
+      "field_gotcha": "Avoid `/archive/`, `/data/`, and `.pdf` paths on `tsunami.gov` (disallowed in `robots.txt`); use `/events/xml/{PAAQ,PHEB}{Atom,CAP}.xml`."
+    },
+    {
+      "slug": "rocket-launches",
+      "name": "Rocket Launches Today & Schedule",
+      "country": "XX",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/rocket-launches/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/rocket-launches.json",
+      "badge_endpoint": "https://millhousedata.com/badges/rocket-launches.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "The Space Devs — Launch Library 2 API",
+          "editore": "The Space Devs",
+          "url": "https://thespacedevs.com/llapi",
+          "licenza": "https://thespacedevs.com/llapi"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100",
+        "https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=50"
+      ],
+      "field_gotcha": "Launch Library 2 free tier is capped at `15 req/hour`; never republish third-party mission patches or infographics."
+    },
+    {
+      "slug": "sky-calendar",
+      "name": "Sky Calendar",
+      "country": "XX",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/sky-calendar/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sky-calendar.json",
+      "badge_endpoint": "https://millhousedata.com/badges/sky-calendar.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. Naval Observatory Astronomical Applications API",
+          "editore": "United States Naval Observatory (USNO)",
+          "url": "https://aa.usno.navy.mil/data/api",
+          "licenza": "https://www.usa.gov/government-copyright"
+        },
+        {
+          "nome": "Five Millennium Canon of Solar and Lunar Eclipses",
+          "editore": "Fred Espenak / NASA Goddard Space Flight Center",
+          "url": "https://eclipse.gsfc.nasa.gov/",
+          "licenza": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+        },
+        {
+          "nome": "IAU Meteor Data Center — Established Meteor Showers",
+          "editore": "International Astronomical Union (IAU) / Astronomical Institute SAS",
+          "url": "https://www.ta3.sk/IAUC22DB/MDC2022/",
+          "licenza": "https://www.ta3.sk/IAUC22DB/MDC2022/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://aa.usno.navy.mil/api",
+        "https://eclipse.gsfc.nasa.gov/SEcat5/SE2001-2100.html",
+        "https://eclipse.gsfc.nasa.gov/LEcat5/LE2001-2100.html",
+        "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata{anno}.txt"
+      ],
+      "field_gotcha": "USNO API v4.0.1 (`aa.usno.navy.mil/api/`) may return `5xx` on some future 2027 queries — use a circuit breaker."
+    }
+  ]
+}
