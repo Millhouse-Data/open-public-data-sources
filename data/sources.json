@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 76,
+    "trackers": 78,
     "countries": 16,
-    "primary_sources": 124
+    "primary_sources": 126
   },
   "trackers": [
     {
@@ -343,6 +343,29 @@
         "https://tie.digitraffic.fi/api/weather/v2/forecast-sections-simple/forecasts"
       ],
       "field_gotcha": "Digitraffic requires `Accept-Encoding: gzip` and a custom `Digitraffic-User` header; `tie.digitraffic.fi` v1 road endpoints are deprecated (use `weather/v2/`)."
+    },
+    {
+      "slug": "alertes-cyber",
+      "name": "Alertes et avis de cybersécurité (CERT-FR)",
+      "country": "FR",
+      "language": "fr",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/alertes-cyber/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json",
+      "badge_endpoint": "https://millhousedata.com/badges/alertes-cyber.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "CERT-FR — API JSON des alertes et avis de sécurité",
+          "editore": "Agence nationale de la sécurité des systèmes d'information (ANSSI) — CERT-FR",
+          "url": "https://www.cert.cyber.gouv.fr/openapi.json",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "bornes",
@@ -2399,6 +2422,31 @@
         "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Last24h/FeatureServer/0/query"
       ],
       "field_gotcha": "Filter NIFC WFIGS strictly to `IncidentTypeCategory = 'WF'` to exclude prescribed burns (`RX`)."
+    },
+    {
+      "slug": "cyber-alerts",
+      "name": "Actively Exploited Vulnerabilities (CISA KEV)",
+      "country": "XX",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/cyber-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cyber-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/cyber-alerts.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "CISA Known Exploited Vulnerabilities Catalog (cisagov/kev-data)",
+          "editore": "Cybersecurity and Infrastructure Security Agency (CISA)",
+          "url": "https://github.com/cisagov/kev-data",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "asteroids",

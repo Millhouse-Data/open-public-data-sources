@@ -4,6 +4,7 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Actively Exploited Vulnerabilities (CISA KEV)](#cyber-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cyber-alerts.json)](https://millhousedata.com/cyber-alerts/) | [Live](https://millhousedata.com/cyber-alerts/) |
 | [Asteroids & Fireballs](#asteroids) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/asteroids.json)](https://millhousedata.com/asteroids/) | [Live](https://millhousedata.com/asteroids/) |
 | [Aurora & Northern Lights Forecast](#aurora) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/aurora.json)](https://millhousedata.com/aurora/) | [Live](https://millhousedata.com/aurora/) |
 | [Earthquakes Worldwide](#earthquakes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/earthquakes.json)](https://millhousedata.com/earthquakes/) | [Live](https://millhousedata.com/earthquakes/) |
@@ -13,6 +14,21 @@
 | [Sky Calendar](#sky-calendar) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sky-calendar.json)](https://millhousedata.com/sky-calendar/) | [Live](https://millhousedata.com/sky-calendar/) |
 
 ---
+
+### <a id="cyber-alerts"></a>Actively Exploited Vulnerabilities (CISA KEV)
+
+[![Actively Exploited Vulnerabilities (CISA KEV)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cyber-alerts.json)](https://millhousedata.com/cyber-alerts/)
+
+- **Live Tracker:** https://millhousedata.com/cyber-alerts/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Cybersecurity and Infrastructure Security Agency (CISA)** — [CISA Known Exploited Vulnerabilities Catalog (cisagov/kev-data)](https://github.com/cisagov/kev-data) (`https://creativecommons.org/publicdomain/zero/1.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json`
 
 ### <a id="asteroids"></a>Asteroids & Fireballs
 

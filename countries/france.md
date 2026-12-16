@@ -4,6 +4,7 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Alertes et avis de cybersécurité (CERT-FR)](#alertes-cyber) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/) | [Live](https://millhousedata.com/alertes-cyber/) |
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
 | [Hygiène Alimentaire France](#hygiene-alimentaire) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/) | [Live](https://millhousedata.com/hygiene-alimentaire/) |
 | [Info trafic & perturbations SNCF](#trafic) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic.json)](https://millhousedata.com/trafic/) | [Live](https://millhousedata.com/trafic/) |
@@ -15,6 +16,21 @@
 | [Vigilance Météo-France & qualité de l'air](#vigilance) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vigilance.json)](https://millhousedata.com/vigilance/) | [Live](https://millhousedata.com/vigilance/) |
 
 ---
+
+### <a id="alertes-cyber"></a>Alertes et avis de cybersécurité (CERT-FR)
+
+[![Alertes et avis de cybersécurité (CERT-FR)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/)
+
+- **Live Tracker:** https://millhousedata.com/alertes-cyber/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `fr` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Agence nationale de la sécurité des systèmes d'information (ANSSI) — CERT-FR** — [CERT-FR — API JSON des alertes et avis de sécurité](https://www.cert.cyber.gouv.fr/openapi.json) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="bornes"></a>Bornes de recharge en France
 
