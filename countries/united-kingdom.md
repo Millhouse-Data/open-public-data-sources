@@ -9,8 +9,10 @@
 | [England Sewage Spills](#uk-sewage) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-sewage.json)](https://millhousedata.com/uk-sewage/) | [Live](https://millhousedata.com/uk-sewage/) |
 | [Great Britain Electricity Grid & Carbon Intensity](#uk-grid) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-grid.json)](https://millhousedata.com/uk-grid/) | [Live](https://millhousedata.com/uk-grid/) |
 | [London Tube Status](#london-tube) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/london-tube.json)](https://millhousedata.com/london-tube/) | [Live](https://millhousedata.com/london-tube/) |
+| [UK Crime Statistics by Police Force & Neighbourhood](#uk-crime) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-crime.json)](https://millhousedata.com/uk-crime/) | [Live](https://millhousedata.com/uk-crime/) |
 | [UK Food Hygiene Ratings](#food-hygiene) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json)](https://millhousedata.com/food-hygiene/) | [Live](https://millhousedata.com/food-hygiene/) |
 | [UK Food Recalls & Alerts](#food-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json)](https://millhousedata.com/food-alerts/) | [Live](https://millhousedata.com/food-alerts/) |
+| [UK House Prices by Area: Average Price & Trends](#uk-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-house-prices.json)](https://millhousedata.com/uk-house-prices/) | [Live](https://millhousedata.com/uk-house-prices/) |
 | [UK MOT Pass Rates & Car Reliability](#uk-mot-pass-rates) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-mot-pass-rates.json)](https://millhousedata.com/uk-mot-pass-rates/) | [Live](https://millhousedata.com/uk-mot-pass-rates/) |
 | [UK Product Safety Alerts & Recalls](#uk-product-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-product-recalls.json)](https://millhousedata.com/uk-product-recalls/) | [Live](https://millhousedata.com/uk-product-recalls/) |
 
@@ -108,6 +110,21 @@
 - `https://api.tfl.gov.uk/StopPoint/Mode/tube,overground,dlr,elizabeth-line/Disruption`
 - `https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service`
 
+### <a id="uk-crime"></a>UK Crime Statistics by Police Force & Neighbourhood
+
+[![UK Crime Statistics by Police Force & Neighbourhood](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-crime.json)](https://millhousedata.com/uk-crime/)
+
+- **Live Tracker:** https://millhousedata.com/uk-crime/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Single Online Home National Digital Team (UK Police)** — [data.police.uk Police API (street-level crimes, forces and neighbourhoods)](https://data.police.uk/docs/) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.police.uk/api`
+
 ### <a id="food-hygiene"></a>UK Food Hygiene Ratings
 
 [![UK Food Hygiene Ratings](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json)](https://millhousedata.com/food-hygiene/)
@@ -142,6 +159,24 @@
 - `https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`
 
 **Field Gotcha:** `alerts.food.gov.uk` returns `403`; on `data.food.gov.uk/food-alerts/id.json` use `mineq-created=`/`mineq-modified=` (`since=` returns HTTP `400`). Never republish `relatedMedia` PDFs.
+
+### <a id="uk-house-prices"></a>UK House Prices by Area: Average Price & Trends
+
+[![UK House Prices by Area: Average Price & Trends](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-house-prices.json)](https://millhousedata.com/uk-house-prices/)
+
+- **Live Tracker:** https://millhousedata.com/uk-house-prices/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **HM Land Registry** — [UK House Price Index: data downloads (full file)](https://www.gov.uk/government/collections/uk-house-price-index-reports) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Office for National Statistics (ONS Open Geography Portal)** — [Local Authority District to Region and County lookups (2024)](https://geoportal.statistics.gov.uk/) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.gov.uk/api/content/government/collections/uk-house-price-index-reports`
+- `https://www.gov.uk/api/content`
+- `https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/`
 
 ### <a id="uk-mot-pass-rates"></a>UK MOT Pass Rates & Car Reliability
 

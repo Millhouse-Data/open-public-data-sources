@@ -5,7 +5,7 @@
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
 | [Calendario scioperi trasporti](#scioperi) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scioperi.json)](https://calendarioscioperi.it/) | [Live](https://calendarioscioperi.it/) |
-| [Colonnine di ricarica in Veneto](#colonnine) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/) | [Live](https://colonnineoggi.it/) |
+| [Colonnine di ricarica in Italia](#colonnine) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/) | [Live](https://colonnineoggi.it/) |
 | [Dolomiten & Südtirol Skigebiete](#dolomiten-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomiten-ski.json)](https://millhousedata.com/dolomiten-ski/) | [Live](https://millhousedata.com/dolomiten-ski/) |
 | [Dolomites & South Tyrol Ski Status](#dolomites-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomites-ski.json)](https://millhousedata.com/dolomites-ski/) | [Live](https://millhousedata.com/dolomites-ski/) |
 | [Elezioni e referendum in Italia](#elezioni) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elezioni.json)](https://millhousedata.com/elezioni/) | [Live](https://millhousedata.com/elezioni/) |
@@ -19,6 +19,7 @@
 | [Richiami alimentari e prodotti ritirati oggi](#richiami) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/richiami.json)](https://richiamioggi.it/) | [Live](https://richiamioggi.it/) |
 | [Sagre e fiere in Italia](#sagre-fiere) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sagre-fiere.json)](https://millhousedata.com/sagre-fiere/) | [Live](https://millhousedata.com/sagre-fiere/) |
 | [Scuole in Italia: anagrafica, indirizzi e tempo pieno](#scuole) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scuole.json)](https://millhousedata.com/scuole/) | [Live](https://millhousedata.com/scuole/) |
+| [Tassi BCE, €STR e tassi dei mutui in Italia](#tassi-mutui) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tassi-mutui.json)](https://millhousedata.com/tassi-mutui/) | [Live](https://millhousedata.com/tassi-mutui/) |
 
 ---
 
@@ -38,9 +39,9 @@
 - `https://scioperi.mit.gov.it/scioperi`
 - `https://scioperi.mit.gov.it/mit2/public/scioperi`
 
-### <a id="colonnine"></a>Colonnine di ricarica in Veneto
+### <a id="colonnine"></a>Colonnine di ricarica in Italia
 
-[![Colonnine di ricarica in Veneto](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/)
+[![Colonnine di ricarica in Italia](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/)
 
 - **Live Tracker:** https://colonnineoggi.it/
 - **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
@@ -53,7 +54,7 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://overpass-api.de/api/interpreter`
-- `https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf`
+- `https://download.geofabrik.de/europe/italy-latest.osm.pbf`
 - `https://api.github.com/repos/openchargemap/ocm-export/git/trees/{sha}`
 - `https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/{percorso}`
 - `https://www.openstreetmap.org/edit`
@@ -354,3 +355,18 @@
 - `https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFESTAT20262720260901.csv`
 - `https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFEPAR20262720260901.csv`
 - `https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/ALUSECGRADOINDSTA20242520250831.csv`
+
+### <a id="tassi-mutui"></a>Tassi BCE, €STR e tassi dei mutui in Italia
+
+[![Tassi BCE, €STR e tassi dei mutui in Italia](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tassi-mutui.json)](https://millhousedata.com/tassi-mutui/)
+
+- **Live Tracker:** https://millhousedata.com/tassi-mutui/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `it` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Banca Centrale Europea (BCE)** — [ECB Data Portal – API SDMX (serie FM, EST, EXR, MIR)](https://data.ecb.europa.eu/) (`https://www.ecb.europa.eu/home/disclaimer/html/index.en.html`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data-api.ecb.europa.eu/service/data`

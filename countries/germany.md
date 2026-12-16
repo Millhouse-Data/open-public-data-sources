@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Amtliche Wetterwarnungen Deutschland (DWD)](#wetterwarnungen) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/) | [Live](https://millhousedata.com/wetterwarnungen/) |
 | [Ladesäulen & Ladestationen in Deutschland](#ladesaeulen) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/) | [Live](https://millhousedata.com/ladesaeulen/) |
+| [Luftqualität in Deutschland aktuell (UBA-Messwerte)](#luftqualitaet) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json)](https://millhousedata.com/luftqualitaet/) | [Live](https://millhousedata.com/luftqualitaet/) |
 | [Pegelstände & Hochwasser in Deutschland](#hochwasser) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json)](https://millhousedata.com/hochwasser/) | [Live](https://millhousedata.com/hochwasser/) |
 
 ---
@@ -43,6 +44,21 @@
 - `https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html`
 
 **Field Gotcha:** Apply strict GDPR filtering on `Betreiber`: mask sole proprietors/private individuals and truncate coordinates to 3 decimals.
+
+### <a id="luftqualitaet"></a>Luftqualität in Deutschland aktuell (UBA-Messwerte)
+
+[![Luftqualität in Deutschland aktuell (UBA-Messwerte)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json)](https://millhousedata.com/luftqualitaet/)
+
+- **Live Tracker:** https://millhousedata.com/luftqualitaet/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `de` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Umweltbundesamt (UBA) mit Daten der Messnetze der Länder und des Bundes** — [Luftdaten-API des Umweltbundesamtes (Luftqualitätsindex und Stundenwerte)](https://luftdaten.umweltbundesamt.de/api/air-data/v4/doc) (`https://www.govdata.de/dl-de/by-2-0`)
+
+**Keyless Endpoints / Feeds:**
+- `https://luftdaten.umweltbundesamt.de/api/air-data/v4`
 
 ### <a id="hochwasser"></a>Pegelstände & Hochwasser in Deutschland
 

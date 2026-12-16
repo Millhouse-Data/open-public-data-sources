@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 78,
+    "trackers": 86,
     "countries": 16,
-    "primary_sources": 126
+    "primary_sources": 136
   },
   "trackers": [
     {
@@ -447,6 +447,38 @@
       "field_gotcha": ""
     },
     {
+      "slug": "loyers",
+      "name": "Loyers moyens en France par commune",
+      "country": "FR",
+      "language": "fr",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/loyers/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/loyers.json",
+      "badge_endpoint": "https://millhousedata.com/badges/loyers.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Carte des loyers : indicateurs de loyers d'annonce par commune",
+          "editore": "Ministère de la Transition écologique (DHUP)",
+          "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "API Découpage administratif (communes, départements, régions, population)",
+          "editore": "Direction interministérielle du numérique (DINUM) / INSEE",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.data.gouv.fr/api/1/datasets/?q=carte+des+loyers+indicateurs+de+loyers+par+commune&page_size=20",
+        "https://geo.api.gouv.fr"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "lycees-colleges",
       "name": "Lycées et collèges en France",
       "country": "FR",
@@ -695,6 +727,31 @@
       "field_gotcha": "Apply strict GDPR filtering on `Betreiber`: mask sole proprietors/private individuals and truncate coordinates to 3 decimals."
     },
     {
+      "slug": "luftqualitaet",
+      "name": "Luftqualität in Deutschland aktuell (UBA-Messwerte)",
+      "country": "DE",
+      "language": "de",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/luftqualitaet/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json",
+      "badge_endpoint": "https://millhousedata.com/badges/luftqualitaet.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Luftdaten-API des Umweltbundesamtes (Luftqualitätsindex und Stundenwerte)",
+          "editore": "Umweltbundesamt (UBA) mit Daten der Messnetze der Länder und des Bundes",
+          "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/doc",
+          "licenza": "https://www.govdata.de/dl-de/by-2-0"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://luftdaten.umweltbundesamt.de/api/air-data/v4"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "hochwasser",
       "name": "Pegelstände & Hochwasser in Deutschland",
       "country": "DE",
@@ -797,7 +854,7 @@
     },
     {
       "slug": "colonnine",
-      "name": "Colonnine di ricarica in Veneto",
+      "name": "Colonnine di ricarica in Italia",
       "country": "IT",
       "language": "it",
       "hub": "energy-fuel",
@@ -823,7 +880,7 @@
       ],
       "keyless_endpoints": [
         "https://overpass-api.de/api/interpreter",
-        "https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf",
+        "https://download.geofabrik.de/europe/italy-latest.osm.pbf",
         "https://api.github.com/repos/openchargemap/ocm-export/git/trees/{sha}",
         "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/{percorso}",
         "https://www.openstreetmap.org/edit",
@@ -1472,6 +1529,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "tassi-mutui",
+      "name": "Tassi BCE, €STR e tassi dei mutui in Italia",
+      "country": "IT",
+      "language": "it",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/tassi-mutui/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tassi-mutui.json",
+      "badge_endpoint": "https://millhousedata.com/badges/tassi-mutui.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "ECB Data Portal – API SDMX (serie FM, EST, EXR, MIR)",
+          "editore": "Banca Centrale Europea (BCE)",
+          "url": "https://data.ecb.europa.eu/",
+          "licenza": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data-api.ecb.europa.eu/service/data"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "ov-storingen",
       "name": "OV-storingen & treinen in Nederland",
       "country": "NL",
@@ -1790,6 +1872,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "uk-crime",
+      "name": "UK Crime Statistics by Police Force & Neighbourhood",
+      "country": "GB",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/uk-crime/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-crime.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-crime.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "data.police.uk Police API (street-level crimes, forces and neighbourhoods)",
+          "editore": "Single Online Home National Digital Team (UK Police)",
+          "url": "https://data.police.uk/docs/",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.police.uk/api"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "food-hygiene",
       "name": "UK Food Hygiene Ratings",
       "country": "GB",
@@ -1841,6 +1948,39 @@
         "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
       ],
       "field_gotcha": "`alerts.food.gov.uk` returns `403`; on `data.food.gov.uk/food-alerts/id.json` use `mineq-created=`/`mineq-modified=` (`since=` returns HTTP `400`). Never republish `relatedMedia` PDFs."
+    },
+    {
+      "slug": "uk-house-prices",
+      "name": "UK House Prices by Area: Average Price & Trends",
+      "country": "GB",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/uk-house-prices/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-house-prices.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-house-prices.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "UK House Price Index: data downloads (full file)",
+          "editore": "HM Land Registry",
+          "url": "https://www.gov.uk/government/collections/uk-house-price-index-reports",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Local Authority District to Region and County lookups (2024)",
+          "editore": "Office for National Statistics (ONS Open Geography Portal)",
+          "url": "https://geoportal.statistics.gov.uk/",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.gov.uk/api/content/government/collections/uk-house-price-index-reports",
+        "https://www.gov.uk/api/content",
+        "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "uk-mot-pass-rates",
@@ -1996,6 +2136,31 @@
       "field_gotcha": "`www.faa.gov` returns `403` (Akamai WAF); use `nasstatus.faa.gov/api/*` (`robots.txt` open) and filter out general-aviation `freeForm` NOTAM phone numbers."
     },
     {
+      "slug": "us-bank-complaints",
+      "name": "US Bank & Credit Card Complaints by Company (CFPB Data)",
+      "country": "US",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/us-bank-complaints/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-bank-complaints.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-bank-complaints.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Consumer Complaint Database (Search API v1, aggregations)",
+          "editore": "Consumer Financial Protection Bureau (CFPB)",
+          "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "border-wait-times",
       "name": "US Border Wait Times",
       "country": "US",
@@ -2129,6 +2294,57 @@
         "https://waterservices.usgs.gov/nwis/iv/"
       ],
       "field_gotcha": "USDM `/data/` PNG/GIF maps are disallowed in `robots.txt`; use `usdmdataservices.unl.edu` REST JSON/CSV."
+    },
+    {
+      "slug": "us-rent-prices",
+      "name": "US Fair Market Rents by State, County & ZIP Code (HUD)",
+      "country": "US",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/us-rent-prices/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rent-prices.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-rent-prices.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Fair Market Rents and Small Area Fair Market Rents (HUD eGIS Open Data)",
+          "editore": "U.S. Department of Housing and Urban Development (HUD)",
+          "url": "https://hudgis-hud.opendata.arcgis.com/",
+          "licenza": "https://www.usa.gov/government-works"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Fair_Market_Rents/FeatureServer/0",
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/HUD_PDR_Small_Area_Fair_Market_Rents/FeatureServer/1"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-house-prices",
+      "name": "US House Prices by State & Metro Area",
+      "country": "US",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/us-house-prices/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-house-prices.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-house-prices.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "FHFA House Price Index Datasets (all-transactions, quarterly)",
+          "editore": "Federal Housing Finance Agency (FHFA)",
+          "url": "https://www.fhfa.gov/data/hpi/datasets",
+          "licenza": "https://www.usa.gov/government-works"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.fhfa.gov/hpi/download/quarterly_datasets/"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "us-transit-alerts",

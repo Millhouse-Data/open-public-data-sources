@@ -7,10 +7,13 @@
 | [California Roads & Passes](#california-roads) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/california-roads.json)](https://millhousedata.com/california-roads/) | [Live](https://millhousedata.com/california-roads/) |
 | [NYC Subway & Transit Service Alerts](#nyc-subway-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-subway-alerts.json)](https://millhousedata.com/nyc-subway-alerts/) | [Live](https://millhousedata.com/nyc-subway-alerts/) |
 | [US Airport & Flight Delays Today](#us-airports) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-airports.json)](https://millhousedata.com/us-airports/) | [Live](https://millhousedata.com/us-airports/) |
+| [US Bank & Credit Card Complaints by Company (CFPB Data)](#us-bank-complaints) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-bank-complaints.json)](https://millhousedata.com/us-bank-complaints/) | [Live](https://millhousedata.com/us-bank-complaints/) |
 | [US Border Wait Times](#border-wait-times) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/border-wait-times.json)](https://millhousedata.com/border-wait-times/) | [Live](https://millhousedata.com/border-wait-times/) |
 | [US Car & Vehicle Recalls](#recalls) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/recalls.json)](https://millhousedata.com/recalls/) | [Live](https://millhousedata.com/recalls/) |
 | [US Colleges & Universities](#us-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-colleges.json)](https://millhousedata.com/us-colleges/) | [Live](https://millhousedata.com/us-colleges/) |
 | [US Drought Monitor & Reservoir Levels](#us-drought) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-drought.json)](https://millhousedata.com/us-drought/) | [Live](https://millhousedata.com/us-drought/) |
+| [US Fair Market Rents by State, County & ZIP Code (HUD)](#us-rent-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rent-prices.json)](https://millhousedata.com/us-rent-prices/) | [Live](https://millhousedata.com/us-rent-prices/) |
+| [US House Prices by State & Metro Area](#us-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-house-prices.json)](https://millhousedata.com/us-house-prices/) | [Live](https://millhousedata.com/us-house-prices/) |
 | [US Metro & Rail Transit Alerts](#us-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-transit-alerts.json)](https://millhousedata.com/us-transit-alerts/) | [Live](https://millhousedata.com/us-transit-alerts/) |
 | [US River Levels & Flood Stages](#us-rivers) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rivers.json)](https://millhousedata.com/us-rivers/) | [Live](https://millhousedata.com/us-rivers/) |
 | [US Salaries & Wages by Job, State & City](#us-salaries) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-salaries.json)](https://millhousedata.com/us-salaries/) | [Live](https://millhousedata.com/us-salaries/) |
@@ -84,6 +87,21 @@
 - `https://nasstatus.faa.gov/api/enroute-events`
 
 **Field Gotcha:** `www.faa.gov` returns `403` (Akamai WAF); use `nasstatus.faa.gov/api/*` (`robots.txt` open) and filter out general-aviation `freeForm` NOTAM phone numbers.
+
+### <a id="us-bank-complaints"></a>US Bank & Credit Card Complaints by Company (CFPB Data)
+
+[![US Bank & Credit Card Complaints by Company (CFPB Data)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-bank-complaints.json)](https://millhousedata.com/us-bank-complaints/)
+
+- **Live Tracker:** https://millhousedata.com/us-bank-complaints/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Consumer Financial Protection Bureau (CFPB)** — [Consumer Complaint Database (Search API v1, aggregations)](https://www.consumerfinance.gov/data-research/consumer-complaints/) (`https://creativecommons.org/publicdomain/zero/1.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/`
 
 ### <a id="border-wait-times"></a>US Border Wait Times
 
@@ -163,6 +181,37 @@
 - `https://waterservices.usgs.gov/nwis/iv/`
 
 **Field Gotcha:** USDM `/data/` PNG/GIF maps are disallowed in `robots.txt`; use `usdmdataservices.unl.edu` REST JSON/CSV.
+
+### <a id="us-rent-prices"></a>US Fair Market Rents by State, County & ZIP Code (HUD)
+
+[![US Fair Market Rents by State, County & ZIP Code (HUD)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rent-prices.json)](https://millhousedata.com/us-rent-prices/)
+
+- **Live Tracker:** https://millhousedata.com/us-rent-prices/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **U.S. Department of Housing and Urban Development (HUD)** — [Fair Market Rents and Small Area Fair Market Rents (HUD eGIS Open Data)](https://hudgis-hud.opendata.arcgis.com/) (`https://www.usa.gov/government-works`)
+
+**Keyless Endpoints / Feeds:**
+- `https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Fair_Market_Rents/FeatureServer/0`
+- `https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/HUD_PDR_Small_Area_Fair_Market_Rents/FeatureServer/1`
+
+### <a id="us-house-prices"></a>US House Prices by State & Metro Area
+
+[![US House Prices by State & Metro Area](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-house-prices.json)](https://millhousedata.com/us-house-prices/)
+
+- **Live Tracker:** https://millhousedata.com/us-house-prices/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Federal Housing Finance Agency (FHFA)** — [FHFA House Price Index Datasets (all-transactions, quarterly)](https://www.fhfa.gov/data/hpi/datasets) (`https://www.usa.gov/government-works`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.fhfa.gov/hpi/download/quarterly_datasets/`
 
 ### <a id="us-transit-alerts"></a>US Metro & Rail Transit Alerts
 

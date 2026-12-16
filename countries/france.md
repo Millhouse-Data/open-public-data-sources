@@ -8,6 +8,7 @@
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
 | [Hygiène Alimentaire France](#hygiene-alimentaire) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/) | [Live](https://millhousedata.com/hygiene-alimentaire/) |
 | [Info trafic & perturbations SNCF](#trafic) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic.json)](https://millhousedata.com/trafic/) | [Live](https://millhousedata.com/trafic/) |
+| [Loyers moyens en France par commune](#loyers) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/loyers.json)](https://millhousedata.com/loyers/) | [Live](https://millhousedata.com/loyers/) |
 | [Lycées et collèges en France](#lycees-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/lycees-colleges.json)](https://millhousedata.com/lycees-colleges/) | [Live](https://millhousedata.com/lycees-colleges/) |
 | [Perturbations & grèves transports urbains](#transports-urbains) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/transports-urbains.json)](https://millhousedata.com/transports-urbains/) | [Live](https://millhousedata.com/transports-urbains/) |
 | [Prix des carburants en France](#carburants) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/carburants.json)](https://millhousedata.com/carburants/) | [Live](https://millhousedata.com/carburants/) |
@@ -84,6 +85,23 @@
 - `https://proxy.transport.data.gouv.fr/resource/sncf-siri-lite-situation-exchange`
 - `https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip`
 - `https://transport.data.gouv.fr/datasets/horaires-sncf`
+
+### <a id="loyers"></a>Loyers moyens en France par commune
+
+[![Loyers moyens en France par commune](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/loyers.json)](https://millhousedata.com/loyers/)
+
+- **Live Tracker:** https://millhousedata.com/loyers/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministère de la Transition écologique (DHUP)** — [Carte des loyers : indicateurs de loyers d'annonce par commune](https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Direction interministérielle du numérique (DINUM) / INSEE** — [API Découpage administratif (communes, départements, régions, population)](https://geo.api.gouv.fr/decoupage-administratif) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.data.gouv.fr/api/1/datasets/?q=carte+des+loyers+indicateurs+de+loyers+par+commune&page_size=20`
+- `https://geo.api.gouv.fr`
 
 ### <a id="lycees-colleges"></a>Lycées et collèges en France
 
