@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [California Roads & Passes](#california-roads) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/california-roads.json)](https://millhousedata.com/california-roads/) | [Live](https://millhousedata.com/california-roads/) |
 | [NYC Subway & Transit Service Alerts](#nyc-subway-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-subway-alerts.json)](https://millhousedata.com/nyc-subway-alerts/) | [Live](https://millhousedata.com/nyc-subway-alerts/) |
+| [Restaurant Health Inspections: NYC, Chicago & Seattle](#us-restaurant-inspections) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-restaurant-inspections.json)](https://millhousedata.com/us-restaurant-inspections/) | [Live](https://millhousedata.com/us-restaurant-inspections/) |
 | [US Airport & Flight Delays Today](#us-airports) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-airports.json)](https://millhousedata.com/us-airports/) | [Live](https://millhousedata.com/us-airports/) |
 | [US Bank & Credit Card Complaints by Company (CFPB Data)](#us-bank-complaints) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-bank-complaints.json)](https://millhousedata.com/us-bank-complaints/) | [Live](https://millhousedata.com/us-bank-complaints/) |
 | [US Border Wait Times](#border-wait-times) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/border-wait-times.json)](https://millhousedata.com/border-wait-times/) | [Live](https://millhousedata.com/border-wait-times/) |
@@ -67,6 +68,25 @@
 - `https://www.mta.info/developers`
 
 **Field Gotcha:** MTA GTFS-RT requires zero MTA graphic IP (never use registered circular/diamond line bullets).
+
+### <a id="us-restaurant-inspections"></a>Restaurant Health Inspections: NYC, Chicago & Seattle
+
+[![Restaurant Health Inspections: NYC, Chicago & Seattle](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-restaurant-inspections.json)](https://millhousedata.com/us-restaurant-inspections/)
+
+- **Live Tracker:** https://millhousedata.com/us-restaurant-inspections/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **NYC Department of Health and Mental Hygiene (DOHMH) — NYC Open Data** — [DOHMH New York City Restaurant Inspection Results](https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j) (`https://opendata.cityofnewyork.us/overview/`)
+- **City of Chicago — Department of Public Health** — [Chicago Food Inspections](https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5) (`https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html`)
+- **Public Health — Seattle & King County** — [Food Establishment Inspection Data](https://data.kingcounty.gov/Health-Wellness/Food-Establishment-Inspection-Data/r878-4sxa) (`https://creativecommons.org/publicdomain/mark/1.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.cityofnewyork.us/resource/43nn-pn8j.csv`
+- `https://data.cityofchicago.org/resource/4ijn-s7e5.csv`
+- `https://data.kingcounty.gov/resource/r878-4sxa.csv`
 
 ### <a id="us-airports"></a>US Airport & Flight Delays Today
 

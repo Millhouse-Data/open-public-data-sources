@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 86,
-    "countries": 16,
-    "primary_sources": 136
+    "trackers": 91,
+    "countries": 19,
+    "primary_sources": 144
   },
   "trackers": [
     {
@@ -796,6 +796,31 @@
         "https://warnung.bund.de/api31/dwd/mapData.json",
         "https://warnung.bund.de/api31/warnings/{id}.json",
         "https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "hong-kong-typhoon",
+      "name": "Hong Kong Typhoon Signal & Rainstorm Warning",
+      "country": "HK",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/hong-kong-typhoon/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hong-kong-typhoon.json",
+      "badge_endpoint": "https://millhousedata.com/badges/hong-kong-typhoon.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Hong Kong Observatory RSS feeds (weather warnings, current weather, forecasts)",
+          "editore": "The Government of the Hong Kong Special Administrative Region, Hong Kong Observatory",
+          "url": "https://data.gov.hk/en-data/dataset/hk-hko-rss-weather-warning-summary",
+          "licenza": "https://data.gov.hk/en/terms-and-conditions"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://rss.weather.gov.hk/rss/"
       ],
       "field_gotcha": ""
     },
@@ -1664,6 +1689,69 @@
       "field_gotcha": "Entur SIRI-SX requires `ET-Client-Name` header and `<= 4 req/min`; strip support phone/email strings from alert descriptions."
     },
     {
+      "slug": "polska-powietrze",
+      "name": "Jakość powietrza w Polsce i ostrzeżenia IMGW",
+      "country": "PL",
+      "language": "pl",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/polska-powietrze/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/polska-powietrze.json",
+      "badge_endpoint": "https://millhousedata.com/badges/polska-powietrze.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "API Jakość Powietrza GIOŚ (stacje, indeks jakości powietrza, dane zagregowane PM10, przekroczenia)",
+          "editore": "Główny Inspektorat Ochrony Środowiska (GIOŚ)",
+          "url": "https://powietrze.gios.gov.pl/pjp/content/api",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Dane publiczne IMGW-PIB (ostrzeżenia meteorologiczne i hydrologiczne, dane synoptyczne, dane hydrologiczne)",
+          "editore": "Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy (IMGW-PIB)",
+          "url": "https://danepubliczne.imgw.pl/",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.gios.gov.pl/pjp-api/v1/rest",
+        "https://danepubliczne.imgw.pl/api/data"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "singapore-haze-dengue",
+      "name": "Singapore Haze & Dengue Today: PSI, PM2.5 and Dengue Clusters",
+      "country": "SG",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/singapore-haze-dengue/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/singapore-haze-dengue.json",
+      "badge_endpoint": "https://millhousedata.com/badges/singapore-haze-dengue.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Pollutant Standards Index (PSI) and PM2.5 real-time API",
+          "editore": "National Environment Agency (NEA), via data.gov.sg",
+          "url": "https://data.gov.sg/",
+          "licenza": "https://data.gov.sg/open-data-licence"
+        },
+        {
+          "nome": "Dengue Clusters (GeoJSON)",
+          "editore": "National Environment Agency (NEA), via data.gov.sg",
+          "url": "https://data.gov.sg/",
+          "licenza": "https://data.gov.sg/open-data-licence"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api-open.data.gov.sg"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "trenes-espana",
       "name": "Trenes en España: incidencias y huelgas",
       "country": "ES",
@@ -1690,6 +1778,33 @@
         "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
         "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
         "https://data.renfe.com/dataset/incidencias-avisos"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "trafico-espana",
+      "name": "Tráfico en España: incidencias y carreteras cortadas",
+      "country": "ES",
+      "language": "es",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/trafico-espana/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafico-espana.json",
+      "badge_endpoint": "https://millhousedata.com/badges/trafico-espana.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Incidencias de tráfico (SRTI) en formato DATEX II — Punto de Acceso Nacional de Tráfico y Movilidad",
+          "editore": "Dirección General de Tráfico (DGT)",
+          "url": "https://nap.dgt.es/",
+          "licenza": "http://www.opendefinition.org/licenses/cc-by"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
+        "https://nap.dgt.es/",
+        "https://datos.gob.es/es/catalogo/e00130502-incidencias-de-trafico-srti-en-formato-lod-datex-ii1"
       ],
       "field_gotcha": ""
     },
@@ -2106,6 +2221,45 @@
         "https://www.mta.info/developers"
       ],
       "field_gotcha": "MTA GTFS-RT requires zero MTA graphic IP (never use registered circular/diamond line bullets)."
+    },
+    {
+      "slug": "us-restaurant-inspections",
+      "name": "Restaurant Health Inspections: NYC, Chicago & Seattle",
+      "country": "US",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/us-restaurant-inspections/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-restaurant-inspections.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-restaurant-inspections.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "DOHMH New York City Restaurant Inspection Results",
+          "editore": "NYC Department of Health and Mental Hygiene (DOHMH) — NYC Open Data",
+          "url": "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j",
+          "licenza": "https://opendata.cityofnewyork.us/overview/"
+        },
+        {
+          "nome": "Chicago Food Inspections",
+          "editore": "City of Chicago — Department of Public Health",
+          "url": "https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5",
+          "licenza": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html"
+        },
+        {
+          "nome": "Food Establishment Inspection Data",
+          "editore": "Public Health — Seattle & King County",
+          "url": "https://data.kingcounty.gov/Health-Wellness/Food-Establishment-Inspection-Data/r878-4sxa",
+          "licenza": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.cityofnewyork.us/resource/43nn-pn8j.csv",
+        "https://data.cityofchicago.org/resource/4ijn-s7e5.csv",
+        "https://data.kingcounty.gov/resource/r878-4sxa.csv"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "us-airports",
