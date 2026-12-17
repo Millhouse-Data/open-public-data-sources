@@ -9,6 +9,7 @@
 | [England Sewage Spills](#uk-sewage) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-sewage.json)](https://millhousedata.com/uk-sewage/) | [Live](https://millhousedata.com/uk-sewage/) |
 | [Great Britain Electricity Grid & Carbon Intensity](#uk-grid) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-grid.json)](https://millhousedata.com/uk-grid/) | [Live](https://millhousedata.com/uk-grid/) |
 | [London Tube Status](#london-tube) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/london-tube.json)](https://millhousedata.com/london-tube/) | [Live](https://millhousedata.com/london-tube/) |
+| [UK Baby Names: Official Rankings for England & Wales](#uk-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-baby-names.json)](https://millhousedata.com/uk-baby-names/) | [Live](https://millhousedata.com/uk-baby-names/) |
 | [UK Crime Statistics by Police Force & Neighbourhood](#uk-crime) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-crime.json)](https://millhousedata.com/uk-crime/) | [Live](https://millhousedata.com/uk-crime/) |
 | [UK Food Hygiene Ratings](#food-hygiene) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json)](https://millhousedata.com/food-hygiene/) | [Live](https://millhousedata.com/food-hygiene/) |
 | [UK Food Recalls & Alerts](#food-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json)](https://millhousedata.com/food-alerts/) | [Live](https://millhousedata.com/food-alerts/) |
@@ -109,6 +110,25 @@
 - `https://api.tfl.gov.uk/Line/{ids}/Status/{da}/to/{a}`
 - `https://api.tfl.gov.uk/StopPoint/Mode/tube,overground,dlr,elizabeth-line/Disruption`
 - `https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service`
+
+### <a id="uk-baby-names"></a>UK Baby Names: Official Rankings for England & Wales
+
+[![UK Baby Names: Official Rankings for England & Wales](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-baby-names.json)](https://millhousedata.com/uk-baby-names/)
+
+- **Live Tracker:** https://millhousedata.com/uk-baby-names/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Office for National Statistics (ONS)** — [Baby names in England and Wales: from 1996](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Office for National Statistics (ONS)** — [Baby names for boys in England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsboys) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Office for National Statistics (ONS)** — [Baby names for girls in England and Wales](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsgirls) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996`
+- `https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsboys`
+- `https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsgirls`
 
 ### <a id="uk-crime"></a>UK Crime Statistics by Police Force & Neighbourhood
 

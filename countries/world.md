@@ -7,6 +7,7 @@
 | [Actively Exploited Vulnerabilities (CISA KEV)](#cyber-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cyber-alerts.json)](https://millhousedata.com/cyber-alerts/) | [Live](https://millhousedata.com/cyber-alerts/) |
 | [Asteroids & Fireballs](#asteroids) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/asteroids.json)](https://millhousedata.com/asteroids/) | [Live](https://millhousedata.com/asteroids/) |
 | [Aurora & Northern Lights Forecast](#aurora) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/aurora.json)](https://millhousedata.com/aurora/) | [Live](https://millhousedata.com/aurora/) |
+| [Cruise Ship Sanitation Scores & Outbreaks](#cruise-sanitation) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cruise-sanitation.json)](https://millhousedata.com/cruise-sanitation/) | [Live](https://millhousedata.com/cruise-sanitation/) |
 | [Earthquakes Worldwide](#earthquakes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/earthquakes.json)](https://millhousedata.com/earthquakes/) | [Live](https://millhousedata.com/earthquakes/) |
 | [Global Travel Advisories](#travel-advisories) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/travel-advisories.json)](https://millhousedata.com/travel-advisories/) | [Live](https://millhousedata.com/travel-advisories/) |
 | [Hurricane & Tsunami Tracker](#hurricanes-tsunamis) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hurricanes-tsunamis.json)](https://millhousedata.com/hurricanes-tsunamis/) | [Live](https://millhousedata.com/hurricanes-tsunamis/) |
@@ -69,6 +70,21 @@
 - `https://services.swpc.noaa.gov/json/ovation_aurora_latest.json`
 
 **Field Gotcha:** NOAA SWPC `services.swpc.noaa.gov` JSON feeds require no key; avoid scraping HTML dashboards.
+
+### <a id="cruise-sanitation"></a>Cruise Ship Sanitation Scores & Outbreaks
+
+[![Cruise Ship Sanitation Scores & Outbreaks](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cruise-sanitation.json)](https://millhousedata.com/cruise-sanitation/)
+
+- **Live Tracker:** https://millhousedata.com/cruise-sanitation/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Centers for Disease Control and Prevention (CDC), Vessel Sanitation Program (VSP)** — [Vessel Sanitation Program — Green Sheet, inspection scores and cruise ship outbreaks](https://www.cdc.gov/vessel-sanitation/) (`https://www.cdc.gov/other/agencymaterials.html`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="earthquakes"></a>Earthquakes Worldwide
 

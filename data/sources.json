@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 91,
-    "countries": 19,
-    "primary_sources": 144
+    "trackers": 96,
+    "countries": 21,
+    "primary_sources": 151
   },
   "trackers": [
     {
@@ -1579,6 +1579,67 @@
       "field_gotcha": ""
     },
     {
+      "slug": "japan-quakes",
+      "name": "Japan Earthquakes, Tsunami, Typhoons & Volcanoes (JMA)",
+      "country": "JP",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/japan-quakes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/japan-quakes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/japan-quakes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "JMA earthquake, tsunami, typhoon and volcano data (www.jma.go.jp/bosai/) and JMAXML feed eqvol.xml",
+          "editore": "Japan Meteorological Agency",
+          "url": "https://www.jma.go.jp/",
+          "licenza": "https://www.digital.go.jp/en/resources/open_data/public_data_license_v1.0"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "gasolina-mexico",
+      "name": "Precio de la gasolina en México hoy",
+      "country": "MX",
+      "language": "es",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/gasolina-mexico/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/gasolina-mexico.json",
+      "badge_endpoint": "https://millhousedata.com/badges/gasolina-mexico.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Precios de gasolinas y diésel reportados por los permisionarios",
+          "editore": "Comisión Reguladora de Energía (CRE) — Gobierno de México",
+          "url": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+          "licenza": "https://datos.gob.mx/libreusomx"
+        },
+        {
+          "nome": "geoBoundaries gbOpen MEX ADM1 (límites estatales, INEGI 2020)",
+          "editore": "geoBoundaries (William & Mary geoLab) / INEGI",
+          "url": "https://www.geoboundaries.org/",
+          "licenza": "https://creativecommons.org/licenses/by/3.0/igo/"
+        },
+        {
+          "nome": "geoBoundaries gbOpen MEX ADM2 (límites municipales, World Bank 2012)",
+          "editore": "geoBoundaries (William & Mary geoLab) / World Bank",
+          "url": "https://www.geoboundaries.org/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+        "https://publicacionexterna.azurewebsites.net/publicaciones/places"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "ov-storingen",
       "name": "OV-storingen & treinen in Nederland",
       "country": "NL",
@@ -1748,6 +1809,34 @@
       ],
       "keyless_endpoints": [
         "https://api-open.data.gov.sg"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "embalses",
+      "name": "Embalses de España: reserva hídrica semanal",
+      "country": "ES",
+      "language": "es",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/embalses/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/embalses.json",
+      "badge_endpoint": "https://millhousedata.com/badges/embalses.json",
+      "schedule": "weekly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Boletín Hidrológico semanal — base de datos histórica BD-Embalses (1988 en adelante)",
+          "editore": "Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)",
+          "url": "https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html",
+          "licenza": "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico/Historico-de-embalses/BD-Embalses.zip",
+        "https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html",
+        "https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/modelo-de-datos-bd-embalses-1988-2022_tcm30-538818.pdf",
+        "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html"
       ],
       "field_gotcha": ""
     },
@@ -1983,6 +2072,45 @@
         "https://api.tfl.gov.uk/Line/{ids}/Status/{da}/to/{a}",
         "https://api.tfl.gov.uk/StopPoint/Mode/tube,overground,dlr,elizabeth-line/Disruption",
         "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "uk-baby-names",
+      "name": "UK Baby Names: Official Rankings for England & Wales",
+      "country": "GB",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/uk-baby-names/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-baby-names.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-baby-names.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Baby names in England and Wales: from 1996",
+          "editore": "Office for National Statistics (ONS)",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Baby names for boys in England and Wales",
+          "editore": "Office for National Statistics (ONS)",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsboys",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Baby names for girls in England and Wales",
+          "editore": "Office for National Statistics (ONS)",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsgirls",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996",
+        "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsboys",
+        "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalesbabynamesstatisticsgirls"
       ],
       "field_gotcha": ""
     },
@@ -2873,6 +3001,29 @@
         "https://services.swpc.noaa.gov/json/ovation_aurora_latest.json"
       ],
       "field_gotcha": "NOAA SWPC `services.swpc.noaa.gov` JSON feeds require no key; avoid scraping HTML dashboards."
+    },
+    {
+      "slug": "cruise-sanitation",
+      "name": "Cruise Ship Sanitation Scores & Outbreaks",
+      "country": "XX",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/cruise-sanitation/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cruise-sanitation.json",
+      "badge_endpoint": "https://millhousedata.com/badges/cruise-sanitation.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Vessel Sanitation Program — Green Sheet, inspection scores and cruise ship outbreaks",
+          "editore": "Centers for Disease Control and Prevention (CDC), Vessel Sanitation Program (VSP)",
+          "url": "https://www.cdc.gov/vessel-sanitation/",
+          "licenza": "https://www.cdc.gov/other/agencymaterials.html"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "earthquakes",

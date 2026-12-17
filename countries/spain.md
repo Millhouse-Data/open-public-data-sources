@@ -4,10 +4,29 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Embalses de España: reserva hídrica semanal](#embalses) | `weekly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/embalses.json)](https://millhousedata.com/embalses/) | [Live](https://millhousedata.com/embalses/) |
 | [Trenes en España: incidencias y huelgas](#trenes-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trenes-espana.json)](https://millhousedata.com/trenes-espana/) | [Live](https://millhousedata.com/trenes-espana/) |
 | [Tráfico en España: incidencias y carreteras cortadas](#trafico-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafico-espana.json)](https://millhousedata.com/trafico-espana/) | [Live](https://millhousedata.com/trafico-espana/) |
 
 ---
+
+### <a id="embalses"></a>Embalses de España: reserva hídrica semanal
+
+[![Embalses de España: reserva hídrica semanal](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/embalses.json)](https://millhousedata.com/embalses/)
+
+- **Live Tracker:** https://millhousedata.com/embalses/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `weekly` · **Language:** `es` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)** — [Boletín Hidrológico semanal — base de datos histórica BD-Embalses (1988 en adelante)](https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html) (`https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico/Historico-de-embalses/BD-Embalses.zip`
+- `https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html`
+- `https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/modelo-de-datos-bd-embalses-1988-2022_tcm30-538818.pdf`
+- `https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html`
 
 ### <a id="trenes-espana"></a>Trenes en España: incidencias y huelgas
 
