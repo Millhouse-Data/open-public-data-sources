@@ -7,8 +7,11 @@
 | [California Roads & Passes](#california-roads) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/california-roads.json)](https://millhousedata.com/california-roads/) | [Live](https://millhousedata.com/california-roads/) |
 | [NYC Subway & Transit Service Alerts](#nyc-subway-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-subway-alerts.json)](https://millhousedata.com/nyc-subway-alerts/) | [Live](https://millhousedata.com/nyc-subway-alerts/) |
 | [Restaurant Health Inspections: NYC, Chicago & Seattle](#us-restaurant-inspections) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-restaurant-inspections.json)](https://millhousedata.com/us-restaurant-inspections/) | [Live](https://millhousedata.com/us-restaurant-inspections/) |
+| [U.S. Food Recalls Today](#us-food-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-food-recalls.json)](https://millhousedata.com/us-food-recalls/) | [Live](https://millhousedata.com/us-food-recalls/) |
+| [U.S. Product Recalls (CPSC)](#us-product-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-product-recalls.json)](https://millhousedata.com/us-product-recalls/) | [Live](https://millhousedata.com/us-product-recalls/) |
 | [US Airport & Flight Delays Today](#us-airports) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-airports.json)](https://millhousedata.com/us-airports/) | [Live](https://millhousedata.com/us-airports/) |
 | [US Bank & Credit Card Complaints by Company (CFPB Data)](#us-bank-complaints) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-bank-complaints.json)](https://millhousedata.com/us-bank-complaints/) | [Live](https://millhousedata.com/us-bank-complaints/) |
+| [US Banks & FDIC Failed Bank List](#us-banks) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-banks.json)](https://millhousedata.com/us-banks/) | [Live](https://millhousedata.com/us-banks/) |
 | [US Border Wait Times](#border-wait-times) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/border-wait-times.json)](https://millhousedata.com/border-wait-times/) | [Live](https://millhousedata.com/border-wait-times/) |
 | [US Car & Vehicle Recalls](#recalls) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/recalls.json)](https://millhousedata.com/recalls/) | [Live](https://millhousedata.com/recalls/) |
 | [US Colleges & Universities](#us-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-colleges.json)](https://millhousedata.com/us-colleges/) | [Live](https://millhousedata.com/us-colleges/) |
@@ -18,12 +21,14 @@
 | [US Metro & Rail Transit Alerts](#us-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-transit-alerts.json)](https://millhousedata.com/us-transit-alerts/) | [Live](https://millhousedata.com/us-transit-alerts/) |
 | [US River Levels & Flood Stages](#us-rivers) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rivers.json)](https://millhousedata.com/us-rivers/) | [Live](https://millhousedata.com/us-rivers/) |
 | [US Salaries & Wages by Job, State & City](#us-salaries) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-salaries.json)](https://millhousedata.com/us-salaries/) | [Live](https://millhousedata.com/us-salaries/) |
+| [US Snowpack & New Snow: SNOTEL Snow Depth Today](#us-snowpack) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-snowpack.json)](https://millhousedata.com/us-snowpack/) | [Live](https://millhousedata.com/us-snowpack/) |
 | [US Strikes & Union Contract Expirations](#us-strikes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-strikes.json)](https://millhousedata.com/us-strikes/) | [Live](https://millhousedata.com/us-strikes/) |
 | [US Tide Times, Water Temperatures & Buoys](#us-tides) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-tides.json)](https://millhousedata.com/us-tides/) | [Live](https://millhousedata.com/us-tides/) |
 | [US UV Index Forecast Today](#us-uv-index) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-uv-index.json)](https://millhousedata.com/us-uv-index/) | [Live](https://millhousedata.com/us-uv-index/) |
 | [US Volcanoes Alert Tracker](#volcanoes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/volcanoes.json)](https://millhousedata.com/volcanoes/) | [Live](https://millhousedata.com/volcanoes/) |
 | [US Weather Alerts Today](#us-weather-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-weather-alerts.json)](https://millhousedata.com/us-weather-alerts/) | [Live](https://millhousedata.com/us-weather-alerts/) |
 | [US Wildfires Tracker](#us-wildfires) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-wildfires.json)](https://millhousedata.com/us-wildfires/) | [Live](https://millhousedata.com/us-wildfires/) |
+| [Washington Mountain Passes, Road Alerts & Ferries](#washington-travel) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/washington-travel.json)](https://millhousedata.com/washington-travel/) | [Live](https://millhousedata.com/washington-travel/) |
 
 ---
 
@@ -88,6 +93,36 @@
 - `https://data.cityofchicago.org/resource/4ijn-s7e5.csv`
 - `https://data.kingcounty.gov/resource/r878-4sxa.csv`
 
+### <a id="us-food-recalls"></a>U.S. Food Recalls Today
+
+[![U.S. Food Recalls Today](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-food-recalls.json)](https://millhousedata.com/us-food-recalls/)
+
+- **Live Tracker:** https://millhousedata.com/us-food-recalls/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **U.S. Food and Drug Administration (FDA)** — [openFDA Food Enforcement Reports (bulk export)](https://open.fda.gov/apis/food/enforcement/) (`https://creativecommons.org/publicdomain/zero/1.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://download.open.fda.gov/food/enforcement/food-enforcement-0001-of-0001.json.zip`
+
+### <a id="us-product-recalls"></a>U.S. Product Recalls (CPSC)
+
+[![U.S. Product Recalls (CPSC)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-product-recalls.json)](https://millhousedata.com/us-product-recalls/)
+
+- **Live Tracker:** https://millhousedata.com/us-product-recalls/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **U.S. Consumer Product Safety Commission (CPSC)** — [CPSC Recalls API (SaferProducts.gov)](https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information) (`https://www.usa.gov/government-copyright`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
+
 ### <a id="us-airports"></a>US Airport & Flight Delays Today
 
 [![US Airport & Flight Delays Today](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-airports.json)](https://millhousedata.com/us-airports/)
@@ -122,6 +157,22 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/`
+
+### <a id="us-banks"></a>US Banks & FDIC Failed Bank List
+
+[![US Banks & FDIC Failed Bank List](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-banks.json)](https://millhousedata.com/us-banks/)
+
+- **Live Tracker:** https://millhousedata.com/us-banks/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Federal Deposit Insurance Corporation (FDIC)** — [BankFind Suite API (institutions, financials, failures)](https://banks.data.fdic.gov/bankfind-suite/bankfind) (`https://www.usa.gov/government-copyright`)
+- **Federal Deposit Insurance Corporation (FDIC)** — [Failed Bank List (CSV, since 2000)](https://www.fdic.gov/bank-failures/failed-bank-list) (`https://www.usa.gov/government-copyright`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="border-wait-times"></a>US Border Wait Times
 
@@ -296,6 +347,21 @@
 - `https://www.bls.gov/oes/tables.htm`
 - `https://www.bls.gov/oes/special-requests/`
 
+### <a id="us-snowpack"></a>US Snowpack & New Snow: SNOTEL Snow Depth Today
+
+[![US Snowpack & New Snow: SNOTEL Snow Depth Today](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-snowpack.json)](https://millhousedata.com/us-snowpack/)
+
+- **Live Tracker:** https://millhousedata.com/us-snowpack/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **USDA Natural Resources Conservation Service (NRCS), National Water and Climate Center** — [Air and Water Database (AWDB) REST API — SNOTEL network](https://wcc.sc.egov.usda.gov/awdbRestApi/swagger-ui/index.html) (`https://www.usda.gov/policies-and-links`)
+
+**Keyless Endpoints / Feeds:**
+- `https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1`
+
 ### <a id="us-strikes"></a>US Strikes & Union Contract Expirations
 
 [![US Strikes & Union Contract Expirations](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-strikes.json)](https://millhousedata.com/us-strikes/)
@@ -409,3 +475,18 @@
 - `https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Last24h/FeatureServer/0/query`
 
 **Field Gotcha:** Filter NIFC WFIGS strictly to `IncidentTypeCategory = 'WF'` to exclude prescribed burns (`RX`).
+
+### <a id="washington-travel"></a>Washington Mountain Passes, Road Alerts & Ferries
+
+[![Washington Mountain Passes, Road Alerts & Ferries](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/washington-travel.json)](https://millhousedata.com/washington-travel/)
+
+- **Live Tracker:** https://millhousedata.com/washington-travel/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Washington State Department of Transportation (WSDOT)** — [WSDOT Travel Information (Mountain Pass Reports, Road Alerts) and Washington State Ferries APIs](https://data.wsdot.wa.gov/arcgis/rest/services/TravelInformation) (`https://wsdot.wa.gov/about/policies/open-data-policy`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above

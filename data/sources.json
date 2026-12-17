@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 96,
+    "trackers": 102,
     "countries": 21,
-    "primary_sources": 151
+    "primary_sources": 157
   },
   "trackers": [
     {
@@ -2258,6 +2258,29 @@
       "field_gotcha": "DVSA CSV uses backslash escapes (`escapechar='\\\\'`)."
     },
     {
+      "slug": "uk-power-cuts",
+      "name": "UK Power Cuts: Live SSEN Outages Today",
+      "country": "GB",
+      "language": "en",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/uk-power-cuts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-power-cuts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-power-cuts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "SSEN Real Time Outage Dataset (Power Track API getallfaults)",
+          "editore": "Scottish and Southern Electricity Networks (SSEN Distribution)",
+          "url": "https://data.ssen.co.uk/@ssen-distribution/realtime_outage_dataset",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "uk-product-recalls",
       "name": "UK Product Safety Alerts & Recalls",
       "country": "GB",
@@ -2390,6 +2413,54 @@
       "field_gotcha": ""
     },
     {
+      "slug": "us-food-recalls",
+      "name": "U.S. Food Recalls Today",
+      "country": "US",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/us-food-recalls/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-food-recalls.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-food-recalls.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "openFDA Food Enforcement Reports (bulk export)",
+          "editore": "U.S. Food and Drug Administration (FDA)",
+          "url": "https://open.fda.gov/apis/food/enforcement/",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://download.open.fda.gov/food/enforcement/food-enforcement-0001-of-0001.json.zip"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-product-recalls",
+      "name": "U.S. Product Recalls (CPSC)",
+      "country": "US",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/us-product-recalls/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-product-recalls.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-product-recalls.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "CPSC Recalls API (SaferProducts.gov)",
+          "editore": "U.S. Consumer Product Safety Commission (CPSC)",
+          "url": "https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information",
+          "licenza": "https://www.usa.gov/government-copyright"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "us-airports",
       "name": "US Airport & Flight Delays Today",
       "country": "US",
@@ -2440,6 +2511,35 @@
       "keyless_endpoints": [
         "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/"
       ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-banks",
+      "name": "US Banks & FDIC Failed Bank List",
+      "country": "US",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/us-banks/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-banks.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-banks.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "BankFind Suite API (institutions, financials, failures)",
+          "editore": "Federal Deposit Insurance Corporation (FDIC)",
+          "url": "https://banks.data.fdic.gov/bankfind-suite/bankfind",
+          "licenza": "https://www.usa.gov/government-copyright"
+        },
+        {
+          "nome": "Failed Bank List (CSV, since 2000)",
+          "editore": "Federal Deposit Insurance Corporation (FDIC)",
+          "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
+          "licenza": "https://www.usa.gov/government-copyright"
+        }
+      ],
+      "keyless_endpoints": [],
       "field_gotcha": ""
     },
     {
@@ -2746,6 +2846,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "us-snowpack",
+      "name": "US Snowpack & New Snow: SNOTEL Snow Depth Today",
+      "country": "US",
+      "language": "en",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/us-snowpack/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-snowpack.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-snowpack.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Air and Water Database (AWDB) REST API — SNOTEL network",
+          "editore": "USDA Natural Resources Conservation Service (NRCS), National Water and Climate Center",
+          "url": "https://wcc.sc.egov.usda.gov/awdbRestApi/swagger-ui/index.html",
+          "licenza": "https://www.usda.gov/policies-and-links"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "us-strikes",
       "name": "US Strikes & Union Contract Expirations",
       "country": "US",
@@ -2920,6 +3045,29 @@
         "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Incident_Locations_Last24h/FeatureServer/0/query"
       ],
       "field_gotcha": "Filter NIFC WFIGS strictly to `IncidentTypeCategory = 'WF'` to exclude prescribed burns (`RX`)."
+    },
+    {
+      "slug": "washington-travel",
+      "name": "Washington Mountain Passes, Road Alerts & Ferries",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/washington-travel/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/washington-travel.json",
+      "badge_endpoint": "https://millhousedata.com/badges/washington-travel.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "WSDOT Travel Information (Mountain Pass Reports, Road Alerts) and Washington State Ferries APIs",
+          "editore": "Washington State Department of Transportation (WSDOT)",
+          "url": "https://data.wsdot.wa.gov/arcgis/rest/services/TravelInformation",
+          "licenza": "https://wsdot.wa.gov/about/policies/open-data-policy"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "cyber-alerts",

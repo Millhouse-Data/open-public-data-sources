@@ -15,6 +15,7 @@
 | [UK Food Recalls & Alerts](#food-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json)](https://millhousedata.com/food-alerts/) | [Live](https://millhousedata.com/food-alerts/) |
 | [UK House Prices by Area: Average Price & Trends](#uk-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-house-prices.json)](https://millhousedata.com/uk-house-prices/) | [Live](https://millhousedata.com/uk-house-prices/) |
 | [UK MOT Pass Rates & Car Reliability](#uk-mot-pass-rates) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-mot-pass-rates.json)](https://millhousedata.com/uk-mot-pass-rates/) | [Live](https://millhousedata.com/uk-mot-pass-rates/) |
+| [UK Power Cuts: Live SSEN Outages Today](#uk-power-cuts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-power-cuts.json)](https://millhousedata.com/uk-power-cuts/) | [Live](https://millhousedata.com/uk-power-cuts/) |
 | [UK Product Safety Alerts & Recalls](#uk-product-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-product-recalls.json)](https://millhousedata.com/uk-product-recalls/) | [Live](https://millhousedata.com/uk-product-recalls/) |
 
 ---
@@ -216,6 +217,21 @@
 - `https://www.data.gov.uk/api/action/package_show?id=anonymised-mot-tests-and-results`
 
 **Field Gotcha:** DVSA CSV uses backslash escapes (`escapechar='\\'`).
+
+### <a id="uk-power-cuts"></a>UK Power Cuts: Live SSEN Outages Today
+
+[![UK Power Cuts: Live SSEN Outages Today](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-power-cuts.json)](https://millhousedata.com/uk-power-cuts/)
+
+- **Live Tracker:** https://millhousedata.com/uk-power-cuts/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Scottish and Southern Electricity Networks (SSEN Distribution)** — [SSEN Real Time Outage Dataset (Power Track API getallfaults)](https://data.ssen.co.uk/@ssen-distribution/realtime_outage_dataset) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="uk-product-recalls"></a>UK Product Safety Alerts & Recalls
 
