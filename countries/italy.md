@@ -79,7 +79,7 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://tourism.api.opendatahub.com/v1`
-- `https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json`
+- `https://avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json`
 - `https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json`
 - `https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200`
 - `https://www.dati.lombardia.it/resource/647i-nhxk.json`
@@ -101,7 +101,7 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://tourism.api.opendatahub.com/v1`
-- `https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json`
+- `https://avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json`
 - `https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json`
 - `https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200`
 - `https://www.dati.lombardia.it/resource/647i-nhxk.json`
@@ -221,7 +221,7 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://tourism.api.opendatahub.com/v1`
-- `https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json`
+- `https://avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json`
 - `https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json`
 - `https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200`
 - `https://www.dati.lombardia.it/resource/647i-nhxk.json`

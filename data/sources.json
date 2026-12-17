@@ -953,7 +953,7 @@
       ],
       "keyless_endpoints": [
         "https://tourism.api.opendatahub.com/v1",
-        "https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
+        "https://avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
         "https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json",
         "https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200",
         "https://www.dati.lombardia.it/resource/647i-nhxk.json"
@@ -1000,7 +1000,7 @@
       ],
       "keyless_endpoints": [
         "https://tourism.api.opendatahub.com/v1",
-        "https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
+        "https://avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
         "https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json",
         "https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200",
         "https://www.dati.lombardia.it/resource/647i-nhxk.json"
@@ -1231,7 +1231,7 @@
       ],
       "keyless_endpoints": [
         "https://tourism.api.opendatahub.com/v1",
-        "https://static.avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
+        "https://avalanche.report/bulletins/latest/EUREGIO_{lang}_CAAMLv6.json",
         "https://bollettini.aineva.it/albina_files/latest/{reg}_{lang}_CAAMLv6.json",
         "https://www.dati.lombardia.it/resource/nf78-nj6b.json?tipologia=Altezza%20Neve&storico=N&$limit=200",
         "https://www.dati.lombardia.it/resource/647i-nhxk.json"
@@ -2344,7 +2344,7 @@
         "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fall-alerts.json",
         "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene.json",
         "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene_equipments.json",
-        "https://data.ny.gov/api/views/39hk-dx4f/rows.csv?accessType=DOWNLOAD",
+        "https://data.ny.gov/resource/39hk-dx4f.csv?$limit=5000",
         "https://www.mta.info/developers/terms-and-conditions",
         "https://www.mta.info/developers"
       ],

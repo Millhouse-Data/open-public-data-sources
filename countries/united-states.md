@@ -63,7 +63,7 @@
 - `https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fall-alerts.json`
 - `https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene.json`
 - `https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fnyct_ene_equipments.json`
-- `https://data.ny.gov/api/views/39hk-dx4f/rows.csv?accessType=DOWNLOAD`
+- `https://data.ny.gov/resource/39hk-dx4f.csv?$limit=5000`
 - `https://www.mta.info/developers/terms-and-conditions`
 - `https://www.mta.info/developers`
 
