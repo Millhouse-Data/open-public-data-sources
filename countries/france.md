@@ -6,14 +6,19 @@
 |---|---|---|---|
 | [Alertes et avis de cybersécurité (CERT-FR)](#alertes-cyber) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/) | [Live](https://millhousedata.com/alertes-cyber/) |
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
+| [Fibre, 4G/5G et pannes réseau mobile en France](#fibre-mobile) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/) | [Live](https://millhousedata.com/fibre-mobile/) |
 | [Hygiène Alimentaire France](#hygiene-alimentaire) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/) | [Live](https://millhousedata.com/hygiene-alimentaire/) |
 | [Info trafic & perturbations SNCF](#trafic) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic.json)](https://millhousedata.com/trafic/) | [Live](https://millhousedata.com/trafic/) |
+| [Info trafic routier : routes nationales et autoroutes en direct](#trafic-routes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic-routes.json)](https://millhousedata.com/trafic-routes/) | [Live](https://millhousedata.com/trafic-routes/) |
 | [Loyers moyens en France par commune](#loyers) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/loyers.json)](https://millhousedata.com/loyers/) | [Live](https://millhousedata.com/loyers/) |
 | [Lycées et collèges en France](#lycees-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/lycees-colleges.json)](https://millhousedata.com/lycees-colleges/) | [Live](https://millhousedata.com/lycees-colleges/) |
 | [Perturbations & grèves transports urbains](#transports-urbains) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/transports-urbains.json)](https://millhousedata.com/transports-urbains/) | [Live](https://millhousedata.com/transports-urbains/) |
 | [Prix des carburants en France](#carburants) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/carburants.json)](https://millhousedata.com/carburants/) | [Live](https://millhousedata.com/carburants/) |
+| [Prix du contrôle technique en France](#controle-technique) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/controle-technique.json)](https://millhousedata.com/controle-technique/) | [Live](https://millhousedata.com/controle-technique/) |
+| [Prénoms en France : classement et popularité depuis 1900](#prenoms) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/prenoms.json)](https://millhousedata.com/prenoms/) | [Live](https://millhousedata.com/prenoms/) |
 | [Qualité de l'eau du robinet en France](#eau) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eau.json)](https://millhousedata.com/eau/) | [Live](https://millhousedata.com/eau/) |
 | [Rappels de produits (RappelConso)](#rappels) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/rappels.json)](https://millhousedata.com/rappels/) | [Live](https://millhousedata.com/rappels/) |
+| [Risques naturels par commune en France](#risques-naturels) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/risques-naturels.json)](https://millhousedata.com/risques-naturels/) | [Live](https://millhousedata.com/risques-naturels/) |
 | [Vigilance Météo-France & qualité de l'air](#vigilance) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vigilance.json)](https://millhousedata.com/vigilance/) | [Live](https://millhousedata.com/vigilance/) |
 
 ---
@@ -52,6 +57,24 @@
 
 **Field Gotcha:** Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`).
 
+### <a id="fibre-mobile"></a>Fibre, 4G/5G et pannes réseau mobile en France
+
+[![Fibre, 4G/5G et pannes réseau mobile en France](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/)
+
+- **Live Tracker:** https://millhousedata.com/fibre-mobile/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)** — [Ma connexion internet : statistiques d'éligibilité par commune et par département](https://www.data.gouv.fr/datasets/ma-connexion-internet) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)** — [Mon réseau mobile : sites fournissant un service mobile](https://www.data.gouv.fr/datasets/mon-reseau-mobile) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)** — [Sites indisponibles : antennes mobiles en panne ou en maintenance, relevé quotidien](https://www.data.gouv.fr/datasets/sites-indisponibles) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Direction interministérielle du numérique (DINUM) / INSEE** — [API Découpage administratif (noms et population des communes)](https://geo.api.gouv.fr/decoupage-administratif) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
+
 ### <a id="hygiene-alimentaire"></a>Hygiène Alimentaire France
 
 [![Hygiène Alimentaire France](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/)
@@ -85,6 +108,26 @@
 - `https://proxy.transport.data.gouv.fr/resource/sncf-siri-lite-situation-exchange`
 - `https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip`
 - `https://transport.data.gouv.fr/datasets/horaires-sncf`
+
+### <a id="trafic-routes"></a>Info trafic routier : routes nationales et autoroutes en direct
+
+[![Info trafic routier : routes nationales et autoroutes en direct](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic-routes.json)](https://millhousedata.com/trafic-routes/)
+
+- **Live Tracker:** https://millhousedata.com/trafic-routes/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `fr` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministère chargé des Transports — Bison Futé / Directions interdépartementales des routes (DIR)** — [Événements routiers sur le réseau routier national non concédé (DATEX II)](https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Ministère chargé des Transports — Bison Futé / Directions interdépartementales des routes (DIR)** — [État de circulation en temps réel sur le réseau national routier non concédé (Traficolor, DATEX II)](https://transport.data.gouv.fr/datasets/etat-de-circulation-en-temps-reel-sur-le-reseau-national-routier-non-concede) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://tipi.bison-fute.gouv.fr/bison-fute-ouvert/publicationsDIR/Evenementiel-DIR/grt/RRN/content.xml`
+- `https://tipi.bison-fute.gouv.fr/bison-fute-ouvert/publicationsDIR/TRAFICOLOR-DIR/`
+- `https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede`
+- `https://transport.data.gouv.fr/datasets/etat-de-circulation-en-temps-reel-sur-le-reseau-national-routier-non-concede`
+- `https://www.etalab.gouv.fr/licence-ouverte-open-licence/`
 
 ### <a id="loyers"></a>Loyers moyens en France par commune
 
@@ -161,6 +204,36 @@
 - `https://www.openstreetmap.org/edit`
 - `https://wiki.openstreetmap.org/wiki/FR:Tag:amenity%3Dfuel`
 
+### <a id="controle-technique"></a>Prix du contrôle technique en France
+
+[![Prix du contrôle technique en France](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/controle-technique.json)](https://millhousedata.com/controle-technique/)
+
+- **Live Tracker:** https://millhousedata.com/controle-technique/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **DGCCRF — Ministères économiques et financiers** — [Prix des contrôles techniques](https://www.data.gouv.fr/datasets/prix-des-controles-techniques/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.data.gouv.fr/api/1/datasets/prix-des-controles-techniques/`
+
+### <a id="prenoms"></a>Prénoms en France : classement et popularité depuis 1900
+
+[![Prénoms en France : classement et popularité depuis 1900](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/prenoms.json)](https://millhousedata.com/prenoms/)
+
+- **Live Tracker:** https://millhousedata.com/prenoms/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Institut national de la statistique et des études économiques (Insee)** — [Fichier des prénoms (jeu de données DS_PRENOM, API Melodi)](https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.insee.fr/melodi/catalog/DS_PRENOM`
+
 ### <a id="eau"></a>Qualité de l'eau du robinet en France
 
 [![Qualité de l'eau du robinet en France](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eau.json)](https://millhousedata.com/eau/)
@@ -198,6 +271,23 @@
 - `https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json`
 - `https://rappel.conso.gouv.fr/`
 - `https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits`
+
+### <a id="risques-naturels"></a>Risques naturels par commune en France
+
+[![Risques naturels par commune en France](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/risques-naturels.json)](https://millhousedata.com/risques-naturels/)
+
+- **Live Tracker:** https://millhousedata.com/risques-naturels/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministère de la Transition écologique / BRGM** — [Géorisques API v1 (GASPAR, CatNat, zonage sismique, radon, TRI)](https://www.georisques.gouv.fr/doc-api) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Direction interministérielle du numérique (DINUM) / INSEE** — [API Découpage administratif (communes, départements, population)](https://geo.api.gouv.fr/decoupage-administratif) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.georisques.gouv.fr/api/v1`
+- `https://geo.api.gouv.fr`
 
 ### <a id="vigilance"></a>Vigilance Météo-France & qualité de l'air
 

@@ -4,11 +4,29 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Avisos AEMET hoy: alertas meteorológicas por provincia](#avisos-meteo) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/avisos-meteo.json)](https://millhousedata.com/avisos-meteo/) | [Live](https://millhousedata.com/avisos-meteo/) |
 | [Embalses de España: reserva hídrica semanal](#embalses) | `weekly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/embalses.json)](https://millhousedata.com/embalses/) | [Live](https://millhousedata.com/embalses/) |
 | [Trenes en España: incidencias y huelgas](#trenes-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trenes-espana.json)](https://millhousedata.com/trenes-espana/) | [Live](https://millhousedata.com/trenes-espana/) |
 | [Tráfico en España: incidencias y carreteras cortadas](#trafico-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafico-espana.json)](https://millhousedata.com/trafico-espana/) | [Live](https://millhousedata.com/trafico-espana/) |
 
 ---
+
+### <a id="avisos-meteo"></a>Avisos AEMET hoy: alertas meteorológicas por provincia
+
+[![Avisos AEMET hoy: alertas meteorológicas por provincia](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/avisos-meteo.json)](https://millhousedata.com/avisos-meteo/)
+
+- **Live Tracker:** https://millhousedata.com/avisos-meteo/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `es` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Agencia Estatal de Meteorología (AEMET)** — [Avisos de fenómenos meteorológicos adversos (Plan Meteoalerta) en formato CAP](https://www.aemet.es/es/eltiempo/prediccion/avisos) (`https://www.aemet.es/es/nota_legal`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_RSS.xml`
+- `https://www.aemet.es/es/eltiempo/prediccion/avisos`
+- `https://www.aemet.es/es/nota_legal`
 
 ### <a id="embalses"></a>Embalses de España: reserva hídrica semanal
 

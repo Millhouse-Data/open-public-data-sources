@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 102,
+    "trackers": 108,
     "countries": 21,
-    "primary_sources": 157
+    "primary_sources": 163
   },
   "trackers": [
     {
@@ -395,6 +395,47 @@
       "field_gotcha": "Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`)."
     },
     {
+      "slug": "fibre-mobile",
+      "name": "Fibre, 4G/5G et pannes réseau mobile en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/fibre-mobile/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json",
+      "badge_endpoint": "https://millhousedata.com/badges/fibre-mobile.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Ma connexion internet : statistiques d'éligibilité par commune et par département",
+          "editore": "Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)",
+          "url": "https://www.data.gouv.fr/datasets/ma-connexion-internet",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Mon réseau mobile : sites fournissant un service mobile",
+          "editore": "Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)",
+          "url": "https://www.data.gouv.fr/datasets/mon-reseau-mobile",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Sites indisponibles : antennes mobiles en panne ou en maintenance, relevé quotidien",
+          "editore": "Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse)",
+          "url": "https://www.data.gouv.fr/datasets/sites-indisponibles",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "API Découpage administratif (noms et population des communes)",
+          "editore": "Direction interministérielle du numérique (DINUM) / INSEE",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "hygiene-alimentaire",
       "name": "Hygiène Alimentaire France",
       "country": "FR",
@@ -443,6 +484,41 @@
         "https://proxy.transport.data.gouv.fr/resource/sncf-siri-lite-situation-exchange",
         "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip",
         "https://transport.data.gouv.fr/datasets/horaires-sncf"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "trafic-routes",
+      "name": "Info trafic routier : routes nationales et autoroutes en direct",
+      "country": "FR",
+      "language": "fr",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/trafic-routes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic-routes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/trafic-routes.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Événements routiers sur le réseau routier national non concédé (DATEX II)",
+          "editore": "Ministère chargé des Transports — Bison Futé / Directions interdépartementales des routes (DIR)",
+          "url": "https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "État de circulation en temps réel sur le réseau national routier non concédé (Traficolor, DATEX II)",
+          "editore": "Ministère chargé des Transports — Bison Futé / Directions interdépartementales des routes (DIR)",
+          "url": "https://transport.data.gouv.fr/datasets/etat-de-circulation-en-temps-reel-sur-le-reseau-national-routier-non-concede",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://tipi.bison-fute.gouv.fr/bison-fute-ouvert/publicationsDIR/Evenementiel-DIR/grt/RRN/content.xml",
+        "https://tipi.bison-fute.gouv.fr/bison-fute-ouvert/publicationsDIR/TRAFICOLOR-DIR/",
+        "https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede",
+        "https://transport.data.gouv.fr/datasets/etat-de-circulation-en-temps-reel-sur-le-reseau-national-routier-non-concede",
+        "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
       ],
       "field_gotcha": ""
     },
@@ -580,6 +656,56 @@
       "field_gotcha": ""
     },
     {
+      "slug": "controle-technique",
+      "name": "Prix du contrôle technique en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/controle-technique/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/controle-technique.json",
+      "badge_endpoint": "https://millhousedata.com/badges/controle-technique.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Prix des contrôles techniques",
+          "editore": "DGCCRF — Ministères économiques et financiers",
+          "url": "https://www.data.gouv.fr/datasets/prix-des-controles-techniques/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.data.gouv.fr/api/1/datasets/prix-des-controles-techniques/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "prenoms",
+      "name": "Prénoms en France : classement et popularité depuis 1900",
+      "country": "FR",
+      "language": "fr",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/prenoms/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/prenoms.json",
+      "badge_endpoint": "https://millhousedata.com/badges/prenoms.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Fichier des prénoms (jeu de données DS_PRENOM, API Melodi)",
+          "editore": "Institut national de la statistique et des études économiques (Insee)",
+          "url": "https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.insee.fr/melodi/catalog/DS_PRENOM"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "eau",
       "name": "Qualité de l'eau du robinet en France",
       "country": "FR",
@@ -637,6 +763,38 @@
         "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json",
         "https://rappel.conso.gouv.fr/",
         "https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "risques-naturels",
+      "name": "Risques naturels par commune en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/risques-naturels/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/risques-naturels.json",
+      "badge_endpoint": "https://millhousedata.com/badges/risques-naturels.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Géorisques API v1 (GASPAR, CatNat, zonage sismique, radon, TRI)",
+          "editore": "Ministère de la Transition écologique / BRGM",
+          "url": "https://www.georisques.gouv.fr/doc-api",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "API Découpage administratif (communes, départements, population)",
+          "editore": "Direction interministérielle du numérique (DINUM) / INSEE",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.georisques.gouv.fr/api/v1",
+        "https://geo.api.gouv.fr"
       ],
       "field_gotcha": ""
     },
@@ -1809,6 +1967,33 @@
       ],
       "keyless_endpoints": [
         "https://api-open.data.gov.sg"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "avisos-meteo",
+      "name": "Avisos AEMET hoy: alertas meteorológicas por provincia",
+      "country": "ES",
+      "language": "es",
+      "hub": "weather-earthquakes",
+      "tracker_url": "https://millhousedata.com/avisos-meteo/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/avisos-meteo.json",
+      "badge_endpoint": "https://millhousedata.com/badges/avisos-meteo.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Avisos de fenómenos meteorológicos adversos (Plan Meteoalerta) en formato CAP",
+          "editore": "Agencia Estatal de Meteorología (AEMET)",
+          "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+          "licenza": "https://www.aemet.es/es/nota_legal"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_RSS.xml",
+        "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+        "https://www.aemet.es/es/nota_legal"
       ],
       "field_gotcha": ""
     },

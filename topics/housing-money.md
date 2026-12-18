@@ -6,6 +6,7 @@ Housing costs, borrowing rates, consumer finance complaints and neighbourhood cr
 
 | Observatory | Country | Primary Sources | Schedule | Live Status |
 |---|---|---|---|---|
+| [Fibre, 4G/5G et pannes réseau mobile en France](https://millhousedata.com/fibre-mobile/) | `FR` | Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse), Arcep (Autorité de régulation des communications électroniques, des postes et de la distribution de la presse) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/) |
 | [Loyers moyens en France par commune](https://millhousedata.com/loyers/) | `FR` | Ministère de la Transition écologique (DHUP), Direction interministérielle du numérique (DINUM) / INSEE | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/loyers.json)](https://millhousedata.com/loyers/) |
 | [Tassi BCE, €STR e tassi dei mutui in Italia](https://millhousedata.com/tassi-mutui/) | `IT` | Banca Centrale Europea (BCE) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tassi-mutui.json)](https://millhousedata.com/tassi-mutui/) |
 | [UK Crime Statistics by Police Force & Neighbourhood](https://millhousedata.com/uk-crime/) | `GB` | Single Online Home National Digital Team (UK Police) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-crime.json)](https://millhousedata.com/uk-crime/) |
