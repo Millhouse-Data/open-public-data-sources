@@ -2103,7 +2103,7 @@
         }
       ],
       "keyless_endpoints": [
-        "https://ec.europa.eu/agrifood/api/oliveOil/prices",
+        "https://api.tech.ec.europa.eu/agrifood/api/oliveOil/prices",
         "https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html",
         "https://agridata.ec.europa.eu/extensions/API_Documentation/oliveoil.html",
         "https://commission.europa.eu/legal-notice_en",

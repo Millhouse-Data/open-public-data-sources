@@ -60,7 +60,7 @@
 - **Comisión Europea, DG Agricultura y Desarrollo Rural** — [Agri-food data portal — precios del aceite de oliva (API oliveOil/prices)](https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html) (`https://creativecommons.org/licenses/by/4.0/`)
 
 **Keyless Endpoints / Feeds:**
-- `https://ec.europa.eu/agrifood/api/oliveOil/prices`
+- `https://api.tech.ec.europa.eu/agrifood/api/oliveOil/prices`
 - `https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html`
 - `https://agridata.ec.europa.eu/extensions/API_Documentation/oliveoil.html`
 - `https://commission.europa.eu/legal-notice_en`
