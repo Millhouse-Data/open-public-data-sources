@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Avisos AEMET hoy: alertas meteorológicas por provincia](#avisos-meteo) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/avisos-meteo.json)](https://millhousedata.com/avisos-meteo/) | [Live](https://millhousedata.com/avisos-meteo/) |
 | [Embalses de España: reserva hídrica semanal](#embalses) | `weekly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/embalses.json)](https://millhousedata.com/embalses/) | [Live](https://millhousedata.com/embalses/) |
+| [Precio del aceite de oliva en origen](#precio-aceite) | `weekly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/precio-aceite.json)](https://millhousedata.com/precio-aceite/) | [Live](https://millhousedata.com/precio-aceite/) |
 | [Trenes en España: incidencias y huelgas](#trenes-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trenes-espana.json)](https://millhousedata.com/trenes-espana/) | [Live](https://millhousedata.com/trenes-espana/) |
 | [Tráfico en España: incidencias y carreteras cortadas](#trafico-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafico-espana.json)](https://millhousedata.com/trafico-espana/) | [Live](https://millhousedata.com/trafico-espana/) |
 
@@ -45,6 +46,25 @@
 - `https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html`
 - `https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/modelo-de-datos-bd-embalses-1988-2022_tcm30-538818.pdf`
 - `https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html`
+
+### <a id="precio-aceite"></a>Precio del aceite de oliva en origen
+
+[![Precio del aceite de oliva en origen](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/precio-aceite.json)](https://millhousedata.com/precio-aceite/)
+
+- **Live Tracker:** https://millhousedata.com/precio-aceite/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `weekly` · **Language:** `es` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Comisión Europea, DG Agricultura y Desarrollo Rural** — [Agri-food data portal — precios del aceite de oliva (API oliveOil/prices)](https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://ec.europa.eu/agrifood/api/oliveOil/prices`
+- `https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html`
+- `https://agridata.ec.europa.eu/extensions/API_Documentation/oliveoil.html`
+- `https://commission.europa.eu/legal-notice_en`
+- `https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/aceite-oliva-y-aceituna-mesa/evolucion_precios_ao_vegetales`
 
 ### <a id="trenes-espana"></a>Trenes en España: incidencias y huelgas
 

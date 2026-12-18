@@ -3,13 +3,13 @@
 [![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-A verified, field-tested directory of **110 official government, transit, weather, safety, education, and scientific open-data feeds** across **22 countries & global scopes** (165 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+A verified, field-tested directory of **111 official government, transit, weather, safety, education, and scientific open-data feeds** across **22 countries & global scopes** (166 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
 - **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
 - **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
-- **Live Shields.io Status Badges for all 110 trackers:** [`BADGES.md`](BADGES.md)
+- **Live Shields.io Status Badges for all 111 trackers:** [`BADGES.md`](BADGES.md)
 
 ---
 
@@ -24,7 +24,7 @@ A verified, field-tested directory of **110 official government, transit, weathe
 | [World & Global](countries/world.md) | `XX` | 9 |
 | [Canada](countries/canada.md) | `CA` | 6 |
 | [Germany](countries/germany.md) | `DE` | 5 |
-| [Spain](countries/spain.md) | `ES` | 4 |
+| [Spain](countries/spain.md) | `ES` | 5 |
 | [Australia](countries/australia.md) | `AU` | 2 |
 | [Norway](countries/norway.md) | `NO` | 2 |
 | [Austria](countries/austria.md) | `AT` | 1 |
@@ -49,7 +49,7 @@ A verified, field-tested directory of **110 official government, transit, weathe
 | [Flights, Rail & Strikes](topics/flights-trains-strikes.md) | 24 | [Live Flight Delays, Train Status & Strike Trackers](https://millhousedata.com/flights-trains-strikes/) |
 | [Weather & Earthquakes](topics/weather-earthquakes.md) | 34 | [Live Earthquakes, Weather Warnings, Floods & Snow Trackers](https://millhousedata.com/weather-earthquakes/) |
 | [Recalls & Safety](topics/recalls-safety.md) | 17 | [Product Recalls, Car Safety Defects & Food Hygiene Ratings](https://millhousedata.com/recalls-safety/) |
-| [Housing, Money & Crime](topics/housing-money.md) | 10 | [House Prices, Rents, Interest Rates, Bank Complaints & Crime Data](https://millhousedata.com/housing-money/) |
+| [Housing, Money & Crime](topics/housing-money.md) | 11 | [House Prices, Rents, Interest Rates, Bank Complaints & Crime Data](https://millhousedata.com/housing-money/) |
 | [Space, Sky & Civic](topics/space-sky.md) | 10 | [Rocket Launches, Aurora Forecast, Asteroids & Civic Calendars](https://millhousedata.com/space-sky/) |
 
 ---

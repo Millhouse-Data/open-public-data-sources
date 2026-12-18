@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 110,
+    "trackers": 111,
     "countries": 22,
-    "primary_sources": 165
+    "primary_sources": 166
   },
   "trackers": [
     {
@@ -2079,6 +2079,35 @@
         "https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html",
         "https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/modelo-de-datos-bd-embalses-1988-2022_tcm30-538818.pdf",
         "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "precio-aceite",
+      "name": "Precio del aceite de oliva en origen",
+      "country": "ES",
+      "language": "es",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/precio-aceite/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/precio-aceite.json",
+      "badge_endpoint": "https://millhousedata.com/badges/precio-aceite.json",
+      "schedule": "weekly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Agri-food data portal — precios del aceite de oliva (API oliveOil/prices)",
+          "editore": "Comisión Europea, DG Agricultura y Desarrollo Rural",
+          "url": "https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://ec.europa.eu/agrifood/api/oliveOil/prices",
+        "https://agridata.ec.europa.eu/extensions/DataPortal/olive-oil.html",
+        "https://agridata.ec.europa.eu/extensions/API_Documentation/oliveoil.html",
+        "https://commission.europa.eu/legal-notice_en",
+        "https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/aceite-oliva-y-aceituna-mesa/evolucion_precios_ao_vegetales"
       ],
       "field_gotcha": ""
     },
