@@ -4,12 +4,28 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Abfindungsrechner: Abfindung brutto und netto berechnen](#abfindungsrechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abfindungsrechner.json)](https://millhousedata.com/abfindungsrechner/) | [Live](https://millhousedata.com/abfindungsrechner/) |
 | [Amtliche Wetterwarnungen Deutschland (DWD)](#wetterwarnungen) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/) | [Live](https://millhousedata.com/wetterwarnungen/) |
 | [Ladesäulen & Ladestationen in Deutschland](#ladesaeulen) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/) | [Live](https://millhousedata.com/ladesaeulen/) |
 | [Luftqualität in Deutschland aktuell (UBA-Messwerte)](#luftqualitaet) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json)](https://millhousedata.com/luftqualitaet/) | [Live](https://millhousedata.com/luftqualitaet/) |
 | [Pegelstände & Hochwasser in Deutschland](#hochwasser) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json)](https://millhousedata.com/hochwasser/) | [Live](https://millhousedata.com/hochwasser/) |
 
 ---
+
+### <a id="abfindungsrechner"></a>Abfindungsrechner: Abfindung brutto und netto berechnen
+
+[![Abfindungsrechner: Abfindung brutto und netto berechnen](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abfindungsrechner.json)](https://millhousedata.com/abfindungsrechner/)
+
+- **Live Tracker:** https://millhousedata.com/abfindungsrechner/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Bundesministerium der Justiz, gesetze-im-internet.de** — [Kündigungsschutzgesetz (§ 1a, § 10) und Einkommensteuergesetz (§ 32a, § 34)](https://www.gesetze-im-internet.de/estg/__34.html)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="wetterwarnungen"></a>Amtliche Wetterwarnungen Deutschland (DWD)
 

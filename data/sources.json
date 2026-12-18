@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 108,
-    "countries": 21,
-    "primary_sources": 163
+    "trackers": 110,
+    "countries": 22,
+    "primary_sources": 165
   },
   "trackers": [
     {
@@ -315,6 +315,40 @@
         "https://data.ontario.ca/dataset/school-information-and-student-demographics"
       ],
       "field_gotcha": "`data.ontario.ca/api/` is disallowed in `robots.txt` with `Crawl-Delay: 10`; fetch the XLSX URL from the dataset HTML page."
+    },
+    {
+      "slug": "doprava-praha",
+      "name": "Výluky a mimořádnosti MHD Praha",
+      "country": "CZ",
+      "language": "cs",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/doprava-praha/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/doprava-praha.json",
+      "badge_endpoint": "https://millhousedata.com/badges/doprava-praha.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "RSS Mimořádnosti a RSS Výluky PID",
+          "editore": "Pražská integrovaná doprava (PID) / ROPID",
+          "url": "https://pid.cz/o-systemu/opendata/",
+          "licenza": "https://pid.cz/o-systemu/opendata/"
+        },
+        {
+          "nome": "Jízdní řád PID ve formátu GTFS (routes.txt)",
+          "editore": "Pražská integrovaná doprava (PID) / ROPID",
+          "url": "https://data.pid.cz/PID_GTFS.zip",
+          "licenza": "https://pid.cz/o-systemu/opendata/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://pid.cz/feed/rss-mimoradnosti/",
+        "https://pid.cz/feed/rss-vyluky/",
+        "https://data.pid.cz/PID_GTFS.zip",
+        "https://pid.cz/o-systemu/opendata/"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "finland-trains",
@@ -832,6 +866,29 @@
         "https://www.data.gouv.fr/api/1/datasets/donnees-temps-reel-de-mesure-des-concentrations-de-polluants-atmospheriques-reglementes-1/",
         "https://www.data.gouv.fr/datasets/donnees-temps-reel-de-mesure-des-concentrations-de-polluants-atmospheriques-reglementes-1/"
       ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "abfindungsrechner",
+      "name": "Abfindungsrechner: Abfindung brutto und netto berechnen",
+      "country": "DE",
+      "language": "de",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/abfindungsrechner/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abfindungsrechner.json",
+      "badge_endpoint": "https://millhousedata.com/badges/abfindungsrechner.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Kündigungsschutzgesetz (§ 1a, § 10) und Einkommensteuergesetz (§ 32a, § 34)",
+          "editore": "Bundesministerium der Justiz, gesetze-im-internet.de",
+          "url": "https://www.gesetze-im-internet.de/estg/__34.html",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [],
       "field_gotcha": ""
     },
     {
