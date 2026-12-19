@@ -5,6 +5,7 @@
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
 | [Australia Bushfires Tracker](#bushfires) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json)](https://millhousedata.com/bushfires/) | [Live](https://millhousedata.com/bushfires/) |
+| [Australia Strikes & Industrial Disputes](#australia-strikes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json)](https://millhousedata.com/australia-strikes/) | [Live](https://millhousedata.com/australia-strikes/) |
 | [Australia Transit & Rail Alerts](#australia-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-transit-alerts.json)](https://millhousedata.com/australia-transit-alerts/) | [Live](https://millhousedata.com/australia-transit-alerts/) |
 
 ---
@@ -31,6 +32,22 @@
 - `https://www.rfs.nsw.gov.au/feeds/fdrToban.xml`
 
 **Field Gotcha:** Filter out `cap.contact` staff emails and structural fires (`Building`/`STRUCTURE`); Queensland `www.fire.qld.gov.au` is behind Incapsula (use the S3 `bushfireAlert.json` feed).
+
+### <a id="australia-strikes"></a>Australia Strikes & Industrial Disputes
+
+[![Australia Strikes & Industrial Disputes](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json)](https://millhousedata.com/australia-strikes/)
+
+- **Live Tracker:** https://millhousedata.com/australia-strikes/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Australian Bureau of Statistics (ABS)** — [ABS Industrial Disputes, Australia (cat. 6321.0.55.001)](https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/industrial-disputes-australia/latest-release) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/industrial-disputes-australia/latest-release`
+- `https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/industrial-disputes-australia/sep-2026/All-time-series-spreadsheets.zip`
 
 ### <a id="australia-transit-alerts"></a>Australia Transit & Rail Alerts
 

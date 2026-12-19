@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 111,
+    "trackers": 118,
     "countries": 22,
-    "primary_sources": 166
+    "primary_sources": 184
   },
   "trackers": [
     {
@@ -50,6 +50,32 @@
         "https://www.rfs.nsw.gov.au/feeds/fdrToban.xml"
       ],
       "field_gotcha": "Filter out `cap.contact` staff emails and structural fires (`Building`/`STRUCTURE`); Queensland `www.fire.qld.gov.au` is behind Incapsula (use the S3 `bushfireAlert.json` feed)."
+    },
+    {
+      "slug": "australia-strikes",
+      "name": "Australia Strikes & Industrial Disputes",
+      "country": "AU",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/australia-strikes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/australia-strikes.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "ABS Industrial Disputes, Australia (cat. 6321.0.55.001)",
+          "editore": "Australian Bureau of Statistics (ABS)",
+          "url": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/industrial-disputes-australia/latest-release",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/industrial-disputes-australia/latest-release",
+        "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/industrial-disputes-australia/sep-2026/All-time-series-spreadsheets.zip"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "australia-transit-alerts",
@@ -377,6 +403,38 @@
         "https://tie.digitraffic.fi/api/weather/v2/forecast-sections-simple/forecasts"
       ],
       "field_gotcha": "Digitraffic requires `Accept-Encoding: gzip` and a custom `Digitraffic-User` header; `tie.digitraffic.fi` v1 road endpoints are deprecated (use `weather/v2/`)."
+    },
+    {
+      "slug": "helsinki-transit",
+      "name": "Helsinki Transit Alerts (HSL)",
+      "country": "FI",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/helsinki-transit/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/helsinki-transit.json",
+      "badge_endpoint": "https://millhousedata.com/badges/helsinki-transit.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "HSL GTFS-Realtime Service Alerts v2",
+          "editore": "Helsinki Region Transport (HSL)",
+          "url": "https://realtime.hsl.fi/realtime/service-alerts/v2/hsl",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "HSL Static GTFS (routes.txt)",
+          "editore": "Helsinki Region Transport (HSL)",
+          "url": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://realtime.hsl.fi/realtime/service-alerts/v2/hsl",
+        "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "alertes-cyber",
@@ -1011,6 +1069,48 @@
         "https://warnung.bund.de/api31/dwd/mapData.json",
         "https://warnung.bund.de/api31/warnings/{id}.json",
         "https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "hong-kong-transit-alerts",
+      "name": "Hong Kong Transit Alerts & MTR Live Status",
+      "country": "HK",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/hong-kong-transit-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hong-kong-transit-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/hong-kong-transit-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "TD Special Traffic News (v1 & v2)",
+          "editore": "Transport Department, HKSAR Government",
+          "url": "https://resource.data.one.gov.hk/td/en/specialtrafficnews.xml",
+          "licenza": "https://data.gov.hk/en/terms-and-conditions"
+        },
+        {
+          "nome": "MTR Real-time Train Status / Next Train",
+          "editore": "MTR Corporation Limited",
+          "url": "https://rt.data.gov.hk/v1/transport/mtr/getSchedule.php",
+          "licenza": "https://data.gov.hk/en/terms-and-conditions"
+        },
+        {
+          "nome": "TD Traffic Notices XML",
+          "editore": "Transport Department, HKSAR Government",
+          "url": "https://www.td.gov.hk/datagovhk_tis/traffic-notices/Notices_on_Public_Transports.xml",
+          "licenza": "https://data.gov.hk/en/terms-and-conditions"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://resource.data.one.gov.hk/td/en/specialtrafficnews.xml",
+        "https://www.td.gov.hk/en/special_news/trafficnews.xml",
+        "https://rt.data.gov.hk/v1/transport/mtr/getSchedule.php",
+        "https://www.td.gov.hk/datagovhk_tis/traffic-notices/Notices_on_Public_Transports.xml",
+        "https://www.td.gov.hk/datagovhk_tis/traffic-notices/Special_Traffic_and_Transport_Arrangement.xml",
+        "https://www.td.gov.hk/datagovhk_tis/traffic-notices/Notices_on_Temporary_Road_Closure.xml"
       ],
       "field_gotcha": ""
     },
@@ -1997,6 +2097,66 @@
       "field_gotcha": ""
     },
     {
+      "slug": "komunikacja-polska",
+      "name": "Komunikacja miejska w Polsce: utrudnienia i opóźnienia",
+      "country": "PL",
+      "language": "pl",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/komunikacja-polska/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/komunikacja-polska.json",
+      "badge_endpoint": "https://millhousedata.com/badges/komunikacja-polska.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "ZTM Gdańsk – zmiany tras, BSK i komunikaty przystankowe",
+          "editore": "Zarząd Transportu Miejskiego w Gdańsku (ZTM w Gdańsku)",
+          "url": "https://ckan.multimediagdansk.pl/dataset/c24aa637-3619-4dc2-a171-a23eec8f2172",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "ZTP Kraków – GTFS-RT ServiceAlerts, TripUpdates i GTFS static",
+          "editore": "Zarząd Transportu Publicznego w Krakowie (ZTP w Krakowie)",
+          "url": "https://gtfs.ztp.krakow.pl/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "ZDiTM Szczecin – GTFS-RT Alerts, TripUpdates, zmiany rozkładów i wykaz linii",
+          "editore": "Zarząd Dróg i Transportu Miejskiego w Szczecinie (ZDiTM Szczecin)",
+          "url": "https://www.zditm.szczecin.pl/pl/zditm/dla-programistow",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "nome": "ZTM Poznań – GTFS-RT TripUpdates",
+          "editore": "Zarząd Transportu Miejskiego w Poznaniu (ZTM w Poznaniu)",
+          "url": "https://www.ztm.poznan.pl/otwarte-dane/dla-deweloperow/",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [
+        "https://files.cloudgdansk.pl/d/otwarte-dane/ztm/znt.json?v=1",
+        "https://files.cloudgdansk.pl/d/otwarte-dane/ztm/bsk.json?v=2",
+        "https://ckan2.multimediagdansk.pl/displayMessages",
+        "https://gtfs.ztp.krakow.pl/ServiceAlerts_A.pb",
+        "https://gtfs.ztp.krakow.pl/ServiceAlerts_T.pb",
+        "https://gtfs.ztp.krakow.pl/ServiceAlerts_M.pb",
+        "https://gtfs.ztp.krakow.pl/TripUpdates_A.pb",
+        "https://gtfs.ztp.krakow.pl/TripUpdates_T.pb",
+        "https://gtfs.ztp.krakow.pl/TripUpdates_M.pb",
+        "https://gtfs.ztp.krakow.pl/GTFS_KRK_A.zip",
+        "https://gtfs.ztp.krakow.pl/GTFS_KRK_T.zip",
+        "https://gtfs.ztp.krakow.pl/GTFS_KRK_M.zip",
+        "https://www.zditm.szczecin.pl/storage/gtfs/gtfs-rt-alerts.pb",
+        "https://www.zditm.szczecin.pl/storage/gtfs/gtfs-rt-trips.pb",
+        "https://www.zditm.szczecin.pl/api/v2/timetable-change-descriptions",
+        "https://www.zditm.szczecin.pl/api/v1/lines",
+        "https://www.ztm.poznan.pl/pl/dla-deweloperow/getGtfsRtFile?file=trip_updates.pb",
+        "https://www.ztm.poznan.pl/pl/dla-deweloperow/getGtfsFile?file=ka_gtfs.zip"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "singapore-haze-dengue",
       "name": "Singapore Haze & Dengue Today: PSI, PM2.5 and Dengue Clusters",
       "country": "SG",
@@ -2582,6 +2742,31 @@
       "field_gotcha": "Strip Outlook SafeLinks and DBT staff emails/phones from OPSS Atom/Content API payloads; never download third-party `assets.publishing.service.gov.uk` PDFs."
     },
     {
+      "slug": "uk-strikes",
+      "name": "UK Strike Statistics & Labour Disputes Tracker (ONS)",
+      "country": "GB",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/uk-strikes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-strikes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-strikes.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Labour disputes in the UK (LABD)",
+          "editore": "Office for National Statistics (ONS)",
+          "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/workplacedisputesandworkingconditions/datasets/labdlabourdisputesintheuk",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/workplacedisputesandworkingconditions/datasets/labdlabourdisputesintheuk/data"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "california-roads",
       "name": "California Roads & Passes",
       "country": "US",
@@ -2680,6 +2865,45 @@
         "https://data.cityofnewyork.us/resource/43nn-pn8j.csv",
         "https://data.cityofchicago.org/resource/4ijn-s7e5.csv",
         "https://data.kingcounty.gov/resource/r878-4sxa.csv"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "seattle-transit-alerts",
+      "name": "Seattle & King County Transit Alerts",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/seattle-transit-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/seattle-transit-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/seattle-transit-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "King County Metro GTFS-Realtime Service Alerts",
+          "editore": "King County Metro",
+          "url": "https://s3.amazonaws.com/kcm-alerts-realtime-prod/alerts.pb",
+          "licenza": "https://kingcounty.gov/en/dept/metro/rider-tools/mobile-and-web-apps"
+        },
+        {
+          "nome": "King County Metro Static GTFS Schedule",
+          "editore": "King County Metro",
+          "url": "https://metro.kingcounty.gov/GTFS/google_transit.zip",
+          "licenza": "https://kingcounty.gov/en/dept/metro/rider-tools/mobile-and-web-apps"
+        },
+        {
+          "nome": "Community Transit GTFS-Realtime Service Alerts",
+          "editore": "Community Transit (Snohomish County)",
+          "url": "https://s3.amazonaws.com/commtrans-realtime-prod/alerts.pb",
+          "licenza": "https://www.communitytransit.org/open-data"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://s3.amazonaws.com/kcm-alerts-realtime-prod/alerts.pb",
+        "https://metro.kingcounty.gov/GTFS/google_transit.zip",
+        "https://s3.amazonaws.com/commtrans-realtime-prod/alerts.pb"
       ],
       "field_gotcha": ""
     },
@@ -2996,6 +3220,91 @@
       ],
       "keyless_endpoints": [
         "https://www.fhfa.gov/hpi/download/quarterly_datasets/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "us-metro-transit-alerts",
+      "name": "US Metro & Bus Transit Alerts",
+      "country": "US",
+      "language": "en",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/us-metro-transit-alerts/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-metro-transit-alerts.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-metro-transit-alerts.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "San Diego MTS GTFS-Realtime Service Alerts & GTFS",
+          "editore": "San Diego Metropolitan Transit System (MTS)",
+          "url": "https://www.sdmts.com/business-center/app-developers/real-time-data",
+          "licenza": "https://www.sdmts.com/business-center/app-developers/terms-and-conditions"
+        },
+        {
+          "nome": "Valley Metro GTFS-Realtime Service Alerts & GTFS",
+          "editore": "Valley Metro / City of Phoenix Open Data",
+          "url": "https://www.phoenixopendata.com/api/3/action/package_search?q=valley+metro",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "VIA Metropolitan Transit GTFS-Realtime Alerts & GTFS",
+          "editore": "VIA Metropolitan Transit (San Antonio)",
+          "url": "https://www.viainfo.net/developer-resources/",
+          "licenza": "https://www.viainfo.net/developers-license-agreement/"
+        },
+        {
+          "nome": "Metro Transit St. Louis GTFS-Realtime Alerts & GTFS",
+          "editore": "Bi-State Development Agency dba Metro Transit (St. Louis)",
+          "url": "https://www.metrostlouis.org/developer-resources/",
+          "licenza": "https://www.metrostlouis.org/developer-resources/"
+        },
+        {
+          "nome": "MDOT MTA GTFS-Realtime Service Alerts & GTFS",
+          "editore": "Maryland Transit Administration (MDOT MTA)",
+          "url": "https://www.mta.maryland.gov/developer-resources",
+          "licenza": "https://www.mta.maryland.gov/developer-resources"
+        },
+        {
+          "nome": "Cincinnati Metro / SORTA GTFS-Realtime Alerts & GTFS",
+          "editore": "Southwest Ohio Regional Transit Authority (SORTA/Metro)",
+          "url": "https://www.go-metro.com/about/developer-data/",
+          "licenza": "https://www.go-metro.com/about/developer-data/"
+        },
+        {
+          "nome": "Santa Cruz METRO GTFS-Realtime Alerts & GTFS",
+          "editore": "Santa Cruz Metropolitan Transit District (SCMTD)",
+          "url": "https://developer.scmetro.org/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Big Blue Bus GTFS-Realtime Alerts & GTFS",
+          "editore": "City of Santa Monica Big Blue Bus",
+          "url": "https://gtfs.bigbluebus.com/",
+          "licenza": "https://gtfs.bigbluebus.com/terms-and-conditions"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://app.mecatran.com/utw/ws/gtfsfeed/alerts/sdmts?apiKey=78161d20210d221e242d3f62056b1e764469525a",
+        "https://www.sdmts.com/google_transit_files/google_transit.zip",
+        "https://mna.mecatran.com/utw/ws/gtfsfeed/alerts/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f",
+        "https://mna.mecatran.com/utw/ws/gtfsfeed/static/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f",
+        "http://gtfs.viainfo.net/alert/alerts.pb",
+        "https://www.viainfo.net/BusService/google_transit.zip",
+        "https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb",
+        "https://www.metrostlouis.org/Transit/google_transit.zip",
+        "https://feeds.mta.maryland.gov/alerts.pb",
+        "https://feeds.mta.maryland.gov/gtfs/metro",
+        "https://feeds.mta.maryland.gov/gtfs/light-rail",
+        "https://feeds.mta.maryland.gov/gtfs/marc",
+        "https://feeds.mta.maryland.gov/gtfs/local-bus",
+        "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/alert/alerts.pb",
+        "https://www.go-metro.com/uploads/GTFS/google_transit.zip",
+        "https://rt.scmetro.org/gtfsrt/alerts",
+        "https://developer.scmetro.org/gtfs.zip",
+        "https://gtfs.bigbluebus.com/alerts.bin",
+        "https://gtfs.bigbluebus.com/current.zip"
       ],
       "field_gotcha": ""
     },

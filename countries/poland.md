@@ -5,6 +5,7 @@
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
 | [Jakość powietrza w Polsce i ostrzeżenia IMGW](#polska-powietrze) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/polska-powietrze.json)](https://millhousedata.com/polska-powietrze/) | [Live](https://millhousedata.com/polska-powietrze/) |
+| [Komunikacja miejska w Polsce: utrudnienia i opóźnienia](#komunikacja-polska) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/komunikacja-polska.json)](https://millhousedata.com/komunikacja-polska/) | [Live](https://millhousedata.com/komunikacja-polska/) |
 
 ---
 
@@ -24,3 +25,28 @@
 **Keyless Endpoints / Feeds:**
 - `https://api.gios.gov.pl/pjp-api/v1/rest`
 - `https://danepubliczne.imgw.pl/api/data`
+
+### <a id="komunikacja-polska"></a>Komunikacja miejska w Polsce: utrudnienia i opóźnienia
+
+[![Komunikacja miejska w Polsce: utrudnienia i opóźnienia](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/komunikacja-polska.json)](https://millhousedata.com/komunikacja-polska/)
+
+- **Live Tracker:** https://millhousedata.com/komunikacja-polska/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `pl` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Zarząd Transportu Miejskiego w Gdańsku (ZTM w Gdańsku)** — [ZTM Gdańsk – zmiany tras, BSK i komunikaty przystankowe](https://ckan.multimediagdansk.pl/dataset/c24aa637-3619-4dc2-a171-a23eec8f2172) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Zarząd Transportu Publicznego w Krakowie (ZTP w Krakowie)** — [ZTP Kraków – GTFS-RT ServiceAlerts, TripUpdates i GTFS static](https://gtfs.ztp.krakow.pl/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Zarząd Dróg i Transportu Miejskiego w Szczecinie (ZDiTM Szczecin)** — [ZDiTM Szczecin – GTFS-RT Alerts, TripUpdates, zmiany rozkładów i wykaz linii](https://www.zditm.szczecin.pl/pl/zditm/dla-programistow) (`https://creativecommons.org/publicdomain/zero/1.0/`)
+- **Zarząd Transportu Miejskiego w Poznaniu (ZTM w Poznaniu)** — [ZTM Poznań – GTFS-RT TripUpdates](https://www.ztm.poznan.pl/otwarte-dane/dla-deweloperow/)
+
+**Keyless Endpoints / Feeds:**
+- `https://files.cloudgdansk.pl/d/otwarte-dane/ztm/znt.json?v=1`
+- `https://files.cloudgdansk.pl/d/otwarte-dane/ztm/bsk.json?v=2`
+- `https://ckan2.multimediagdansk.pl/displayMessages`
+- `https://gtfs.ztp.krakow.pl/ServiceAlerts_A.pb`
+- `https://gtfs.ztp.krakow.pl/ServiceAlerts_T.pb`
+- `https://gtfs.ztp.krakow.pl/ServiceAlerts_M.pb`
+- `https://gtfs.ztp.krakow.pl/TripUpdates_A.pb`
+- `https://gtfs.ztp.krakow.pl/TripUpdates_T.pb`

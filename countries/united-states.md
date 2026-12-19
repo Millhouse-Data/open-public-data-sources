@@ -7,6 +7,7 @@
 | [California Roads & Passes](#california-roads) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/california-roads.json)](https://millhousedata.com/california-roads/) | [Live](https://millhousedata.com/california-roads/) |
 | [NYC Subway & Transit Service Alerts](#nyc-subway-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-subway-alerts.json)](https://millhousedata.com/nyc-subway-alerts/) | [Live](https://millhousedata.com/nyc-subway-alerts/) |
 | [Restaurant Health Inspections: NYC, Chicago & Seattle](#us-restaurant-inspections) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-restaurant-inspections.json)](https://millhousedata.com/us-restaurant-inspections/) | [Live](https://millhousedata.com/us-restaurant-inspections/) |
+| [Seattle & King County Transit Alerts](#seattle-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/seattle-transit-alerts.json)](https://millhousedata.com/seattle-transit-alerts/) | [Live](https://millhousedata.com/seattle-transit-alerts/) |
 | [U.S. Food Recalls Today](#us-food-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-food-recalls.json)](https://millhousedata.com/us-food-recalls/) | [Live](https://millhousedata.com/us-food-recalls/) |
 | [U.S. Product Recalls (CPSC)](#us-product-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-product-recalls.json)](https://millhousedata.com/us-product-recalls/) | [Live](https://millhousedata.com/us-product-recalls/) |
 | [US Airport & Flight Delays Today](#us-airports) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-airports.json)](https://millhousedata.com/us-airports/) | [Live](https://millhousedata.com/us-airports/) |
@@ -18,6 +19,7 @@
 | [US Drought Monitor & Reservoir Levels](#us-drought) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-drought.json)](https://millhousedata.com/us-drought/) | [Live](https://millhousedata.com/us-drought/) |
 | [US Fair Market Rents by State, County & ZIP Code (HUD)](#us-rent-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rent-prices.json)](https://millhousedata.com/us-rent-prices/) | [Live](https://millhousedata.com/us-rent-prices/) |
 | [US House Prices by State & Metro Area](#us-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-house-prices.json)](https://millhousedata.com/us-house-prices/) | [Live](https://millhousedata.com/us-house-prices/) |
+| [US Metro & Bus Transit Alerts](#us-metro-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-metro-transit-alerts.json)](https://millhousedata.com/us-metro-transit-alerts/) | [Live](https://millhousedata.com/us-metro-transit-alerts/) |
 | [US Metro & Rail Transit Alerts](#us-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-transit-alerts.json)](https://millhousedata.com/us-transit-alerts/) | [Live](https://millhousedata.com/us-transit-alerts/) |
 | [US River Levels & Flood Stages](#us-rivers) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rivers.json)](https://millhousedata.com/us-rivers/) | [Live](https://millhousedata.com/us-rivers/) |
 | [US Salaries & Wages by Job, State & City](#us-salaries) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-salaries.json)](https://millhousedata.com/us-salaries/) | [Live](https://millhousedata.com/us-salaries/) |
@@ -92,6 +94,25 @@
 - `https://data.cityofnewyork.us/resource/43nn-pn8j.csv`
 - `https://data.cityofchicago.org/resource/4ijn-s7e5.csv`
 - `https://data.kingcounty.gov/resource/r878-4sxa.csv`
+
+### <a id="seattle-transit-alerts"></a>Seattle & King County Transit Alerts
+
+[![Seattle & King County Transit Alerts](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/seattle-transit-alerts.json)](https://millhousedata.com/seattle-transit-alerts/)
+
+- **Live Tracker:** https://millhousedata.com/seattle-transit-alerts/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **King County Metro** — [King County Metro GTFS-Realtime Service Alerts](https://s3.amazonaws.com/kcm-alerts-realtime-prod/alerts.pb) (`https://kingcounty.gov/en/dept/metro/rider-tools/mobile-and-web-apps`)
+- **King County Metro** — [King County Metro Static GTFS Schedule](https://metro.kingcounty.gov/GTFS/google_transit.zip) (`https://kingcounty.gov/en/dept/metro/rider-tools/mobile-and-web-apps`)
+- **Community Transit (Snohomish County)** — [Community Transit GTFS-Realtime Service Alerts](https://s3.amazonaws.com/commtrans-realtime-prod/alerts.pb) (`https://www.communitytransit.org/open-data`)
+
+**Keyless Endpoints / Feeds:**
+- `https://s3.amazonaws.com/kcm-alerts-realtime-prod/alerts.pb`
+- `https://metro.kingcounty.gov/GTFS/google_transit.zip`
+- `https://s3.amazonaws.com/commtrans-realtime-prod/alerts.pb`
 
 ### <a id="us-food-recalls"></a>U.S. Food Recalls Today
 
@@ -283,6 +304,35 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://www.fhfa.gov/hpi/download/quarterly_datasets/`
+
+### <a id="us-metro-transit-alerts"></a>US Metro & Bus Transit Alerts
+
+[![US Metro & Bus Transit Alerts](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-metro-transit-alerts.json)](https://millhousedata.com/us-metro-transit-alerts/)
+
+- **Live Tracker:** https://millhousedata.com/us-metro-transit-alerts/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **San Diego Metropolitan Transit System (MTS)** — [San Diego MTS GTFS-Realtime Service Alerts & GTFS](https://www.sdmts.com/business-center/app-developers/real-time-data) (`https://www.sdmts.com/business-center/app-developers/terms-and-conditions`)
+- **Valley Metro / City of Phoenix Open Data** — [Valley Metro GTFS-Realtime Service Alerts & GTFS](https://www.phoenixopendata.com/api/3/action/package_search?q=valley+metro) (`https://creativecommons.org/licenses/by/4.0/`)
+- **VIA Metropolitan Transit (San Antonio)** — [VIA Metropolitan Transit GTFS-Realtime Alerts & GTFS](https://www.viainfo.net/developer-resources/) (`https://www.viainfo.net/developers-license-agreement/`)
+- **Bi-State Development Agency dba Metro Transit (St. Louis)** — [Metro Transit St. Louis GTFS-Realtime Alerts & GTFS](https://www.metrostlouis.org/developer-resources/) (`https://www.metrostlouis.org/developer-resources/`)
+- **Maryland Transit Administration (MDOT MTA)** — [MDOT MTA GTFS-Realtime Service Alerts & GTFS](https://www.mta.maryland.gov/developer-resources) (`https://www.mta.maryland.gov/developer-resources`)
+- **Southwest Ohio Regional Transit Authority (SORTA/Metro)** — [Cincinnati Metro / SORTA GTFS-Realtime Alerts & GTFS](https://www.go-metro.com/about/developer-data/) (`https://www.go-metro.com/about/developer-data/`)
+- **Santa Cruz Metropolitan Transit District (SCMTD)** — [Santa Cruz METRO GTFS-Realtime Alerts & GTFS](https://developer.scmetro.org/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **City of Santa Monica Big Blue Bus** — [Big Blue Bus GTFS-Realtime Alerts & GTFS](https://gtfs.bigbluebus.com/) (`https://gtfs.bigbluebus.com/terms-and-conditions`)
+
+**Keyless Endpoints / Feeds:**
+- `https://app.mecatran.com/utw/ws/gtfsfeed/alerts/sdmts?apiKey=78161d20210d221e242d3f62056b1e764469525a`
+- `https://www.sdmts.com/google_transit_files/google_transit.zip`
+- `https://mna.mecatran.com/utw/ws/gtfsfeed/alerts/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f`
+- `https://mna.mecatran.com/utw/ws/gtfsfeed/static/valleymetro?apiKey=4f22263f69671d7f49726c3011333e527368211f`
+- `http://gtfs.viainfo.net/alert/alerts.pb`
+- `https://www.viainfo.net/BusService/google_transit.zip`
+- `https://www.metrostlouis.org/RealTimeData/StlRealTimeAlerts.pb`
+- `https://www.metrostlouis.org/Transit/google_transit.zip`
 
 ### <a id="us-transit-alerts"></a>US Metro & Rail Transit Alerts
 

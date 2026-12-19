@@ -17,6 +17,7 @@
 | [UK MOT Pass Rates & Car Reliability](#uk-mot-pass-rates) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-mot-pass-rates.json)](https://millhousedata.com/uk-mot-pass-rates/) | [Live](https://millhousedata.com/uk-mot-pass-rates/) |
 | [UK Power Cuts: Live SSEN Outages Today](#uk-power-cuts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-power-cuts.json)](https://millhousedata.com/uk-power-cuts/) | [Live](https://millhousedata.com/uk-power-cuts/) |
 | [UK Product Safety Alerts & Recalls](#uk-product-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-product-recalls.json)](https://millhousedata.com/uk-product-recalls/) | [Live](https://millhousedata.com/uk-product-recalls/) |
+| [UK Strike Statistics & Labour Disputes Tracker (ONS)](#uk-strikes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-strikes.json)](https://millhousedata.com/uk-strikes/) | [Live](https://millhousedata.com/uk-strikes/) |
 
 ---
 
@@ -254,3 +255,18 @@
 - `https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`
 
 **Field Gotcha:** Strip Outlook SafeLinks and DBT staff emails/phones from OPSS Atom/Content API payloads; never download third-party `assets.publishing.service.gov.uk` PDFs.
+
+### <a id="uk-strikes"></a>UK Strike Statistics & Labour Disputes Tracker (ONS)
+
+[![UK Strike Statistics & Labour Disputes Tracker (ONS)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-strikes.json)](https://millhousedata.com/uk-strikes/)
+
+- **Live Tracker:** https://millhousedata.com/uk-strikes/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Office for National Statistics (ONS)** — [Labour disputes in the UK (LABD)](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/workplacedisputesandworkingconditions/datasets/labdlabourdisputesintheuk) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/workplacedisputesandworkingconditions/datasets/labdlabourdisputesintheuk/data`
