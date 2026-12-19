@@ -2151,6 +2151,7 @@
         "https://www.zditm.szczecin.pl/storage/gtfs/gtfs-rt-trips.pb",
         "https://www.zditm.szczecin.pl/api/v2/timetable-change-descriptions",
         "https://www.zditm.szczecin.pl/api/v1/lines",
+        "https://www.zditm.szczecin.pl/storage/gtfs/gtfs.zip",
         "https://www.ztm.poznan.pl/pl/dla-deweloperow/getGtfsRtFile?file=trip_updates.pb",
         "https://www.ztm.poznan.pl/pl/dla-deweloperow/getGtfsFile?file=ka_gtfs.zip"
       ],
