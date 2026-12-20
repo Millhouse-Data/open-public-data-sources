@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 118,
-    "countries": 22,
-    "primary_sources": 184
+    "trackers": 120,
+    "countries": 24,
+    "primary_sources": 186
   },
   "trackers": [
     {
@@ -2158,6 +2158,33 @@
       "field_gotcha": ""
     },
     {
+      "slug": "transportes-lisboa",
+      "name": "Alertas de Transportes — Área Metropolitana de Lisboa",
+      "country": "PT",
+      "language": "pt",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/transportes-lisboa/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/transportes-lisboa.json",
+      "badge_endpoint": "https://millhousedata.com/badges/transportes-lisboa.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "API REST v2 — Alertas de serviço, linhas e municípios",
+          "editore": "Carris Metropolitana / Transportes Metropolitanos de Lisboa (TML)",
+          "url": "https://www.carrismetropolitana.pt/dados-abertos",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.carrismetropolitana.pt/v2/alerts",
+        "https://api.carrismetropolitana.pt/v2/lines",
+        "https://api.carrismetropolitana.pt/v1/municipalities"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "singapore-haze-dengue",
       "name": "Singapore Haze & Dengue Today: PSI, PM2.5 and Dengue Clusters",
       "country": "SG",
@@ -2326,6 +2353,39 @@
         "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
         "https://nap.dgt.es/",
         "https://datos.gob.es/es/catalogo/e00130502-incidencias-de-trafico-srti-en-formato-lod-datex-ii1"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "stockholm-trafik",
+      "name": "Trafikstörningar Stockholm (SL)",
+      "country": "SE",
+      "language": "sv",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/stockholm-trafik/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/stockholm-trafik.json",
+      "badge_endpoint": "https://millhousedata.com/badges/stockholm-trafik.json",
+      "schedule": "hourly",
+      "output_license": "https://www.trafiklab.se/api/other-apis/sl/licence/",
+      "sources": [
+        {
+          "nome": "SL Deviations API v1",
+          "editore": "AB Storstockholms Lokaltrafik (SL) via Trafiklab.se",
+          "url": "https://www.trafiklab.se/api/other-apis/sl/deviations/",
+          "licenza": "https://www.trafiklab.se/api/other-apis/sl/licence/"
+        },
+        {
+          "nome": "SL Transport API v1 (linjer)",
+          "editore": "AB Storstockholms Lokaltrafik (SL) via Trafiklab.se",
+          "url": "https://www.trafiklab.se/api/other-apis/sl/transport/",
+          "licenza": "https://www.trafiklab.se/api/other-apis/sl/licence/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://deviations.integration.sl.se/v1/messages?future=true",
+        "https://transport.integration.sl.se/v1/lines?transport_authority_id=1",
+        "https://transport.integration.sl.se/v1/lines?transport_authority_id=8"
       ],
       "field_gotcha": ""
     },
