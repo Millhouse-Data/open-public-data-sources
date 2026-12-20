@@ -4,10 +4,26 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025)](#navn-norge) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/navn-norge.json)](https://millhousedata.com/navn-norge/) | [Live](https://millhousedata.com/navn-norge/) |
 | [Norway Weather & Marine Alerts](#norway-weather-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/norway-weather-alerts.json)](https://millhousedata.com/norway-weather-alerts/) | [Live](https://millhousedata.com/norway-weather-alerts/) |
 | [Trafikkmeldinger og avvik i Norge](#trafikk) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafikk.json)](https://millhousedata.com/trafikk/) | [Live](https://millhousedata.com/trafikk/) |
 
 ---
+
+### <a id="navn-norge"></a>Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025)
+
+[![Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/navn-norge.json)](https://millhousedata.com/navn-norge/)
+
+- **Live Tracker:** https://millhousedata.com/navn-norge/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `no` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Statistisk sentralbyrå (SSB)** — [Tabell 10467: Fødte, etter jente- eller guttenavn](https://data.ssb.no/api/v0/no/table/10467) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.ssb.no/api/v0/no/table/10467`
 
 ### <a id="norway-weather-alerts"></a>Norway Weather & Marine Alerts
 

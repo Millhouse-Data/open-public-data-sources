@@ -4,9 +4,26 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Ireland Baby Names: Official CSO Rankings & History](#ireland-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ireland-baby-names.json)](https://millhousedata.com/ireland-baby-names/) | [Live](https://millhousedata.com/ireland-baby-names/) |
 | [Ireland Weather Warnings](#ireland-weather-warnings) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ireland-weather-warnings.json)](https://millhousedata.com/ireland-weather-warnings/) | [Live](https://millhousedata.com/ireland-weather-warnings/) |
 
 ---
+
+### <a id="ireland-baby-names"></a>Ireland Baby Names: Official CSO Rankings & History
+
+[![Ireland Baby Names: Official CSO Rankings & History](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ireland-baby-names.json)](https://millhousedata.com/ireland-baby-names/)
+
+- **Live Tracker:** https://millhousedata.com/ireland-baby-names/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Central Statistics Office (CSO)** — [Boys Names in Ireland with 3 or More Occurrences (VSA50)](https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VSA50/CSV/1.0/en) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Central Statistics Office (CSO)** — [Girls Names in Ireland with 3 or More Occurrences (VSA60)](https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VSA60/CSV/1.0/en) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API`
 
 ### <a id="ireland-weather-warnings"></a>Ireland Weather Warnings
 

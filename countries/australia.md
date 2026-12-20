@@ -4,11 +4,33 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Australia Baby Names: Official State Rankings (NSW, QLD & SA)](#australia-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-baby-names.json)](https://millhousedata.com/australia-baby-names/) | [Live](https://millhousedata.com/australia-baby-names/) |
 | [Australia Bushfires Tracker](#bushfires) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json)](https://millhousedata.com/bushfires/) | [Live](https://millhousedata.com/bushfires/) |
 | [Australia Strikes & Industrial Disputes](#australia-strikes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json)](https://millhousedata.com/australia-strikes/) | [Live](https://millhousedata.com/australia-strikes/) |
 | [Australia Transit & Rail Alerts](#australia-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-transit-alerts.json)](https://millhousedata.com/australia-transit-alerts/) | [Live](https://millhousedata.com/australia-transit-alerts/) |
 
 ---
+
+### <a id="australia-baby-names"></a>Australia Baby Names: Official State Rankings (NSW, QLD & SA)
+
+[![Australia Baby Names: Official State Rankings (NSW, QLD & SA)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-baby-names.json)](https://millhousedata.com/australia-baby-names/)
+
+- **Live Tracker:** https://millhousedata.com/australia-baby-names/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **NSW Registry of Births, Deaths and Marriages** — [Popular Baby Names 1952 to 2025 (NSW)](https://data.nsw.gov.au/data/dataset/popular-baby-names-1952-to-2025) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Queensland Registry of Births, Deaths and Marriages** — [Top 100 Baby Names (Queensland)](https://www.data.qld.gov.au/dataset/top-100-baby-names) (`https://creativecommons.org/licenses/by/3.0/au/`)
+- **Consumer and Business Services South Australia** — [Popular Baby Names (South Australia)](https://data.sa.gov.au/data/dataset/popular-baby-names) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.nsw.gov.au/data/dataset/a677cbe2-91e1-4e45-b771-08830d3d9e41/resource/2adcb228-9101-4c95-a786-b3216539b4a2/download/popular_baby_names_1952_to_2025.csv`
+- `https://www.data.qld.gov.au/dataset/top-100-baby-names`
+- `https://www.data.qld.gov.au/dataset/2785b0e3-7926-4f23-bd13-7c81b232b744/resource/48619191-15bf-4028-9dbe-f12175810f2b/download/top-100-baby-names-2025.csv`
+- `https://data.sa.gov.au/data/dataset/9849aa7f-e316-426e-8ab5-74658a62c7e6/resource/cee2e05d-3547-4c73-8ee0-b2698aa4e732/download/male-top-100-2025.xlsx`
+- `https://data.sa.gov.au/data/dataset/9849aa7f-e316-426e-8ab5-74658a62c7e6/resource/4cf818b0-7af2-411d-bec3-ead451c3ce8b/download/female-top-100-2025.xlsx`
 
 ### <a id="bushfires"></a>Australia Bushfires Tracker
 

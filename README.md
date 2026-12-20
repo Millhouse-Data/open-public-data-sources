@@ -3,13 +3,13 @@
 [![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-A verified, field-tested directory of **120 official government, transit, weather, safety, education, and scientific open-data feeds** across **24 countries & global scopes** (186 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+A verified, field-tested directory of **132 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (200 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
 - **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
 - **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
-- **Live Shields.io Status Badges for all 120 trackers:** [`BADGES.md`](BADGES.md)
+- **Live Shields.io Status Badges for all 132 trackers:** [`BADGES.md`](BADGES.md)
 
 ---
 
@@ -22,25 +22,27 @@ A verified, field-tested directory of **120 official government, transit, weathe
 | [Italy](countries/italy.md) | `IT` | 16 |
 | [United Kingdom](countries/united-kingdom.md) | `GB` | 14 |
 | [World & Global](countries/world.md) | `XX` | 9 |
-| [Canada](countries/canada.md) | `CA` | 6 |
+| [Canada](countries/canada.md) | `CA` | 7 |
+| [Spain](countries/spain.md) | `ES` | 6 |
 | [Germany](countries/germany.md) | `DE` | 5 |
-| [Spain](countries/spain.md) | `ES` | 5 |
-| [Australia](countries/australia.md) | `AU` | 3 |
-| [Finland](countries/finland.md) | `FI` | 2 |
+| [Australia](countries/australia.md) | `AU` | 4 |
+| [Finland](countries/finland.md) | `FI` | 3 |
+| [Norway](countries/norway.md) | `NO` | 3 |
+| [Poland](countries/poland.md) | `PL` | 3 |
+| [Austria](countries/austria.md) | `AT` | 2 |
 | [Hong Kong](countries/hong-kong.md) | `HK` | 2 |
-| [Norway](countries/norway.md) | `NO` | 2 |
-| [Poland](countries/poland.md) | `PL` | 2 |
-| [Austria](countries/austria.md) | `AT` | 1 |
+| [Ireland](countries/ireland.md) | `IE` | 2 |
+| [Sweden](countries/sweden.md) | `SE` | 2 |
+| [Switzerland](countries/switzerland.md) | `CH` | 2 |
+| [Belgium](countries/belgium.md) | `BE` | 1 |
 | [Czechia](countries/czechia.md) | `CZ` | 1 |
-| [Ireland](countries/ireland.md) | `IE` | 1 |
 | [Japan](countries/japan.md) | `JP` | 1 |
 | [Mexico](countries/mexico.md) | `MX` | 1 |
 | [Netherlands](countries/netherlands.md) | `NL` | 1 |
 | [New Zealand](countries/new-zealand.md) | `NZ` | 1 |
 | [Portugal](countries/portugal.md) | `PT` | 1 |
 | [Singapore](countries/singapore.md) | `SG` | 1 |
-| [Sweden](countries/sweden.md) | `SE` | 1 |
-| [Switzerland](countries/switzerland.md) | `CH` | 1 |
+| [Slovenia](countries/slovenia.md) | `SI` | 1 |
 
 ## Browse by Topic Hub
 
@@ -52,7 +54,7 @@ A verified, field-tested directory of **120 official government, transit, weathe
 | [Weather & Earthquakes](topics/weather-earthquakes.md) | 34 | [Live Earthquakes, Weather Warnings, Floods & Snow Trackers](https://millhousedata.com/weather-earthquakes/) |
 | [Recalls & Safety](topics/recalls-safety.md) | 17 | [Product Recalls, Car Safety Defects & Food Hygiene Ratings](https://millhousedata.com/recalls-safety/) |
 | [Housing, Money & Crime](topics/housing-money.md) | 11 | [House Prices, Rents, Interest Rates, Bank Complaints & Crime Data](https://millhousedata.com/housing-money/) |
-| [Space, Sky & Civic](topics/space-sky.md) | 10 | [Rocket Launches, Aurora Forecast, Asteroids & Civic Calendars](https://millhousedata.com/space-sky/) |
+| [Space, Sky & Civic](topics/space-sky.md) | 22 | [Rocket Launches, Aurora Forecast, Asteroids & Civic Calendars](https://millhousedata.com/space-sky/) |
 
 ---
 
@@ -77,13 +79,13 @@ All trackers expose a cached Shields.io endpoint (`/badges/<slug>.json`, refresh
 ```
 
 ```markdown
+[![Australia Baby Names: Official State Rankings (NSW, QLD & SA)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-baby-names.json)](https://millhousedata.com/australia-baby-names/)
+```
+```markdown
 [![Australia Bushfires Tracker](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json)](https://millhousedata.com/bushfires/)
 ```
 ```markdown
 [![Australia Strikes & Industrial Disputes](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json)](https://millhousedata.com/australia-strikes/)
-```
-```markdown
-[![Australia Transit & Rail Alerts](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-transit-alerts.json)](https://millhousedata.com/australia-transit-alerts/)
 ```
 
 ---

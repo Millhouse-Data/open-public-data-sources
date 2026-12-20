@@ -5,11 +5,52 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 120,
-    "countries": 24,
-    "primary_sources": 186
+    "trackers": 132,
+    "countries": 26,
+    "primary_sources": 200
   },
   "trackers": [
+    {
+      "slug": "australia-baby-names",
+      "name": "Australia Baby Names: Official State Rankings (NSW, QLD & SA)",
+      "country": "AU",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/australia-baby-names/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-baby-names.json",
+      "badge_endpoint": "https://millhousedata.com/badges/australia-baby-names.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Popular Baby Names 1952 to 2025 (NSW)",
+          "editore": "NSW Registry of Births, Deaths and Marriages",
+          "url": "https://data.nsw.gov.au/data/dataset/popular-baby-names-1952-to-2025",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Top 100 Baby Names (Queensland)",
+          "editore": "Queensland Registry of Births, Deaths and Marriages",
+          "url": "https://www.data.qld.gov.au/dataset/top-100-baby-names",
+          "licenza": "https://creativecommons.org/licenses/by/3.0/au/"
+        },
+        {
+          "nome": "Popular Baby Names (South Australia)",
+          "editore": "Consumer and Business Services South Australia",
+          "url": "https://data.sa.gov.au/data/dataset/popular-baby-names",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.nsw.gov.au/data/dataset/a677cbe2-91e1-4e45-b771-08830d3d9e41/resource/2adcb228-9101-4c95-a786-b3216539b4a2/download/popular_baby_names_1952_to_2025.csv",
+        "https://www.data.qld.gov.au/dataset/top-100-baby-names",
+        "https://www.data.qld.gov.au/dataset/2785b0e3-7926-4f23-bd13-7c81b232b744/resource/48619191-15bf-4028-9dbe-f12175810f2b/download/top-100-baby-names-2025.csv",
+        "https://data.sa.gov.au/data/dataset/9849aa7f-e316-426e-8ab5-74658a62c7e6/resource/cee2e05d-3547-4c73-8ee0-b2698aa4e732/download/male-top-100-2025.xlsx",
+        "https://data.sa.gov.au/data/dataset/9849aa7f-e316-426e-8ab5-74658a62c7e6/resource/4cf818b0-7af2-411d-bec3-ead451c3ce8b/download/female-top-100-2025.xlsx"
+      ],
+      "field_gotcha": ""
+    },
     {
       "slug": "bushfires",
       "name": "Australia Bushfires Tracker",
@@ -114,6 +155,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "vornamen-oesterreich",
+      "name": "Vornamen in Österreich: Statistik Austria Rangliste",
+      "country": "AT",
+      "language": "de",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/vornamen-oesterreich/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vornamen-oesterreich.json",
+      "badge_endpoint": "https://millhousedata.com/badges/vornamen-oesterreich.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "OGDEXT_VORNAMEN_1 — Vornamen Neugeborener ab 1984",
+          "editore": "Statistik Austria",
+          "url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_VORNAMEN_1",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.statistik.gv.at/data/OGDEXT_VORNAMEN_1.csv"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "wien-verkehr",
       "name": "Öffi-Störungen & Baustellen Wien",
       "country": "AT",
@@ -147,6 +213,57 @@
         "https://data.wien.gv.at/csv/wienerlinien-ogd-steige.csv",
         "https://digitales.wien.gv.at/open-data/",
         "https://www.data.gv.at/api/hub/repo/datasets/cfba4373-a654-3e0b-80f8-348738169f95"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "prenoms-belgique",
+      "name": "Prénoms en Belgique : classement officiel Statbel (1995–2025)",
+      "country": "BE",
+      "language": "fr",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/prenoms-belgique/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/prenoms-belgique.json",
+      "badge_endpoint": "https://millhousedata.com/badges/prenoms-belgique.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Prénoms garçons et filles depuis 1995",
+          "editore": "Statbel",
+          "url": "https://statbel.fgov.be/en/themes/population/family-names-and-first-names/first-names-boys-and-girls",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.10%20Namen%20en%20voornamen/5.10.%203%20Voornamen%20meisjes%20en%20jongens/Firstnames_Boys_1995-.xlsx",
+        "https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.10%20Namen%20en%20voornamen/5.10.%203%20Voornamen%20meisjes%20en%20jongens/Firstnames_Girls_1995-.xlsx"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "canada-baby-names",
+      "name": "Canada Baby Names: Official Rankings & History (StatCan)",
+      "country": "CA",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/canada-baby-names/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-baby-names.json",
+      "badge_endpoint": "https://millhousedata.com/badges/canada-baby-names.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Table 17-10-0147-01: First names at birth by sex at birth",
+          "editore": "Statistics Canada",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701",
+          "licenza": "https://www.statcan.gc.ca/en/reference/licence"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www150.statcan.gc.ca/n1/tbl/csv/17100147-eng.zip"
       ],
       "field_gotcha": ""
     },
@@ -373,6 +490,32 @@
         "https://pid.cz/feed/rss-vyluky/",
         "https://data.pid.cz/PID_GTFS.zip",
         "https://pid.cz/o-systemu/opendata/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "finland-baby-names",
+      "name": "Finland First Names: Official DVV Population Registry",
+      "country": "FI",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/finland-baby-names/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/finland-baby-names.json",
+      "badge_endpoint": "https://millhousedata.com/badges/finland-baby-names.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Väestötietojärjestelmän suomalaisten nimiaineistot",
+          "editore": "Digi- ja väestötietovirasto (DVV)",
+          "url": "https://avoindata.suomi.fi/data/en_GB/dataset/none",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.avoindata.fi/data/api/3/action/package_search?q=etunimi",
+        "https://avoindata.suomi.fi/data/dataset/57282ad6-3ab1-48fb-983a-8aba5ff8d29a/resource/08c89936-a230-42e9-a9fc-288632e234f5/download/etunimitilasto-2026-08-04-dvv.xlsx"
       ],
       "field_gotcha": ""
     },
@@ -1136,6 +1279,37 @@
       ],
       "keyless_endpoints": [
         "https://rss.weather.gov.hk/rss/"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "ireland-baby-names",
+      "name": "Ireland Baby Names: Official CSO Rankings & History",
+      "country": "IE",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/ireland-baby-names/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ireland-baby-names.json",
+      "badge_endpoint": "https://millhousedata.com/badges/ireland-baby-names.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Boys Names in Ireland with 3 or More Occurrences (VSA50)",
+          "editore": "Central Statistics Office (CSO)",
+          "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VSA50/CSV/1.0/en",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Girls Names in Ireland with 3 or More Occurrences (VSA60)",
+          "editore": "Central Statistics Office (CSO)",
+          "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VSA60/CSV/1.0/en",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API"
       ],
       "field_gotcha": ""
     },
@@ -2013,6 +2187,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "navn-norge",
+      "name": "Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025)",
+      "country": "NO",
+      "language": "no",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/navn-norge/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/navn-norge.json",
+      "badge_endpoint": "https://millhousedata.com/badges/navn-norge.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Tabell 10467: Fødte, etter jente- eller guttenavn",
+          "editore": "Statistisk sentralbyrå (SSB)",
+          "url": "https://data.ssb.no/api/v0/no/table/10467",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.ssb.no/api/v0/no/table/10467"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "norway-weather-alerts",
       "name": "Norway Weather & Marine Alerts",
       "country": "NO",
@@ -2063,6 +2262,31 @@
         "https://developer.entur.org/"
       ],
       "field_gotcha": "Entur SIRI-SX requires `ET-Client-Name` header and `<= 4 req/min`; strip support phone/email strings from alert descriptions."
+    },
+    {
+      "slug": "imiona-polska",
+      "name": "Imiona nadawane dzieciom w Polsce (Rejestr PESEL)",
+      "country": "PL",
+      "language": "pl",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/imiona-polska/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/imiona-polska.json",
+      "badge_endpoint": "https://millhousedata.com/badges/imiona-polska.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Imiona nadawane dzieciom w Polsce",
+          "editore": "Ministerstwo Cyfryzacji",
+          "url": "https://dane.gov.pl/pl/dataset/219,imiona-nadawane-dzieciom-w-polsce",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.dane.gov.pl/1.4/datasets/219/resources?per_page=30&sort=-data_date"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "polska-powietrze",
@@ -2216,6 +2440,38 @@
       "field_gotcha": ""
     },
     {
+      "slug": "slovenia-baby-names",
+      "name": "Slovenia Baby Names: Official SURS Rankings (1992–2025)",
+      "country": "SI",
+      "language": "en",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/slovenia-baby-names/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/slovenia-baby-names.json",
+      "badge_endpoint": "https://millhousedata.com/badges/slovenia-baby-names.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Baby boys' first names (05X2001S)",
+          "editore": "Statistical Office of the Republic of Slovenia (SURS)",
+          "url": "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05X2001S.px",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Baby girls' first names (05X2002S)",
+          "editore": "Statistical Office of the Republic of Slovenia (SURS)",
+          "url": "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05X2002S.px",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05X2001S.px",
+        "https://pxweb.stat.si/SiStatData/api/v1/en/Data/05X2002S.px"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "avisos-meteo",
       "name": "Avisos AEMET hoy: alertas meteorológicas por provincia",
       "country": "ES",
@@ -2267,6 +2523,32 @@
         "https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html",
         "https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/modelo-de-datos-bd-embalses-1988-2022_tcm30-538818.pdf",
         "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "nombres-espana",
+      "name": "Nombres de recién nacidos en España: Ranking INE",
+      "country": "ES",
+      "language": "es",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/nombres-espana/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nombres-espana.json",
+      "badge_endpoint": "https://millhousedata.com/badges/nombres-espana.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Nombres más frecuentes de los recién nacidos",
+          "editore": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&menu=resultados&idp=1254735572981",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&menu=resultados&idp=1254735572981",
+        "https://www.ine.es/daco/daco42/nombyapel/nomnac25.xlsx"
       ],
       "field_gotcha": ""
     },
@@ -2357,6 +2639,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "namn-sverige",
+      "name": "Namn på nyfödda i Sverige: Skatteverkets statistik",
+      "country": "SE",
+      "language": "sv",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/namn-sverige/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/namn-sverige.json",
+      "badge_endpoint": "https://millhousedata.com/badges/namn-sverige.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Namn på nyfödda (Skatteverkets öppna API)",
+          "editore": "Skatteverket",
+          "url": "https://skatteverket.entryscape.net/rowstore/dataset/da2556d0-c717-45e8-a1d8-3320161d3a7d",
+          "licenza": "https://www.skatteverket.se/omoss/varverksamhet/statistikportalen/hamtastatistikmedapi.4.262c54c219391f2e96320e6.html"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://skatteverket.entryscape.net/rowstore/dataset/da2556d0-c717-45e8-a1d8-3320161d3a7d"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "stockholm-trafik",
       "name": "Trafikstörningar Stockholm (SL)",
       "country": "SE",
@@ -2425,6 +2732,37 @@
         "https://aws.slf.ch/api/bulletin/caaml/en/json",
         "https://data.geo.admin.ch/ch.bafu.gefahren-waldbrand_warnung/gefahren-waldbrand_warnung/gefahren-waldbrand_warnung_2056.geojson",
         "https://data.geo.admin.ch/ch.bafu.trockenheitswarnkarte/trockenheitswarnkarte/trockenheitswarnkarte_2056.json"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "vornamen-schweiz",
+      "name": "Vornamen in der Schweiz: Rangliste & Kantone (BFS)",
+      "country": "CH",
+      "language": "de",
+      "hub": "space-sky",
+      "tracker_url": "https://millhousedata.com/vornamen-schweiz/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vornamen-schweiz.json",
+      "badge_endpoint": "https://millhousedata.com/badges/vornamen-schweiz.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Männliche Vornamen der Neugeborenen (DF_BEVNAT_PRENOMS_1)",
+          "editore": "Bundesamt für Statistik (BFS)",
+          "url": "https://disseminate.stats.swiss/rest/data/CH1.BEVNAT,DF_BEVNAT_PRENOMS_1,1.0.0/",
+          "licenza": "https://opendata.swiss/en/terms-of-use"
+        },
+        {
+          "nome": "Weibliche Vornamen der Neugeborenen (DF_BEVNAT_PRENOMS_2)",
+          "editore": "Bundesamt für Statistik (BFS)",
+          "url": "https://disseminate.stats.swiss/rest/data/CH1.BEVNAT,DF_BEVNAT_PRENOMS_2,1.0.0/",
+          "licenza": "https://opendata.swiss/en/terms-of-use"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://disseminate.stats.swiss/rest/data"
       ],
       "field_gotcha": ""
     },

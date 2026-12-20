@@ -4,9 +4,25 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Namn på nyfödda i Sverige: Skatteverkets statistik](#namn-sverige) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/namn-sverige.json)](https://millhousedata.com/namn-sverige/) | [Live](https://millhousedata.com/namn-sverige/) |
 | [Trafikstörningar Stockholm (SL)](#stockholm-trafik) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/stockholm-trafik.json)](https://millhousedata.com/stockholm-trafik/) | [Live](https://millhousedata.com/stockholm-trafik/) |
 
 ---
+
+### <a id="namn-sverige"></a>Namn på nyfödda i Sverige: Skatteverkets statistik
+
+[![Namn på nyfödda i Sverige: Skatteverkets statistik](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/namn-sverige.json)](https://millhousedata.com/namn-sverige/)
+
+- **Live Tracker:** https://millhousedata.com/namn-sverige/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `sv` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Skatteverket** — [Namn på nyfödda (Skatteverkets öppna API)](https://skatteverket.entryscape.net/rowstore/dataset/da2556d0-c717-45e8-a1d8-3320161d3a7d) (`https://www.skatteverket.se/omoss/varverksamhet/statistikportalen/hamtastatistikmedapi.4.262c54c219391f2e96320e6.html`)
+
+**Keyless Endpoints / Feeds:**
+- `https://skatteverket.entryscape.net/rowstore/dataset/da2556d0-c717-45e8-a1d8-3320161d3a7d`
 
 ### <a id="stockholm-trafik"></a>Trafikstörningar Stockholm (SL)
 

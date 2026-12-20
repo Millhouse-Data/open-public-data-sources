@@ -4,10 +4,27 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Finland First Names: Official DVV Population Registry](#finland-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/finland-baby-names.json)](https://millhousedata.com/finland-baby-names/) | [Live](https://millhousedata.com/finland-baby-names/) |
 | [Finland Trains & Roads](#finland-trains) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/finland-trains.json)](https://millhousedata.com/finland-trains/) | [Live](https://millhousedata.com/finland-trains/) |
 | [Helsinki Transit Alerts (HSL)](#helsinki-transit) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/helsinki-transit.json)](https://millhousedata.com/helsinki-transit/) | [Live](https://millhousedata.com/helsinki-transit/) |
 
 ---
+
+### <a id="finland-baby-names"></a>Finland First Names: Official DVV Population Registry
+
+[![Finland First Names: Official DVV Population Registry](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/finland-baby-names.json)](https://millhousedata.com/finland-baby-names/)
+
+- **Live Tracker:** https://millhousedata.com/finland-baby-names/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Digi- ja väestötietovirasto (DVV)** — [Väestötietojärjestelmän suomalaisten nimiaineistot](https://avoindata.suomi.fi/data/en_GB/dataset/none) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.avoindata.fi/data/api/3/action/package_search?q=etunimi`
+- `https://avoindata.suomi.fi/data/dataset/57282ad6-3ab1-48fb-983a-8aba5ff8d29a/resource/08c89936-a230-42e9-a9fc-288632e234f5/download/etunimitilasto-2026-08-04-dvv.xlsx`
 
 ### <a id="finland-trains"></a>Finland Trains & Roads
 

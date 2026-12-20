@@ -4,6 +4,7 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Canada Baby Names: Official Rankings & History (StatCan)](#canada-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-baby-names.json)](https://millhousedata.com/canada-baby-names/) | [Live](https://millhousedata.com/canada-baby-names/) |
 | [Canada Car & Vehicle Recalls](#canada-car-recalls) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-car-recalls.json)](https://millhousedata.com/canada-car-recalls/) | [Live](https://millhousedata.com/canada-car-recalls/) |
 | [Canada Food & Product Recalls](#canada-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-recalls.json)](https://millhousedata.com/canada-recalls/) | [Live](https://millhousedata.com/canada-recalls/) |
 | [Canada Transit & Subway Alerts](#canada-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-transit-alerts.json)](https://millhousedata.com/canada-transit-alerts/) | [Live](https://millhousedata.com/canada-transit-alerts/) |
@@ -12,6 +13,21 @@
 | [Ontario Schools & EQAO](#ontario-schools) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ontario-schools.json)](https://millhousedata.com/ontario-schools/) | [Live](https://millhousedata.com/ontario-schools/) |
 
 ---
+
+### <a id="canada-baby-names"></a>Canada Baby Names: Official Rankings & History (StatCan)
+
+[![Canada Baby Names: Official Rankings & History (StatCan)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-baby-names.json)](https://millhousedata.com/canada-baby-names/)
+
+- **Live Tracker:** https://millhousedata.com/canada-baby-names/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Statistics Canada** — [Table 17-10-0147-01: First names at birth by sex at birth](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701) (`https://www.statcan.gc.ca/en/reference/licence`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www150.statcan.gc.ca/n1/tbl/csv/17100147-eng.zip`
 
 ### <a id="canada-car-recalls"></a>Canada Car & Vehicle Recalls
 

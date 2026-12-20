@@ -4,9 +4,25 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Vornamen in Österreich: Statistik Austria Rangliste](#vornamen-oesterreich) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vornamen-oesterreich.json)](https://millhousedata.com/vornamen-oesterreich/) | [Live](https://millhousedata.com/vornamen-oesterreich/) |
 | [Öffi-Störungen & Baustellen Wien](#wien-verkehr) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wien-verkehr.json)](https://millhousedata.com/wien-verkehr/) | [Live](https://millhousedata.com/wien-verkehr/) |
 
 ---
+
+### <a id="vornamen-oesterreich"></a>Vornamen in Österreich: Statistik Austria Rangliste
+
+[![Vornamen in Österreich: Statistik Austria Rangliste](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vornamen-oesterreich.json)](https://millhousedata.com/vornamen-oesterreich/)
+
+- **Live Tracker:** https://millhousedata.com/vornamen-oesterreich/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Statistik Austria** — [OGDEXT_VORNAMEN_1 — Vornamen Neugeborener ab 1984](https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_VORNAMEN_1) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.statistik.gv.at/data/OGDEXT_VORNAMEN_1.csv`
 
 ### <a id="wien-verkehr"></a>Öffi-Störungen & Baustellen Wien
 

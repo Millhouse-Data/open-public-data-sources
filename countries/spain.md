@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Avisos AEMET hoy: alertas meteorológicas por provincia](#avisos-meteo) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/avisos-meteo.json)](https://millhousedata.com/avisos-meteo/) | [Live](https://millhousedata.com/avisos-meteo/) |
 | [Embalses de España: reserva hídrica semanal](#embalses) | `weekly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/embalses.json)](https://millhousedata.com/embalses/) | [Live](https://millhousedata.com/embalses/) |
+| [Nombres de recién nacidos en España: Ranking INE](#nombres-espana) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nombres-espana.json)](https://millhousedata.com/nombres-espana/) | [Live](https://millhousedata.com/nombres-espana/) |
 | [Precio del aceite de oliva en origen](#precio-aceite) | `weekly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/precio-aceite.json)](https://millhousedata.com/precio-aceite/) | [Live](https://millhousedata.com/precio-aceite/) |
 | [Trenes en España: incidencias y huelgas](#trenes-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trenes-espana.json)](https://millhousedata.com/trenes-espana/) | [Live](https://millhousedata.com/trenes-espana/) |
 | [Tráfico en España: incidencias y carreteras cortadas](#trafico-espana) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafico-espana.json)](https://millhousedata.com/trafico-espana/) | [Live](https://millhousedata.com/trafico-espana/) |
@@ -46,6 +47,22 @@
 - `https://www.miteco.gob.es/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico.html`
 - `https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/modelo-de-datos-bd-embalses-1988-2022_tcm30-538818.pdf`
 - `https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html`
+
+### <a id="nombres-espana"></a>Nombres de recién nacidos en España: Ranking INE
+
+[![Nombres de recién nacidos en España: Ranking INE](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nombres-espana.json)](https://millhousedata.com/nombres-espana/)
+
+- **Live Tracker:** https://millhousedata.com/nombres-espana/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `es` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Instituto Nacional de Estadística (INE)** — [Nombres más frecuentes de los recién nacidos](https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&menu=resultados&idp=1254735572981) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&menu=resultados&idp=1254735572981`
+- `https://www.ine.es/daco/daco42/nombyapel/nomnac25.xlsx`
 
 ### <a id="precio-aceite"></a>Precio del aceite de oliva en origen
 

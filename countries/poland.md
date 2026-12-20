@@ -4,10 +4,26 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Imiona nadawane dzieciom w Polsce (Rejestr PESEL)](#imiona-polska) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/imiona-polska.json)](https://millhousedata.com/imiona-polska/) | [Live](https://millhousedata.com/imiona-polska/) |
 | [Jakość powietrza w Polsce i ostrzeżenia IMGW](#polska-powietrze) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/polska-powietrze.json)](https://millhousedata.com/polska-powietrze/) | [Live](https://millhousedata.com/polska-powietrze/) |
 | [Komunikacja miejska w Polsce: utrudnienia i opóźnienia](#komunikacja-polska) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/komunikacja-polska.json)](https://millhousedata.com/komunikacja-polska/) | [Live](https://millhousedata.com/komunikacja-polska/) |
 
 ---
+
+### <a id="imiona-polska"></a>Imiona nadawane dzieciom w Polsce (Rejestr PESEL)
+
+[![Imiona nadawane dzieciom w Polsce (Rejestr PESEL)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/imiona-polska.json)](https://millhousedata.com/imiona-polska/)
+
+- **Live Tracker:** https://millhousedata.com/imiona-polska/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `pl` · **Topic Hub:** [space-sky](../topics/space-sky.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministerstwo Cyfryzacji** — [Imiona nadawane dzieciom w Polsce](https://dane.gov.pl/pl/dataset/219,imiona-nadawane-dzieciom-w-polsce) (`https://creativecommons.org/publicdomain/zero/1.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.dane.gov.pl/1.4/datasets/219/resources?per_page=30&sort=-data_date`
 
 ### <a id="polska-powietrze"></a>Jakość powietrza w Polsce i ostrzeżenia IMGW
 
