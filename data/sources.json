@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 133,
+    "trackers": 136,
     "countries": 26,
-    "primary_sources": 201
+    "primary_sources": 210
   },
   "trackers": [
     {
@@ -628,6 +628,47 @@
         "https://transport.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve"
       ],
       "field_gotcha": "Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`)."
+    },
+    {
+      "slug": "villes-france",
+      "name": "Comparateur villes France : loyers, fibre, eau, risques",
+      "country": "FR",
+      "language": "fr",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/villes-france/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json",
+      "badge_endpoint": "https://millhousedata.com/badges/villes-france.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Carte des loyers (DHUP)",
+          "editore": "Ministère de la Transition écologique",
+          "url": "https://www.ecologie.gouv.fr/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Qualité de l'eau potable (SISE-Eaux)",
+          "editore": "Ministère de la Santé",
+          "url": "https://sante.gouv.fr/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Couverture fibre FTTH et réseaux mobiles",
+          "editore": "Arcep",
+          "url": "https://www.arcep.fr/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Risques naturels et arrêtés CatNat",
+          "editore": "Géorisques / BRGM",
+          "url": "https://www.georisques.gouv.fr/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "fibre-mobile",
@@ -1401,6 +1442,41 @@
         "https://wiki.openstreetmap.org/wiki/IT:Tag:amenity%3Dcharging_station"
       ],
       "field_gotcha": "ODbL license requires visible attribution and downloadable CSV extract."
+    },
+    {
+      "slug": "citta-italia",
+      "name": "Confronta città e province italiane: carburanti, colonnine, scuole, aria",
+      "country": "IT",
+      "language": "it",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/citta-italia/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json",
+      "badge_endpoint": "https://millhousedata.com/badges/citta-italia.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Prezzi carburanti (MIMIT)",
+          "editore": "Ministero delle Imprese e del Made in Italy",
+          "url": "https://www.mimit.gov.it/",
+          "licenza": "https://www.dati.gov.it/iodl/2.0/"
+        },
+        {
+          "nome": "Anagrafe scuole statali e paritarie",
+          "editore": "Ministero dell'Istruzione e del Merito",
+          "url": "https://dati.istruzione.it/",
+          "licenza": "https://www.dati.gov.it/iodl/2.0/"
+        },
+        {
+          "nome": "Colonnine di ricarica EV",
+          "editore": "OpenStreetMap / Open Charge Map",
+          "url": "https://www.openstreetmap.org/",
+          "licenza": "https://opendatacommons.org/licenses/odbl/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "dolomiten-ski",
@@ -2764,6 +2840,47 @@
       "keyless_endpoints": [
         "https://disseminate.stats.swiss/rest/data"
       ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "compare-uk-areas",
+      "name": "Compare UK Areas: House Prices, Crime, Schools & Floods",
+      "country": "GB",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/compare-uk-areas/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/compare-uk-areas.json",
+      "badge_endpoint": "https://millhousedata.com/badges/compare-uk-areas.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "UK House Price Index",
+          "editore": "HM Land Registry",
+          "url": "https://www.gov.uk/government/collections/uk-house-price-index-reports",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Police.uk Open Crime Data",
+          "editore": "Home Office / Police.uk",
+          "url": "https://data.police.uk/",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "School Performance & Ofsted Inspections",
+          "editore": "Department for Education / Ofsted",
+          "url": "https://www.gov.uk/government/organisations/department-for-education",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Food Hygiene Rating Scheme (FHRS)",
+          "editore": "Food Standards Agency",
+          "url": "https://ratings.food.gov.uk/",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ],
+      "keyless_endpoints": [],
       "field_gotcha": ""
     },
     {

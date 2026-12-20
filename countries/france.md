@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Alertes et avis de cybersécurité (CERT-FR)](#alertes-cyber) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/) | [Live](https://millhousedata.com/alertes-cyber/) |
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
+| [Comparateur villes France : loyers, fibre, eau, risques](#villes-france) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/) | [Live](https://millhousedata.com/villes-france/) |
 | [Fibre, 4G/5G et pannes réseau mobile en France](#fibre-mobile) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/) | [Live](https://millhousedata.com/fibre-mobile/) |
 | [Hygiène Alimentaire France](#hygiene-alimentaire) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/) | [Live](https://millhousedata.com/hygiene-alimentaire/) |
 | [Info trafic & perturbations SNCF](#trafic) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic.json)](https://millhousedata.com/trafic/) | [Live](https://millhousedata.com/trafic/) |
@@ -56,6 +57,24 @@
 - `https://transport.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve`
 
 **Field Gotcha:** Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`).
+
+### <a id="villes-france"></a>Comparateur villes France : loyers, fibre, eau, risques
+
+[![Comparateur villes France : loyers, fibre, eau, risques](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/)
+
+- **Live Tracker:** https://millhousedata.com/villes-france/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministère de la Transition écologique** — [Carte des loyers (DHUP)](https://www.ecologie.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Ministère de la Santé** — [Qualité de l'eau potable (SISE-Eaux)](https://sante.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Arcep** — [Couverture fibre FTTH et réseaux mobiles](https://www.arcep.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Géorisques / BRGM** — [Risques naturels et arrêtés CatNat](https://www.georisques.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="fibre-mobile"></a>Fibre, 4G/5G et pannes réseau mobile en France
 

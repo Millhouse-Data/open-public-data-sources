@@ -4,6 +4,7 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Compare UK Areas: House Prices, Crime, Schools & Floods](#compare-uk-areas) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/compare-uk-areas.json)](https://millhousedata.com/compare-uk-areas/) | [Live](https://millhousedata.com/compare-uk-areas/) |
 | [England Flood Warnings & River Levels](#uk-floods) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-floods.json)](https://millhousedata.com/uk-floods/) | [Live](https://millhousedata.com/uk-floods/) |
 | [England Schools: Ofsted & Exam Results](#uk-schools) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-schools.json)](https://millhousedata.com/uk-schools/) | [Live](https://millhousedata.com/uk-schools/) |
 | [England Sewage Spills](#uk-sewage) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-sewage.json)](https://millhousedata.com/uk-sewage/) | [Live](https://millhousedata.com/uk-sewage/) |
@@ -20,6 +21,24 @@
 | [UK Strike Statistics & Labour Disputes Tracker (ONS)](#uk-strikes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-strikes.json)](https://millhousedata.com/uk-strikes/) | [Live](https://millhousedata.com/uk-strikes/) |
 
 ---
+
+### <a id="compare-uk-areas"></a>Compare UK Areas: House Prices, Crime, Schools & Floods
+
+[![Compare UK Areas: House Prices, Crime, Schools & Floods](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/compare-uk-areas.json)](https://millhousedata.com/compare-uk-areas/)
+
+- **Live Tracker:** https://millhousedata.com/compare-uk-areas/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **HM Land Registry** — [UK House Price Index](https://www.gov.uk/government/collections/uk-house-price-index-reports) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Home Office / Police.uk** — [Police.uk Open Crime Data](https://data.police.uk/) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Department for Education / Ofsted** — [School Performance & Ofsted Inspections](https://www.gov.uk/government/organisations/department-for-education) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+- **Food Standards Agency** — [Food Hygiene Rating Scheme (FHRS)](https://ratings.food.gov.uk/) (`https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="uk-floods"></a>England Flood Warnings & River Levels
 
