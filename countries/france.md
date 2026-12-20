@@ -6,11 +6,13 @@
 |---|---|---|---|
 | [Alertes et avis de cybersécurité (CERT-FR)](#alertes-cyber) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/) | [Live](https://millhousedata.com/alertes-cyber/) |
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
+| [Calculateurs travail France : rupture, préavis et grille indiciaire](#calculateurs-travail) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calculateurs-travail.json)](https://millhousedata.com/calculateurs-travail/) | [Live](https://millhousedata.com/calculateurs-travail/) |
 | [Comparateur villes France : loyers, fibre, eau, risques](#villes-france) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/) | [Live](https://millhousedata.com/villes-france/) |
 | [Fibre, 4G/5G et pannes réseau mobile en France](#fibre-mobile) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/) | [Live](https://millhousedata.com/fibre-mobile/) |
 | [Hygiène Alimentaire France](#hygiene-alimentaire) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/) | [Live](https://millhousedata.com/hygiene-alimentaire/) |
 | [Info trafic & perturbations SNCF](#trafic) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic.json)](https://millhousedata.com/trafic/) | [Live](https://millhousedata.com/trafic/) |
 | [Info trafic routier : routes nationales et autoroutes en direct](#trafic-routes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafic-routes.json)](https://millhousedata.com/trafic-routes/) | [Live](https://millhousedata.com/trafic-routes/) |
+| [Lecteur Factur-X & Validateur SEPA (100 % dans le navigateur)](#factur-x-viewer) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/factur-x-viewer.json)](https://millhousedata.com/factur-x-viewer/) | [Live](https://millhousedata.com/factur-x-viewer/) |
 | [Loyers moyens en France par commune](#loyers) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/loyers.json)](https://millhousedata.com/loyers/) | [Live](https://millhousedata.com/loyers/) |
 | [Lycées et collèges en France](#lycees-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/lycees-colleges.json)](https://millhousedata.com/lycees-colleges/) | [Live](https://millhousedata.com/lycees-colleges/) |
 | [Perturbations & grèves transports urbains](#transports-urbains) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/transports-urbains.json)](https://millhousedata.com/transports-urbains/) | [Live](https://millhousedata.com/transports-urbains/) |
@@ -57,6 +59,21 @@
 - `https://transport.data.gouv.fr/datasets/base-nationale-des-points-de-recharge-pour-vehicules-electriques-en-france-irve`
 
 **Field Gotcha:** Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`).
+
+### <a id="calculateurs-travail"></a>Calculateurs travail France : rupture, préavis et grille indiciaire
+
+[![Calculateurs travail France : rupture, préavis et grille indiciaire](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calculateurs-travail.json)](https://millhousedata.com/calculateurs-travail/)
+
+- **Live Tracker:** https://millhousedata.com/calculateurs-travail/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **République française** — [Code du travail — Légifrance](https://www.legifrance.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="villes-france"></a>Comparateur villes France : loyers, fibre, eau, risques
 
@@ -147,6 +164,21 @@
 - `https://transport.data.gouv.fr/datasets/evenements-routiers-sur-le-reseau-routier-national-non-concede`
 - `https://transport.data.gouv.fr/datasets/etat-de-circulation-en-temps-reel-sur-le-reseau-national-routier-non-concede`
 - `https://www.etalab.gouv.fr/licence-ouverte-open-licence/`
+
+### <a id="factur-x-viewer"></a>Lecteur Factur-X & Validateur SEPA (100 % dans le navigateur)
+
+[![Lecteur Factur-X & Validateur SEPA (100 % dans le navigateur)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/factur-x-viewer.json)](https://millhousedata.com/factur-x-viewer/)
+
+- **Live Tracker:** https://millhousedata.com/factur-x-viewer/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **FNFE-MPE** — [Norme Factur-X / FNFE-MPE](https://fnfe-mpe.org/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="loyers"></a>Loyers moyens en France par commune
 

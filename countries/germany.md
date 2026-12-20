@@ -6,9 +6,11 @@
 |---|---|---|---|
 | [Abfindungsrechner: Abfindung brutto und netto berechnen](#abfindungsrechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abfindungsrechner.json)](https://millhousedata.com/abfindungsrechner/) | [Live](https://millhousedata.com/abfindungsrechner/) |
 | [Amtliche Wetterwarnungen Deutschland (DWD)](#wetterwarnungen) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/) | [Live](https://millhousedata.com/wetterwarnungen/) |
+| [Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse](#immobilien-rechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/immobilien-rechner.json)](https://millhousedata.com/immobilien-rechner/) | [Live](https://millhousedata.com/immobilien-rechner/) |
 | [Ladesäulen & Ladestationen in Deutschland](#ladesaeulen) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/) | [Live](https://millhousedata.com/ladesaeulen/) |
 | [Luftqualität in Deutschland aktuell (UBA-Messwerte)](#luftqualitaet) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json)](https://millhousedata.com/luftqualitaet/) | [Live](https://millhousedata.com/luftqualitaet/) |
 | [Pegelstände & Hochwasser in Deutschland](#hochwasser) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json)](https://millhousedata.com/hochwasser/) | [Live](https://millhousedata.com/hochwasser/) |
+| [XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)](#xrechnung-viewer) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/xrechnung-viewer.json)](https://millhousedata.com/xrechnung-viewer/) | [Live](https://millhousedata.com/xrechnung-viewer/) |
 
 ---
 
@@ -43,6 +45,21 @@
 - `https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip`
 
 **Field Gotcha:** `www.dwd.de` is disallowed by `robots.txt`; pull CAP ZIPs from `opendata.dwd.de`.
+
+### <a id="immobilien-rechner"></a>Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse
+
+[![Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/immobilien-rechner.json)](https://millhousedata.com/immobilien-rechner/)
+
+- **Live Tracker:** https://millhousedata.com/immobilien-rechner/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Bundesministerium der Justiz, gesetze-im-internet.de** — [Bürgerliches Gesetzbuch (§ 556d BGB) & GrEStG](https://www.gesetze-im-internet.de/bgb/__556d.html)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="ladesaeulen"></a>Ladesäulen & Ladestationen in Deutschland
 
@@ -98,3 +115,18 @@
 - `https://warnung.bund.de/api31/dwd/mapData.json`
 - `https://warnung.bund.de/api31/warnings/{id}.json`
 - `https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip`
+
+### <a id="xrechnung-viewer"></a>XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)
+
+[![XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/xrechnung-viewer.json)](https://millhousedata.com/xrechnung-viewer/)
+
+- **Live Tracker:** https://millhousedata.com/xrechnung-viewer/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Koordinierungsstelle für IT-Standards** — [KoSIT XRechnung & EN 16931](https://xeinkauf.de/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above

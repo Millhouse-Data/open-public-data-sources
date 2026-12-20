@@ -4,6 +4,7 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL](#calcolo-lavoro) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calcolo-lavoro.json)](https://millhousedata.com/calcolo-lavoro/) | [Live](https://millhousedata.com/calcolo-lavoro/) |
 | [Calendario scioperi trasporti](#scioperi) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scioperi.json)](https://calendarioscioperi.it/) | [Live](https://calendarioscioperi.it/) |
 | [Colonnine di ricarica in Italia](#colonnine) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/) | [Live](https://colonnineoggi.it/) |
 | [Confronta città e province italiane: carburanti, colonnine, scuole, aria](#citta-italia) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json)](https://millhousedata.com/citta-italia/) | [Live](https://millhousedata.com/citta-italia/) |
@@ -21,8 +22,24 @@
 | [Sagre e fiere in Italia](#sagre-fiere) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sagre-fiere.json)](https://millhousedata.com/sagre-fiere/) | [Live](https://millhousedata.com/sagre-fiere/) |
 | [Scuole in Italia: anagrafica, indirizzi e tempo pieno](#scuole) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scuole.json)](https://millhousedata.com/scuole/) | [Live](https://millhousedata.com/scuole/) |
 | [Tassi BCE, €STR e tassi dei mutui in Italia](#tassi-mutui) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tassi-mutui.json)](https://millhousedata.com/tassi-mutui/) | [Live](https://millhousedata.com/tassi-mutui/) |
+| [Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser](#fatturapa-viewer) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fatturapa-viewer.json)](https://millhousedata.com/fatturapa-viewer/) | [Live](https://millhousedata.com/fatturapa-viewer/) |
 
 ---
+
+### <a id="calcolo-lavoro"></a>Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL
+
+[![Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calcolo-lavoro.json)](https://millhousedata.com/calcolo-lavoro/)
+
+- **Live Tracker:** https://millhousedata.com/calcolo-lavoro/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `it` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Repubblica Italiana — Normattiva** — [Codice Civile (Art. 2120) e Testo Unico Imposte sui Redditi (TUIR)](https://www.normattiva.it/) (`https://www.dati.gov.it/iodl/2.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="scioperi"></a>Calendario scioperi trasporti
 
@@ -388,3 +405,18 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://data-api.ecb.europa.eu/service/data`
+
+### <a id="fatturapa-viewer"></a>Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser
+
+[![Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fatturapa-viewer.json)](https://millhousedata.com/fatturapa-viewer/)
+
+- **Live Tracker:** https://millhousedata.com/fatturapa-viewer/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `it` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Agenzia delle Entrate** — [Specifiche tecniche FatturaPA](https://www.fatturapa.gov.it/) (`https://www.dati.gov.it/iodl/2.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above

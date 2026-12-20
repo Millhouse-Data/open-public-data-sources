@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 136,
+    "trackers": 143,
     "countries": 26,
-    "primary_sources": 210
+    "primary_sources": 216
   },
   "trackers": [
     {
@@ -630,6 +630,29 @@
       "field_gotcha": "Use the consolidated PAN dataset on `proxy.transport.data.gouv.fr` and strip GDPR contact columns (`contact_amenageur`, `contact_operateur`, `telephone_operateur`)."
     },
     {
+      "slug": "calculateurs-travail",
+      "name": "Calculateurs travail France : rupture, préavis et grille indiciaire",
+      "country": "FR",
+      "language": "fr",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/calculateurs-travail/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calculateurs-travail.json",
+      "badge_endpoint": "https://millhousedata.com/badges/calculateurs-travail.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Code du travail — Légifrance",
+          "editore": "République française",
+          "url": "https://www.legifrance.gouv.fr/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "villes-france",
       "name": "Comparateur villes France : loyers, fibre, eau, risques",
       "country": "FR",
@@ -796,6 +819,29 @@
         "https://transport.data.gouv.fr/datasets/etat-de-circulation-en-temps-reel-sur-le-reseau-national-routier-non-concede",
         "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
       ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "factur-x-viewer",
+      "name": "Lecteur Factur-X & Validateur SEPA (100 % dans le navigateur)",
+      "country": "FR",
+      "language": "fr",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/factur-x-viewer/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/factur-x-viewer.json",
+      "badge_endpoint": "https://millhousedata.com/badges/factur-x-viewer.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Norme Factur-X / FNFE-MPE",
+          "editore": "FNFE-MPE",
+          "url": "https://fnfe-mpe.org/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [],
       "field_gotcha": ""
     },
     {
@@ -1159,6 +1205,29 @@
       "field_gotcha": "`www.dwd.de` is disallowed by `robots.txt`; pull CAP ZIPs from `opendata.dwd.de`."
     },
     {
+      "slug": "immobilien-rechner",
+      "name": "Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse",
+      "country": "DE",
+      "language": "de",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/immobilien-rechner/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/immobilien-rechner.json",
+      "badge_endpoint": "https://millhousedata.com/badges/immobilien-rechner.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Bürgerliches Gesetzbuch (§ 556d BGB) & GrEStG",
+          "editore": "Bundesministerium der Justiz, gesetze-im-internet.de",
+          "url": "https://www.gesetze-im-internet.de/bgb/__556d.html",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "ladesaeulen",
       "name": "Ladesäulen & Ladestationen in Deutschland",
       "country": "DE",
@@ -1254,6 +1323,29 @@
         "https://warnung.bund.de/api31/warnings/{id}.json",
         "https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip"
       ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "xrechnung-viewer",
+      "name": "XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)",
+      "country": "DE",
+      "language": "de",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/xrechnung-viewer/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/xrechnung-viewer.json",
+      "badge_endpoint": "https://millhousedata.com/badges/xrechnung-viewer.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "KoSIT XRechnung & EN 16931",
+          "editore": "Koordinierungsstelle für IT-Standards",
+          "url": "https://xeinkauf.de/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [],
       "field_gotcha": ""
     },
     {
@@ -1380,6 +1472,29 @@
         "https://www.met.ie/Open_Data/json/coastal.json"
       ],
       "field_gotcha": "Met Éireann Custom/CC BY 4.0 license mandates keeping the 7 core fields unaltered and removing expired warnings immediately."
+    },
+    {
+      "slug": "calcolo-lavoro",
+      "name": "Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL",
+      "country": "IT",
+      "language": "it",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/calcolo-lavoro/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calcolo-lavoro.json",
+      "badge_endpoint": "https://millhousedata.com/badges/calcolo-lavoro.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Codice Civile (Art. 2120) e Testo Unico Imposte sui Redditi (TUIR)",
+          "editore": "Repubblica Italiana — Normattiva",
+          "url": "https://www.normattiva.it/",
+          "licenza": "https://www.dati.gov.it/iodl/2.0/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "scioperi",
@@ -2141,6 +2256,29 @@
       "keyless_endpoints": [
         "https://data-api.ecb.europa.eu/service/data"
       ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "fatturapa-viewer",
+      "name": "Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser",
+      "country": "IT",
+      "language": "it",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/fatturapa-viewer/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fatturapa-viewer.json",
+      "badge_endpoint": "https://millhousedata.com/badges/fatturapa-viewer.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Specifiche tecniche FatturaPA",
+          "editore": "Agenzia delle Entrate",
+          "url": "https://www.fatturapa.gov.it/",
+          "licenza": "https://www.dati.gov.it/iodl/2.0/"
+        }
+      ],
+      "keyless_endpoints": [],
       "field_gotcha": ""
     },
     {
@@ -4422,6 +4560,29 @@
         "https://www.tsunami.gov/events/xml/PHEBCAP.xml"
       ],
       "field_gotcha": "Avoid `/archive/`, `/data/`, and `.pdf` paths on `tsunami.gov` (disallowed in `robots.txt`); use `/events/xml/{PAAQ,PHEB}{Atom,CAP}.xml`."
+    },
+    {
+      "slug": "file-tools",
+      "name": "Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner",
+      "country": "XX",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/file-tools/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/file-tools.json",
+      "badge_endpoint": "https://millhousedata.com/badges/file-tools.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "GPX 1.1 Schema & JPEG/Exif Standard",
+          "editore": "Topografix / CIPA",
+          "url": "https://www.topografix.com/gpx.asp",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "rocket-launches",

@@ -11,6 +11,7 @@
 | [Earthquakes Worldwide](#earthquakes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/earthquakes.json)](https://millhousedata.com/earthquakes/) | [Live](https://millhousedata.com/earthquakes/) |
 | [Global Travel Advisories](#travel-advisories) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/travel-advisories.json)](https://millhousedata.com/travel-advisories/) | [Live](https://millhousedata.com/travel-advisories/) |
 | [Hurricane & Tsunami Tracker](#hurricanes-tsunamis) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hurricanes-tsunamis.json)](https://millhousedata.com/hurricanes-tsunamis/) | [Live](https://millhousedata.com/hurricanes-tsunamis/) |
+| [Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner](#file-tools) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/file-tools.json)](https://millhousedata.com/file-tools/) | [Live](https://millhousedata.com/file-tools/) |
 | [Rocket Launches Today & Schedule](#rocket-launches) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/rocket-launches.json)](https://millhousedata.com/rocket-launches/) | [Live](https://millhousedata.com/rocket-launches/) |
 | [Sky Calendar](#sky-calendar) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sky-calendar.json)](https://millhousedata.com/sky-calendar/) | [Live](https://millhousedata.com/sky-calendar/) |
 
@@ -153,6 +154,21 @@
 - `https://www.tsunami.gov/events/xml/PHEBCAP.xml`
 
 **Field Gotcha:** Avoid `/archive/`, `/data/`, and `.pdf` paths on `tsunami.gov` (disallowed in `robots.txt`); use `/events/xml/{PAAQ,PHEB}{Atom,CAP}.xml`.
+
+### <a id="file-tools"></a>Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner
+
+[![Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/file-tools.json)](https://millhousedata.com/file-tools/)
+
+- **Live Tracker:** https://millhousedata.com/file-tools/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Topografix / CIPA** — [GPX 1.1 Schema & JPEG/Exif Standard](https://www.topografix.com/gpx.asp) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="rocket-launches"></a>Rocket Launches Today & Schedule
 
