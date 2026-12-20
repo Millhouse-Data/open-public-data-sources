@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Abfindungsrechner: Abfindung brutto und netto berechnen](#abfindungsrechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abfindungsrechner.json)](https://millhousedata.com/abfindungsrechner/) | [Live](https://millhousedata.com/abfindungsrechner/) |
 | [Amtliche Wetterwarnungen Deutschland (DWD)](#wetterwarnungen) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/) | [Live](https://millhousedata.com/wetterwarnungen/) |
+| [EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen](#etiketten-decoder) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/etiketten-decoder.json)](https://millhousedata.com/etiketten-decoder/) | [Live](https://millhousedata.com/etiketten-decoder/) |
 | [Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse](#immobilien-rechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/immobilien-rechner.json)](https://millhousedata.com/immobilien-rechner/) | [Live](https://millhousedata.com/immobilien-rechner/) |
 | [Ladesäulen & Ladestationen in Deutschland](#ladesaeulen) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/) | [Live](https://millhousedata.com/ladesaeulen/) |
 | [Luftqualität in Deutschland aktuell (UBA-Messwerte)](#luftqualitaet) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json)](https://millhousedata.com/luftqualitaet/) | [Live](https://millhousedata.com/luftqualitaet/) |
@@ -45,6 +46,21 @@
 - `https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip`
 
 **Field Gotcha:** `www.dwd.de` is disallowed by `robots.txt`; pull CAP ZIPs from `opendata.dwd.de`.
+
+### <a id="etiketten-decoder"></a>EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen
+
+[![EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/etiketten-decoder.json)](https://millhousedata.com/etiketten-decoder/)
+
+- **Live Tracker:** https://millhousedata.com/etiketten-decoder/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **European Union** — [EUR-Lex EU Food & Cosmetics Regulations](https://eur-lex.europa.eu/) (`https://eur-lex.europa.eu/content/legal-notice/legal-notice.html`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="immobilien-rechner"></a>Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse
 

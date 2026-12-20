@@ -9,6 +9,7 @@
 | [Aurora & Northern Lights Forecast](#aurora) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/aurora.json)](https://millhousedata.com/aurora/) | [Live](https://millhousedata.com/aurora/) |
 | [Cruise Ship Sanitation Scores & Outbreaks](#cruise-sanitation) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/cruise-sanitation.json)](https://millhousedata.com/cruise-sanitation/) | [Live](https://millhousedata.com/cruise-sanitation/) |
 | [Earthquakes Worldwide](#earthquakes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/earthquakes.json)](https://millhousedata.com/earthquakes/) | [Live](https://millhousedata.com/earthquakes/) |
+| [EU Label Decoder: E-Numbers, INCI & Oval CE Mark](#eu-label-decoder) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eu-label-decoder.json)](https://millhousedata.com/eu-label-decoder/) | [Live](https://millhousedata.com/eu-label-decoder/) |
 | [Global Travel Advisories](#travel-advisories) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/travel-advisories.json)](https://millhousedata.com/travel-advisories/) | [Live](https://millhousedata.com/travel-advisories/) |
 | [Hurricane & Tsunami Tracker](#hurricanes-tsunamis) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hurricanes-tsunamis.json)](https://millhousedata.com/hurricanes-tsunamis/) | [Live](https://millhousedata.com/hurricanes-tsunamis/) |
 | [Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner](#file-tools) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/file-tools.json)](https://millhousedata.com/file-tools/) | [Live](https://millhousedata.com/file-tools/) |
@@ -108,6 +109,21 @@
 - `https://www.seismicportal.eu/terms.html`
 
 **Field Gotcha:** EMSC FDSN `fdsnws/event/1/query` returns HTTP `204` (empty body) when zero events match; depth is positive in properties and negative in GeoJSON geometry; Terms prohibit full-archive mirroring (keep rolling 365 days, M4.5+).
+
+### <a id="eu-label-decoder"></a>EU Label Decoder: E-Numbers, INCI & Oval CE Mark
+
+[![EU Label Decoder: E-Numbers, INCI & Oval CE Mark](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eu-label-decoder.json)](https://millhousedata.com/eu-label-decoder/)
+
+- **Live Tracker:** https://millhousedata.com/eu-label-decoder/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **European Union** — [EUR-Lex EU Food & Cosmetics Regulations](https://eur-lex.europa.eu/) (`https://eur-lex.europa.eu/content/legal-notice/legal-notice.html`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
 
 ### <a id="travel-advisories"></a>Global Travel Advisories
 

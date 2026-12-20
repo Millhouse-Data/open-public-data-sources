@@ -8,6 +8,7 @@
 | [Calendario scioperi trasporti](#scioperi) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scioperi.json)](https://calendarioscioperi.it/) | [Live](https://calendarioscioperi.it/) |
 | [Colonnine di ricarica in Italia](#colonnine) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/) | [Live](https://colonnineoggi.it/) |
 | [Confronta città e province italiane: carburanti, colonnine, scuole, aria](#citta-italia) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json)](https://millhousedata.com/citta-italia/) | [Live](https://millhousedata.com/citta-italia/) |
+| [Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE](#decodifica-etichette) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodifica-etichette.json)](https://millhousedata.com/decodifica-etichette/) | [Live](https://millhousedata.com/decodifica-etichette/) |
 | [Dolomiten & Südtirol Skigebiete](#dolomiten-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomiten-ski.json)](https://millhousedata.com/dolomiten-ski/) | [Live](https://millhousedata.com/dolomiten-ski/) |
 | [Dolomites & South Tyrol Ski Status](#dolomites-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomites-ski.json)](https://millhousedata.com/dolomites-ski/) | [Live](https://millhousedata.com/dolomites-ski/) |
 | [Elezioni e referendum in Italia](#elezioni) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elezioni.json)](https://millhousedata.com/elezioni/) | [Live](https://millhousedata.com/elezioni/) |
@@ -93,6 +94,21 @@
 - **Ministero delle Imprese e del Made in Italy** — [Prezzi carburanti (MIMIT)](https://www.mimit.gov.it/) (`https://www.dati.gov.it/iodl/2.0/`)
 - **Ministero dell'Istruzione e del Merito** — [Anagrafe scuole statali e paritarie](https://dati.istruzione.it/) (`https://www.dati.gov.it/iodl/2.0/`)
 - **OpenStreetMap / Open Charge Map** — [Colonnine di ricarica EV](https://www.openstreetmap.org/) (`https://opendatacommons.org/licenses/odbl/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
+
+### <a id="decodifica-etichette"></a>Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE
+
+[![Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodifica-etichette.json)](https://millhousedata.com/decodifica-etichette/)
+
+- **Live Tracker:** https://millhousedata.com/decodifica-etichette/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `it` · **Topic Hub:** [recalls-safety](../topics/recalls-safety.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **European Union** — [EUR-Lex EU Food & Cosmetics Regulations](https://eur-lex.europa.eu/) (`https://eur-lex.europa.eu/content/legal-notice/legal-notice.html`)
 
 **Keyless Endpoints / Feeds:**
 - Derived from primary source catalog above

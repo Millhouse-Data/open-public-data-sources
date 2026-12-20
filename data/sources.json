@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 143,
+    "trackers": 147,
     "countries": 26,
-    "primary_sources": 216
+    "primary_sources": 217
   },
   "trackers": [
     {
@@ -694,6 +694,29 @@
       "field_gotcha": ""
     },
     {
+      "slug": "decodeur-etiquettes",
+      "name": "Décodeur étiquettes UE : additifs E, INCI et estampille CE",
+      "country": "FR",
+      "language": "fr",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/decodeur-etiquettes/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodeur-etiquettes.json",
+      "badge_endpoint": "https://millhousedata.com/badges/decodeur-etiquettes.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "EUR-Lex EU Food & Cosmetics Regulations",
+          "editore": "European Union",
+          "url": "https://eur-lex.europa.eu/",
+          "licenza": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "fibre-mobile",
       "name": "Fibre, 4G/5G et pannes réseau mobile en France",
       "country": "FR",
@@ -1205,6 +1228,29 @@
       "field_gotcha": "`www.dwd.de` is disallowed by `robots.txt`; pull CAP ZIPs from `opendata.dwd.de`."
     },
     {
+      "slug": "etiketten-decoder",
+      "name": "EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen",
+      "country": "DE",
+      "language": "de",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/etiketten-decoder/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/etiketten-decoder.json",
+      "badge_endpoint": "https://millhousedata.com/badges/etiketten-decoder.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "EUR-Lex EU Food & Cosmetics Regulations",
+          "editore": "European Union",
+          "url": "https://eur-lex.europa.eu/",
+          "licenza": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "immobilien-rechner",
       "name": "Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse",
       "country": "DE",
@@ -1588,6 +1634,29 @@
           "editore": "OpenStreetMap / Open Charge Map",
           "url": "https://www.openstreetmap.org/",
           "licenza": "https://opendatacommons.org/licenses/odbl/"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "decodifica-etichette",
+      "name": "Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE",
+      "country": "IT",
+      "language": "it",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/decodifica-etichette/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodifica-etichette.json",
+      "badge_endpoint": "https://millhousedata.com/badges/decodifica-etichette.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "EUR-Lex EU Food & Cosmetics Regulations",
+          "editore": "European Union",
+          "url": "https://eur-lex.europa.eu/",
+          "licenza": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
         }
       ],
       "keyless_endpoints": [],
@@ -4488,6 +4557,29 @@
         "https://www.seismicportal.eu/terms.html"
       ],
       "field_gotcha": "EMSC FDSN `fdsnws/event/1/query` returns HTTP `204` (empty body) when zero events match; depth is positive in properties and negative in GeoJSON geometry; Terms prohibit full-archive mirroring (keep rolling 365 days, M4.5+)."
+    },
+    {
+      "slug": "eu-label-decoder",
+      "name": "EU Label Decoder: E-Numbers, INCI & Oval CE Mark",
+      "country": "XX",
+      "language": "en",
+      "hub": "recalls-safety",
+      "tracker_url": "https://millhousedata.com/eu-label-decoder/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eu-label-decoder.json",
+      "badge_endpoint": "https://millhousedata.com/badges/eu-label-decoder.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "EUR-Lex EU Food & Cosmetics Regulations",
+          "editore": "European Union",
+          "url": "https://eur-lex.europa.eu/",
+          "licenza": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     },
     {
       "slug": "travel-advisories",
