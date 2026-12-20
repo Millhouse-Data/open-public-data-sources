@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 132,
+    "trackers": 133,
     "countries": 26,
-    "primary_sources": 200
+    "primary_sources": 201
   },
   "trackers": [
     {
@@ -3538,6 +3538,58 @@
         "https://collegescorecard.ed.gov/data/"
       ],
       "field_gotcha": "Avoid Urban Institute API (`Disallow: /api/`) and legacy `app.cloud.gov` (`404`); fetch dynamic bulk ZIP links from `collegescorecard.ed.gov/data/`."
+    },
+    {
+      "slug": "us-cost-of-living",
+      "name": "US Cost of Living & Salary Purchasing Power",
+      "country": "US",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/us-cost-of-living/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-cost-of-living.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-cost-of-living.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "U.S. Census Bureau American Community Survey (Tables B25077 & B25103)",
+          "editore": "U.S. Census Bureau",
+          "url": "https://www.census.gov/programs-surveys/acs",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "Occupational Employment and Wage Statistics (OEWS)",
+          "editore": "U.S. Bureau of Labor Statistics (BLS)",
+          "url": "https://www.bls.gov/oes/",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "Fair Market Rents (FMR)",
+          "editore": "U.S. Department of Housing and Urban Development (HUD)",
+          "url": "https://www.huduser.gov/portal/datasets/fmr.html",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "FHFA House Price Index (All-Transactions)",
+          "editore": "Federal Housing Finance Agency (FHFA)",
+          "url": "https://www.fhfa.gov/data/hpi/datasets",
+          "licenza": "https://www.usa.gov/government-works"
+        },
+        {
+          "nome": "College Scorecard Institutional Data",
+          "editore": "U.S. Department of Education",
+          "url": "https://collegescorecard.ed.gov/",
+          "licenza": "https://www.usa.gov/government-works"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat",
+        "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25103.dat",
+        "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25077.dat",
+        "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25103.dat"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "us-drought",

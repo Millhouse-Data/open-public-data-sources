@@ -16,6 +16,7 @@
 | [US Border Wait Times](#border-wait-times) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/border-wait-times.json)](https://millhousedata.com/border-wait-times/) | [Live](https://millhousedata.com/border-wait-times/) |
 | [US Car & Vehicle Recalls](#recalls) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/recalls.json)](https://millhousedata.com/recalls/) | [Live](https://millhousedata.com/recalls/) |
 | [US Colleges & Universities](#us-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-colleges.json)](https://millhousedata.com/us-colleges/) | [Live](https://millhousedata.com/us-colleges/) |
+| [US Cost of Living & Salary Purchasing Power](#us-cost-of-living) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-cost-of-living.json)](https://millhousedata.com/us-cost-of-living/) | [Live](https://millhousedata.com/us-cost-of-living/) |
 | [US Drought Monitor & Reservoir Levels](#us-drought) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-drought.json)](https://millhousedata.com/us-drought/) | [Live](https://millhousedata.com/us-drought/) |
 | [US Fair Market Rents by State, County & ZIP Code (HUD)](#us-rent-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rent-prices.json)](https://millhousedata.com/us-rent-prices/) | [Live](https://millhousedata.com/us-rent-prices/) |
 | [US House Prices by State & Metro Area](#us-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-house-prices.json)](https://millhousedata.com/us-house-prices/) | [Live](https://millhousedata.com/us-house-prices/) |
@@ -254,6 +255,28 @@
 - `https://collegescorecard.ed.gov/data/`
 
 **Field Gotcha:** Avoid Urban Institute API (`Disallow: /api/`) and legacy `app.cloud.gov` (`404`); fetch dynamic bulk ZIP links from `collegescorecard.ed.gov/data/`.
+
+### <a id="us-cost-of-living"></a>US Cost of Living & Salary Purchasing Power
+
+[![US Cost of Living & Salary Purchasing Power](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-cost-of-living.json)](https://millhousedata.com/us-cost-of-living/)
+
+- **Live Tracker:** https://millhousedata.com/us-cost-of-living/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **U.S. Census Bureau** — [U.S. Census Bureau American Community Survey (Tables B25077 & B25103)](https://www.census.gov/programs-surveys/acs) (`https://www.usa.gov/government-works`)
+- **U.S. Bureau of Labor Statistics (BLS)** — [Occupational Employment and Wage Statistics (OEWS)](https://www.bls.gov/oes/) (`https://www.usa.gov/government-works`)
+- **U.S. Department of Housing and Urban Development (HUD)** — [Fair Market Rents (FMR)](https://www.huduser.gov/portal/datasets/fmr.html) (`https://www.usa.gov/government-works`)
+- **Federal Housing Finance Agency (FHFA)** — [FHFA House Price Index (All-Transactions)](https://www.fhfa.gov/data/hpi/datasets) (`https://www.usa.gov/government-works`)
+- **U.S. Department of Education** — [College Scorecard Institutional Data](https://collegescorecard.ed.gov/) (`https://www.usa.gov/government-works`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25077.dat`
+- `https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25103.dat`
+- `https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25077.dat`
+- `https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25103.dat`
 
 ### <a id="us-drought"></a>US Drought Monitor & Reservoir Levels
 
