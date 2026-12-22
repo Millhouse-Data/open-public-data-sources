@@ -7,7 +7,7 @@
 | [Calcolo lavoro Italia: TFR, preavviso e tabelle CCNL](#calcolo-lavoro) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calcolo-lavoro.json)](https://millhousedata.com/calcolo-lavoro/) | [Live](https://millhousedata.com/calcolo-lavoro/) |
 | [Calendario scioperi trasporti](#scioperi) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scioperi.json)](https://calendarioscioperi.it/) | [Live](https://calendarioscioperi.it/) |
 | [Colonnine di ricarica in Italia](#colonnine) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/colonnine.json)](https://colonnineoggi.it/) | [Live](https://colonnineoggi.it/) |
-| [Confronta città e province italiane: carburanti, colonnine, scuole, aria](#citta-italia) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json)](https://millhousedata.com/citta-italia/) | [Live](https://millhousedata.com/citta-italia/) |
+| [Confronta città e province italiane: costi auto, energia, scuole e aria](#citta-italia) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json)](https://millhousedata.com/citta-italia/) | [Live](https://millhousedata.com/citta-italia/) |
 | [Decodifica etichette UE: additivi E, INCI cosmetici e bollo CE](#decodifica-etichette) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodifica-etichette.json)](https://millhousedata.com/decodifica-etichette/) | [Live](https://millhousedata.com/decodifica-etichette/) |
 | [Dolomiten & Südtirol Skigebiete](#dolomiten-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomiten-ski.json)](https://millhousedata.com/dolomiten-ski/) | [Live](https://millhousedata.com/dolomiten-ski/) |
 | [Dolomites & South Tyrol Ski Status](#dolomites-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomites-ski.json)](https://millhousedata.com/dolomites-ski/) | [Live](https://millhousedata.com/dolomites-ski/) |
@@ -81,9 +81,9 @@
 
 **Field Gotcha:** ODbL license requires visible attribution and downloadable CSV extract.
 
-### <a id="citta-italia"></a>Confronta città e province italiane: carburanti, colonnine, scuole, aria
+### <a id="citta-italia"></a>Confronta città e province italiane: costi auto, energia, scuole e aria
 
-[![Confronta città e province italiane: carburanti, colonnine, scuole, aria](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json)](https://millhousedata.com/citta-italia/)
+[![Confronta città e province italiane: costi auto, energia, scuole e aria](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/citta-italia.json)](https://millhousedata.com/citta-italia/)
 
 - **Live Tracker:** https://millhousedata.com/citta-italia/
 - **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
@@ -91,9 +91,11 @@
 - **Output License:** `https://creativecommons.org/licenses/by/4.0/`
 
 **Primary Sources:**
-- **Ministero delle Imprese e del Made in Italy** — [Prezzi carburanti (MIMIT)](https://www.mimit.gov.it/) (`https://www.dati.gov.it/iodl/2.0/`)
+- **Ministero delle Imprese e del Made in Italy** — [Osservaprezzi Carburanti (MIMIT)](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti) (`https://www.dati.gov.it/iodl/2.0/`)
 - **Ministero dell'Istruzione e del Merito** — [Anagrafe scuole statali e paritarie](https://dati.istruzione.it/) (`https://www.dati.gov.it/iodl/2.0/`)
-- **OpenStreetMap / Open Charge Map** — [Colonnine di ricarica EV](https://www.openstreetmap.org/) (`https://opendatacommons.org/licenses/odbl/`)
+- **OpenStreetMap / Open Charge Map** — [Colonnine di ricarica elettrica](https://www.openstreetmap.org/) (`https://opendatacommons.org/licenses/odbl/`)
+- **Istat** — [Indici dei prezzi al consumo NIC per territorio](https://esploradati.istat.it/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **ISTAT / Ministero dell'Interno DAIT** — [Anagrafe comuni e popolazione residente](https://dait.interno.gov.it/) (`https://creativecommons.org/licenses/by/4.0/`)
 
 **Keyless Endpoints / Feeds:**
 - Derived from primary source catalog above

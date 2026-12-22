@@ -7,7 +7,7 @@
   "counts": {
     "trackers": 147,
     "countries": 26,
-    "primary_sources": 217
+    "primary_sources": 219
   },
   "trackers": [
     {
@@ -654,7 +654,7 @@
     },
     {
       "slug": "villes-france",
-      "name": "Comparateur villes France : loyers, fibre, eau, risques",
+      "name": "Comparateur villes France : loyers, fibre, eau, risques et coût de la vie",
       "country": "FR",
       "language": "fr",
       "hub": "housing-money",
@@ -678,7 +678,7 @@
           "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
         },
         {
-          "nome": "Couverture fibre FTTH et réseaux mobiles",
+          "nome": "Couverture fibre FTTH (Ma connexion internet)",
           "editore": "Arcep",
           "url": "https://www.arcep.fr/",
           "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
@@ -687,6 +687,12 @@
           "nome": "Risques naturels et arrêtés CatNat",
           "editore": "Géorisques / BRGM",
           "url": "https://www.georisques.gouv.fr/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Prix des carburants en France",
+          "editore": "Ministère de l'Économie",
+          "url": "https://www.prix-carburants.gouv.fr/",
           "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
         }
       ],
@@ -1606,7 +1612,7 @@
     },
     {
       "slug": "citta-italia",
-      "name": "Confronta città e province italiane: carburanti, colonnine, scuole, aria",
+      "name": "Confronta città e province italiane: costi auto, energia, scuole e aria",
       "country": "IT",
       "language": "it",
       "hub": "housing-money",
@@ -1618,9 +1624,9 @@
       "output_license": "https://creativecommons.org/licenses/by/4.0/",
       "sources": [
         {
-          "nome": "Prezzi carburanti (MIMIT)",
+          "nome": "Osservaprezzi Carburanti (MIMIT)",
           "editore": "Ministero delle Imprese e del Made in Italy",
-          "url": "https://www.mimit.gov.it/",
+          "url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
           "licenza": "https://www.dati.gov.it/iodl/2.0/"
         },
         {
@@ -1630,10 +1636,22 @@
           "licenza": "https://www.dati.gov.it/iodl/2.0/"
         },
         {
-          "nome": "Colonnine di ricarica EV",
+          "nome": "Colonnine di ricarica elettrica",
           "editore": "OpenStreetMap / Open Charge Map",
           "url": "https://www.openstreetmap.org/",
           "licenza": "https://opendatacommons.org/licenses/odbl/"
+        },
+        {
+          "nome": "Indici dei prezzi al consumo NIC per territorio",
+          "editore": "Istat",
+          "url": "https://esploradati.istat.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Anagrafe comuni e popolazione residente",
+          "editore": "ISTAT / Ministero dell'Interno DAIT",
+          "url": "https://dait.interno.gov.it/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
       "keyless_endpoints": [],
@@ -3051,7 +3069,7 @@
     },
     {
       "slug": "compare-uk-areas",
-      "name": "Compare UK Areas: House Prices, Crime, Schools & Floods",
+      "name": "Compare UK Areas: House Prices, Mortgages, GCSE Schools & Hygiene",
       "country": "GB",
       "language": "en",
       "hub": "housing-money",
@@ -3069,21 +3087,21 @@
           "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
         },
         {
-          "nome": "Police.uk Open Crime Data",
-          "editore": "Home Office / Police.uk",
-          "url": "https://data.police.uk/",
-          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
-        },
-        {
-          "nome": "School Performance & Ofsted Inspections",
+          "nome": "School Performance & GCSE Attainment 8",
           "editore": "Department for Education / Ofsted",
           "url": "https://www.gov.uk/government/organisations/department-for-education",
           "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
         },
         {
-          "nome": "Food Hygiene Rating Scheme (FHRS)",
+          "nome": "Food Hygiene Rating Scheme (FHRS & FHIS)",
           "editore": "Food Standards Agency",
           "url": "https://ratings.food.gov.uk/",
+          "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        },
+        {
+          "nome": "Flood Monitoring Stations",
+          "editore": "Environment Agency",
+          "url": "https://environment.data.gov.uk/flood-monitoring/",
           "licenza": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
         }
       ],

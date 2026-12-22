@@ -3,7 +3,7 @@
 [![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-A verified, field-tested directory of **147 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (217 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+A verified, field-tested directory of **147 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (219 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)

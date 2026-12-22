@@ -7,7 +7,7 @@
 | [Alertes et avis de cybersécurité (CERT-FR)](#alertes-cyber) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/) | [Live](https://millhousedata.com/alertes-cyber/) |
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
 | [Calculateurs travail France : rupture, préavis et grille indiciaire](#calculateurs-travail) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calculateurs-travail.json)](https://millhousedata.com/calculateurs-travail/) | [Live](https://millhousedata.com/calculateurs-travail/) |
-| [Comparateur villes France : loyers, fibre, eau, risques](#villes-france) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/) | [Live](https://millhousedata.com/villes-france/) |
+| [Comparateur villes France : loyers, fibre, eau, risques et coût de la vie](#villes-france) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/) | [Live](https://millhousedata.com/villes-france/) |
 | [Décodeur étiquettes UE : additifs E, INCI et estampille CE](#decodeur-etiquettes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodeur-etiquettes.json)](https://millhousedata.com/decodeur-etiquettes/) | [Live](https://millhousedata.com/decodeur-etiquettes/) |
 | [Fibre, 4G/5G et pannes réseau mobile en France](#fibre-mobile) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/) | [Live](https://millhousedata.com/fibre-mobile/) |
 | [Hygiène Alimentaire France](#hygiene-alimentaire) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hygiene-alimentaire.json)](https://millhousedata.com/hygiene-alimentaire/) | [Live](https://millhousedata.com/hygiene-alimentaire/) |
@@ -76,9 +76,9 @@
 **Keyless Endpoints / Feeds:**
 - Derived from primary source catalog above
 
-### <a id="villes-france"></a>Comparateur villes France : loyers, fibre, eau, risques
+### <a id="villes-france"></a>Comparateur villes France : loyers, fibre, eau, risques et coût de la vie
 
-[![Comparateur villes France : loyers, fibre, eau, risques](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/)
+[![Comparateur villes France : loyers, fibre, eau, risques et coût de la vie](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/)
 
 - **Live Tracker:** https://millhousedata.com/villes-france/
 - **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
@@ -88,8 +88,9 @@
 **Primary Sources:**
 - **Ministère de la Transition écologique** — [Carte des loyers (DHUP)](https://www.ecologie.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
 - **Ministère de la Santé** — [Qualité de l'eau potable (SISE-Eaux)](https://sante.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
-- **Arcep** — [Couverture fibre FTTH et réseaux mobiles](https://www.arcep.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Arcep** — [Couverture fibre FTTH (Ma connexion internet)](https://www.arcep.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
 - **Géorisques / BRGM** — [Risques naturels et arrêtés CatNat](https://www.georisques.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Ministère de l'Économie** — [Prix des carburants en France](https://www.prix-carburants.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
 
 **Keyless Endpoints / Feeds:**
 - Derived from primary source catalog above
