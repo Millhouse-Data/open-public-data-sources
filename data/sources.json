@@ -5,7 +5,7 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 147,
+    "trackers": 151,
     "countries": 26,
     "primary_sources": 219
   },
@@ -1378,6 +1378,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "strompreis-heute",
+      "name": "Strompreis heute",
+      "country": "DE",
+      "language": "de",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/strompreis-heute/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/strompreis-heute.json",
+      "badge_endpoint": "https://millhousedata.com/badges/strompreis-heute.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Marktdaten SMARD",
+          "editore": "Bundesnetzagentur",
+          "url": "https://www.smard.de/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.smard.de/app/chart_data"
+      ],
+      "field_gotcha": ""
+    },
+    {
       "slug": "xrechnung-viewer",
       "name": "XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)",
       "country": "DE",
@@ -1844,6 +1869,56 @@
       "keyless_endpoints": [
         "https://tourism.opendatahub.com/v1/Event",
         "https://osservatorio.dms.puglia.it/opendata/puglia_eventi_attivita/eventi_attivita.csv"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "greve-italie",
+      "name": "Grève en Italie",
+      "country": "IT",
+      "language": "fr",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/greve-italie/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/greve-italie.json",
+      "badge_endpoint": "https://millhousedata.com/badges/greve-italie.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Calendario degli scioperi",
+          "editore": "Ministero delle Infrastrutture e dei Trasporti",
+          "url": "https://scioperi.mit.gov.it/scioperi",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://scioperi.mit.gov.it/scioperi"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "huelga-italia",
+      "name": "Huelga en Italia",
+      "country": "IT",
+      "language": "es",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/huelga-italia/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/huelga-italia.json",
+      "badge_endpoint": "https://millhousedata.com/badges/huelga-italia.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Calendario degli scioperi",
+          "editore": "Ministero delle Infrastrutture e dei Trasporti",
+          "url": "https://scioperi.mit.gov.it/scioperi",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://scioperi.mit.gov.it/scioperi"
       ],
       "field_gotcha": ""
     },
@@ -2317,6 +2392,31 @@
         "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFEPAR20262720260901.csv",
         "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/ALUSECGRADOINDSTA20242520250831.csv",
         "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/ALUTEMPOSCUOLASTA20242520250831.csv"
+      ],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "streik-italien",
+      "name": "Streik in Italien",
+      "country": "IT",
+      "language": "de",
+      "hub": "flights-trains-strikes",
+      "tracker_url": "https://millhousedata.com/streik-italien/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/streik-italien.json",
+      "badge_endpoint": "https://millhousedata.com/badges/streik-italien.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Calendario degli scioperi",
+          "editore": "Ministero delle Infrastrutture e dei Trasporti",
+          "url": "https://scioperi.mit.gov.it/scioperi",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://scioperi.mit.gov.it/scioperi"
       ],
       "field_gotcha": ""
     },

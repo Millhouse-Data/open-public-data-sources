@@ -11,6 +11,7 @@
 | [Ladesäulen & Ladestationen in Deutschland](#ladesaeulen) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/ladesaeulen.json)](https://millhousedata.com/ladesaeulen/) | [Live](https://millhousedata.com/ladesaeulen/) |
 | [Luftqualität in Deutschland aktuell (UBA-Messwerte)](#luftqualitaet) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/luftqualitaet.json)](https://millhousedata.com/luftqualitaet/) | [Live](https://millhousedata.com/luftqualitaet/) |
 | [Pegelstände & Hochwasser in Deutschland](#hochwasser) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/hochwasser.json)](https://millhousedata.com/hochwasser/) | [Live](https://millhousedata.com/hochwasser/) |
+| [Strompreis heute](#strompreis-heute) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/strompreis-heute.json)](https://millhousedata.com/strompreis-heute/) | [Live](https://millhousedata.com/strompreis-heute/) |
 | [XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)](#xrechnung-viewer) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/xrechnung-viewer.json)](https://millhousedata.com/xrechnung-viewer/) | [Live](https://millhousedata.com/xrechnung-viewer/) |
 
 ---
@@ -131,6 +132,21 @@
 - `https://warnung.bund.de/api31/dwd/mapData.json`
 - `https://warnung.bund.de/api31/warnings/{id}.json`
 - `https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_DE.zip`
+
+### <a id="strompreis-heute"></a>Strompreis heute
+
+[![Strompreis heute](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/strompreis-heute.json)](https://millhousedata.com/strompreis-heute/)
+
+- **Live Tracker:** https://millhousedata.com/strompreis-heute/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `de` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Bundesnetzagentur** — [Marktdaten SMARD](https://www.smard.de/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.smard.de/app/chart_data`
 
 ### <a id="xrechnung-viewer"></a>XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload)
 

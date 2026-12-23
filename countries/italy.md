@@ -13,6 +13,8 @@
 | [Dolomites & South Tyrol Ski Status](#dolomites-ski) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/dolomites-ski.json)](https://millhousedata.com/dolomites-ski/) | [Live](https://millhousedata.com/dolomites-ski/) |
 | [Elezioni e referendum in Italia](#elezioni) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elezioni.json)](https://millhousedata.com/elezioni/) | [Live](https://millhousedata.com/elezioni/) |
 | [Eventi, mostre e concerti](#eventi) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eventi.json)](https://millhousedata.com/eventi/) | [Live](https://millhousedata.com/eventi/) |
+| [Grève en Italie](#greve-italie) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/greve-italie.json)](https://millhousedata.com/greve-italie/) | [Live](https://millhousedata.com/greve-italie/) |
+| [Huelga en Italia](#huelga-italia) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/huelga-italia.json)](https://millhousedata.com/huelga-italia/) | [Live](https://millhousedata.com/huelga-italia/) |
 | [Italy Transport Strikes](#italy-strikes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/italy-strikes.json)](https://millhousedata.com/italy-strikes/) | [Live](https://millhousedata.com/italy-strikes/) |
 | [Mercati settimanali in Lombardia](#mercati) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/mercati.json)](https://millhousedata.com/mercati/) | [Live](https://millhousedata.com/mercati/) |
 | [Offerte luce e gas oggi](#bolletta) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bolletta.json)](https://bollettaoggi.it/) | [Live](https://bollettaoggi.it/) |
@@ -22,6 +24,7 @@
 | [Richiami alimentari e prodotti ritirati oggi](#richiami) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/richiami.json)](https://richiamioggi.it/) | [Live](https://richiamioggi.it/) |
 | [Sagre e fiere in Italia](#sagre-fiere) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sagre-fiere.json)](https://millhousedata.com/sagre-fiere/) | [Live](https://millhousedata.com/sagre-fiere/) |
 | [Scuole in Italia: anagrafica, indirizzi e tempo pieno](#scuole) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/scuole.json)](https://millhousedata.com/scuole/) | [Live](https://millhousedata.com/scuole/) |
+| [Streik in Italien](#streik-italien) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/streik-italien.json)](https://millhousedata.com/streik-italien/) | [Live](https://millhousedata.com/streik-italien/) |
 | [Tassi BCE, €STR e tassi dei mutui in Italia](#tassi-mutui) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tassi-mutui.json)](https://millhousedata.com/tassi-mutui/) | [Live](https://millhousedata.com/tassi-mutui/) |
 | [Visualizzatore FatturaPA (.xml / .p7m) e SEPA — 100% nel browser](#fatturapa-viewer) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fatturapa-viewer.json)](https://millhousedata.com/fatturapa-viewer/) | [Live](https://millhousedata.com/fatturapa-viewer/) |
 
@@ -198,6 +201,36 @@
 **Keyless Endpoints / Feeds:**
 - `https://tourism.opendatahub.com/v1/Event`
 - `https://osservatorio.dms.puglia.it/opendata/puglia_eventi_attivita/eventi_attivita.csv`
+
+### <a id="greve-italie"></a>Grève en Italie
+
+[![Grève en Italie](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/greve-italie.json)](https://millhousedata.com/greve-italie/)
+
+- **Live Tracker:** https://millhousedata.com/greve-italie/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `fr` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministero delle Infrastrutture e dei Trasporti** — [Calendario degli scioperi](https://scioperi.mit.gov.it/scioperi) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://scioperi.mit.gov.it/scioperi`
+
+### <a id="huelga-italia"></a>Huelga en Italia
+
+[![Huelga en Italia](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/huelga-italia.json)](https://millhousedata.com/huelga-italia/)
+
+- **Live Tracker:** https://millhousedata.com/huelga-italia/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `es` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministero delle Infrastrutture e dei Trasporti** — [Calendario degli scioperi](https://scioperi.mit.gov.it/scioperi) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://scioperi.mit.gov.it/scioperi`
 
 ### <a id="italy-strikes"></a>Italy Transport Strikes
 
@@ -408,6 +441,21 @@
 - `https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFESTAT20262720260901.csv`
 - `https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFEPAR20262720260901.csv`
 - `https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/ALUSECGRADOINDSTA20242520250831.csv`
+
+### <a id="streik-italien"></a>Streik in Italien
+
+[![Streik in Italien](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/streik-italien.json)](https://millhousedata.com/streik-italien/)
+
+- **Live Tracker:** https://millhousedata.com/streik-italien/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `de` · **Topic Hub:** [flights-trains-strikes](../topics/flights-trains-strikes.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ministero delle Infrastrutture e dei Trasporti** — [Calendario degli scioperi](https://scioperi.mit.gov.it/scioperi) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://scioperi.mit.gov.it/scioperi`
 
 ### <a id="tassi-mutui"></a>Tassi BCE, €STR e tassi dei mutui in Italia
 

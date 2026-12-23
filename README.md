@@ -3,13 +3,13 @@
 [![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-A verified, field-tested directory of **147 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (219 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+A verified, field-tested directory of **151 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (219 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
 - **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
 - **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
-- **Live Shields.io Status Badges for all 147 trackers:** [`BADGES.md`](BADGES.md)
+- **Live Shields.io Status Badges for all 151 trackers:** [`BADGES.md`](BADGES.md)
 
 ---
 
@@ -18,11 +18,11 @@ A verified, field-tested directory of **147 official government, transit, weathe
 | Country / Scope | Code | Trackers |
 |---|---|---:|
 | [United States](countries/united-states.md) | `US` | 28 |
+| [Italy](countries/italy.md) | `IT` | 23 |
 | [France](countries/france.md) | `FR` | 20 |
-| [Italy](countries/italy.md) | `IT` | 20 |
 | [United Kingdom](countries/united-kingdom.md) | `GB` | 15 |
 | [World & Global](countries/world.md) | `XX` | 11 |
-| [Germany](countries/germany.md) | `DE` | 8 |
+| [Germany](countries/germany.md) | `DE` | 9 |
 | [Canada](countries/canada.md) | `CA` | 7 |
 | [Spain](countries/spain.md) | `ES` | 6 |
 | [Australia](countries/australia.md) | `AU` | 4 |
@@ -48,9 +48,9 @@ A verified, field-tested directory of **147 official government, transit, weathe
 
 | Topic | Trackers | Live Hub |
 |---|---:|---|
-| [Energy & Fuel](topics/energy-fuel.md) | 9 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
+| [Energy & Fuel](topics/energy-fuel.md) | 10 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
 | [Schools & Colleges](topics/schools-colleges.md) | 6 | [Official School Rankings, Exam Scores, Colleges & Salaries](https://millhousedata.com/schools-colleges/) |
-| [Flights, Rail & Strikes](topics/flights-trains-strikes.md) | 33 | [Live Flight Delays, Train Status & Strike Trackers](https://millhousedata.com/flights-trains-strikes/) |
+| [Flights, Rail & Strikes](topics/flights-trains-strikes.md) | 36 | [Live Flight Delays, Train Status & Strike Trackers](https://millhousedata.com/flights-trains-strikes/) |
 | [Weather & Earthquakes](topics/weather-earthquakes.md) | 34 | [Live Earthquakes, Weather Warnings, Floods & Snow Trackers](https://millhousedata.com/weather-earthquakes/) |
 | [Recalls & Safety](topics/recalls-safety.md) | 22 | [Product Recalls, Car Safety Defects & Food Hygiene Ratings](https://millhousedata.com/recalls-safety/) |
 | [Housing, Money & Crime](topics/housing-money.md) | 21 | [House Prices, Rents, Interest Rates, Bank Complaints & Crime Data](https://millhousedata.com/housing-money/) |
