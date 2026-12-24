@@ -3107,7 +3107,7 @@
       "status_url": "https://millhousedata.com/api-status/",
       "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/swiss-avalanches.json",
       "badge_endpoint": "https://millhousedata.com/badges/swiss-avalanches.json",
-      "schedule": "daily",
+      "schedule": "hourly",
       "output_license": "https://creativecommons.org/licenses/by/4.0/",
       "sources": [
         {

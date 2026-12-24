@@ -4,7 +4,7 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
-| [Swiss Avalanches & Natural Hazards](#swiss-avalanches) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/swiss-avalanches.json)](https://millhousedata.com/swiss-avalanches/) | [Live](https://millhousedata.com/swiss-avalanches/) |
+| [Swiss Avalanches & Natural Hazards](#swiss-avalanches) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/swiss-avalanches.json)](https://millhousedata.com/swiss-avalanches/) | [Live](https://millhousedata.com/swiss-avalanches/) |
 | [Vornamen in der Schweiz: Rangliste & Kantone (BFS)](#vornamen-schweiz) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vornamen-schweiz.json)](https://millhousedata.com/vornamen-schweiz/) | [Live](https://millhousedata.com/vornamen-schweiz/) |
 
 ---
@@ -15,7 +15,7 @@
 
 - **Live Tracker:** https://millhousedata.com/swiss-avalanches/
 - **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
-- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [weather-earthquakes](../topics/weather-earthquakes.md)
 - **Output License:** `https://creativecommons.org/licenses/by/4.0/`
 
 **Primary Sources:**
