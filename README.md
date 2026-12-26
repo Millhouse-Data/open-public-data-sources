@@ -7,9 +7,19 @@ A verified, field-tested directory of **151 official government, transit, weathe
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
+- **Remote MCP Server (Claude & ChatGPT Connectors):** [`https://millhousedata.com/mcp`](https://millhousedata.com/mcp) · **Agent Skill:** [`skills/millhouse-calculators/SKILL.md`](skills/millhouse-calculators/SKILL.md)
 - **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
 - **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
 - **Live Shields.io Status Badges for all 151 trackers:** [`BADGES.md`](BADGES.md)
+
+---
+
+## Connect to Claude, ChatGPT & AI Agents (Remote MCP)
+
+Millhouse Data exposes a keyless, read-only Streamable HTTP MCP server at **`https://millhousedata.com/mcp`** with 9 Router Tools covering official public-data calculators, city comparisons, recalls, transit alerts, and live observatories.
+
+- **Claude / ChatGPT Connectors:** Add custom connector URL `https://millhousedata.com/mcp` (no auth required).
+- **Agent Skill (`SKILL.md`):** Install [`skills/millhouse-calculators/SKILL.md`](skills/millhouse-calculators/SKILL.md) in your agent workspace for guided tool routing.
 
 ---
 
