@@ -12,6 +12,7 @@
 | [London Tube Status](#london-tube) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/london-tube.json)](https://millhousedata.com/london-tube/) | [Live](https://millhousedata.com/london-tube/) |
 | [UK Baby Names: Official Rankings for England & Wales](#uk-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-baby-names.json)](https://millhousedata.com/uk-baby-names/) | [Live](https://millhousedata.com/uk-baby-names/) |
 | [UK Crime Statistics by Police Force & Neighbourhood](#uk-crime) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-crime.json)](https://millhousedata.com/uk-crime/) | [Live](https://millhousedata.com/uk-crime/) |
+| [UK Energy Bills & Price Cap](#uk-energy-bills) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-energy-bills.json)](https://millhousedata.com/uk-energy-bills/) | [Live](https://millhousedata.com/uk-energy-bills/) |
 | [UK Food Hygiene Ratings](#food-hygiene) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-hygiene.json)](https://millhousedata.com/food-hygiene/) | [Live](https://millhousedata.com/food-hygiene/) |
 | [UK Food Recalls & Alerts](#food-alerts) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/food-alerts.json)](https://millhousedata.com/food-alerts/) | [Live](https://millhousedata.com/food-alerts/) |
 | [UK House Prices by Area: Average Price & Trends](#uk-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-house-prices.json)](https://millhousedata.com/uk-house-prices/) | [Live](https://millhousedata.com/uk-house-prices/) |
@@ -165,6 +166,26 @@
 
 **Keyless Endpoints / Feeds:**
 - `https://data.police.uk/api`
+
+### <a id="uk-energy-bills"></a>UK Energy Bills & Price Cap
+
+[![UK Energy Bills & Price Cap](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-energy-bills.json)](https://millhousedata.com/uk-energy-bills/)
+
+- **Live Tracker:** https://millhousedata.com/uk-energy-bills/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `en` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Ofgem** — [Energy price cap (default tariff) levels](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Department for Energy Security and Net Zero (DESNZ)** — [Domestic energy prices](https://www.gov.uk/government/collections/domestic-energy-prices) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels`
+- `https://www.gov.uk/api/content/government/collections/domestic-energy-prices`
+- `https://www.gov.uk/api/content`
+
+**Field Gotcha:** Never query `app.everviz.com` or Octopus API (Terms forbid redistribution); derive electricity VAT multiplier dynamically from Ofgem `1a Levelised DTC` (`B29/B28`: 0% Oct 2026–Jun 2027).
 
 ### <a id="food-hygiene"></a>UK Food Hygiene Ratings
 

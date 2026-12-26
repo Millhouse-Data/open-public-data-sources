@@ -16,7 +16,7 @@ Use the remote Streamable HTTP MCP endpoint **`https://millhousedata.com/mcp`** 
 
 ## Available Router Tools (9)
 
-1. `energy_and_solar_calculator` — Electricity/gas bill comparisons, solar PV sizing, and official energy price trackers (IT, DE, UK, FR, ES).
+1. `energy_and_solar_calculator` — Electricity/gas bill comparisons, UK Price Cap, France CRE/Gaz, Australia CDR plans, US EIA utility benchmarks, solar PV sizing, and official energy price trackers (IT, DE, AT, UK, FR, AU, US).
 2. `tax_labor_and_education_calculator` — Severance pay, salary/tax estimators, school & college ROI metrics (IT, DE, FR, US, UK, CA).
 3. `mortgage_housing_and_tco_calculator` — Mortgage amortization, rent/housing indexes, and property transaction costs.
 4. `city_cost_of_living_comparator` — Multi-dataset city comparisons for cost of living, housing, crime, and local services (US, UK, FR, IT).

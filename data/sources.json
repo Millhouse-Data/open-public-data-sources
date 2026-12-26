@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 151,
+    "trackers": 155,
     "countries": 26,
-    "primary_sources": 219
+    "primary_sources": 224
   },
   "trackers": [
     {
@@ -91,6 +91,31 @@
         "https://www.rfs.nsw.gov.au/feeds/fdrToban.xml"
       ],
       "field_gotcha": "Filter out `cap.contact` staff emails and structural fires (`Building`/`STRUCTURE`); Queensland `www.fire.qld.gov.au` is behind Incapsula (use the S3 `bushfireAlert.json` feed)."
+    },
+    {
+      "slug": "australia-energy-plans",
+      "name": "Australia Energy Plans & Tariffs",
+      "country": "AU",
+      "language": "en",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/australia-energy-plans/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-energy-plans.json",
+      "badge_endpoint": "https://millhousedata.com/badges/australia-energy-plans.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "AER / Consumer Data Right Energy Product Reference Data (Rule 2.3 & 2.6(1))",
+          "editore": "Australian Energy Regulator (AER) / Consumer Data Right",
+          "url": "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
+      ],
+      "field_gotcha": "CDR Register `x-v: 2`, plan list `x-v: 1`, plan detail `x-v: 3`; multiply residential rates by `1.10` for 10% GST (solar FiT is GST-exempt); never use CDR trademark/logo or `logoUri`."
     },
     {
       "slug": "australia-strikes",
@@ -1150,6 +1175,38 @@
       "field_gotcha": ""
     },
     {
+      "slug": "tarifs-energie",
+      "name": "Tarifs électricité et gaz en France",
+      "country": "FR",
+      "language": "fr",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/tarifs-energie/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tarifs-energie.json",
+      "badge_endpoint": "https://millhousedata.com/badges/tarifs-energie.json",
+      "schedule": "hourly",
+      "output_license": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "sources": [
+        {
+          "nome": "Tarifs réglementés de vente d'électricité et Prix Repère Gaz (Open Data CRE)",
+          "editore": "Commission de régulation de l'énergie (CRE)",
+          "url": "https://www.data.gouv.fr/fr/organizations/commission-de-regulation-de-lenergie/",
+          "licenza": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        },
+        {
+          "nome": "Prix de l'électricité et du gaz pour les ménages (nrg_pc_204, nrg_pc_202)",
+          "editore": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/",
+        "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{dataset}?format=JSON&lang=EN&geo=FR&geo=EU27_2020&geo=DE&geo=IT&geo=ES&nrg_cons={fascia}&unit=KWH&tax=I_TAX&tax=X_TAX&currency=EUR&sinceTimePeriod={dal}"
+      ],
+      "field_gotcha": "Use CRE Open Data CSV/XLSX (`cre.fr`) rather than `energie-info.fr` (forbids commercial/affiliate use) or third-party `data.gouv.fr` mirrors; avoid `/*?tx_solr*`."
+    },
+    {
       "slug": "vigilance",
       "name": "Vigilance Météo-France & qualité de l'air",
       "country": "FR",
@@ -1394,6 +1451,12 @@
           "nome": "Marktdaten SMARD",
           "editore": "Bundesnetzagentur",
           "url": "https://www.smard.de/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Electricity and gas prices (nrg_pc_204, nrg_pc_202, prc_hicp_minr)",
+          "editore": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/",
           "licenza": "https://creativecommons.org/licenses/by/4.0/"
         }
       ],
@@ -3412,6 +3475,39 @@
       "field_gotcha": ""
     },
     {
+      "slug": "uk-energy-bills",
+      "name": "UK Energy Bills & Price Cap",
+      "country": "GB",
+      "language": "en",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/uk-energy-bills/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/uk-energy-bills.json",
+      "badge_endpoint": "https://millhousedata.com/badges/uk-energy-bills.json",
+      "schedule": "hourly",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Energy price cap (default tariff) levels",
+          "editore": "Ofgem",
+          "url": "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Domestic energy prices",
+          "editore": "Department for Energy Security and Net Zero (DESNZ)",
+          "url": "https://www.gov.uk/government/collections/domestic-energy-prices",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels",
+        "https://www.gov.uk/api/content/government/collections/domestic-energy-prices",
+        "https://www.gov.uk/api/content"
+      ],
+      "field_gotcha": "Never query `app.everviz.com` or Octopus API (Terms forbid redistribution); derive electricity VAT multiplier dynamically from Ofgem `1a Levelised DTC` (`B29/B28`: 0% Oct 2026–Jun 2027)."
+    },
+    {
       "slug": "food-hygiene",
       "name": "UK Food Hygiene Ratings",
       "country": "GB",
@@ -4064,6 +4160,49 @@
         "https://waterservices.usgs.gov/nwis/iv/"
       ],
       "field_gotcha": "USDM `/data/` PNG/GIF maps are disallowed in `robots.txt`; use `usdmdataservices.unl.edu` REST JSON/CSV."
+    },
+    {
+      "slug": "us-energy-bills",
+      "name": "US Electric & Gas Bills by State & Utility",
+      "country": "US",
+      "language": "en",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/us-energy-bills/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-energy-bills.json",
+      "badge_endpoint": "https://millhousedata.com/badges/us-energy-bills.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Electric Power Monthly (Tables 5.6.A & 5.6.B)",
+          "editore": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/electricity/monthly/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Form EIA-861 Annual & EIA-861M Monthly Electric Power Industry Data",
+          "editore": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/electricity/data/eia861/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Natural Gas Residential Prices & Weekly Heating Oil / Propane",
+          "editore": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_dmcf_m.htm",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www.eia.gov/electricity/monthly/xls/table_5_06_a.xlsx",
+        "https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx",
+        "https://www.eia.gov/electricity/data/eia861/",
+        "https://www.eia.gov/electricity/data/eia861m/",
+        "https://www.eia.gov/dnav/ng/xls/NG_PRI_SUM_A_EPG0_PRS_DMCF_M.xls",
+        "https://www.eia.gov/dnav/pet/xls/PET_PRI_WFR_A_EPD2F_PRS_DPGAL_W.xls",
+        "https://www.eia.gov/dnav/pet/xls/PET_PRI_WFR_A_EPLLPA_PRS_DPGAL_W.xls"
+      ],
+      "field_gotcha": "Never fetch `/*archive/` paths on `eia.gov` (`robots.txt` Disallow) or keyless-blocked `api.eia.gov`; `dnav` `.xls` files require `xlrd` (BIFF8)."
     },
     {
       "slug": "us-rent-prices",

@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Australia Baby Names: Official State Rankings (NSW, QLD & SA)](#australia-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-baby-names.json)](https://millhousedata.com/australia-baby-names/) | [Live](https://millhousedata.com/australia-baby-names/) |
 | [Australia Bushfires Tracker](#bushfires) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json)](https://millhousedata.com/bushfires/) | [Live](https://millhousedata.com/bushfires/) |
+| [Australia Energy Plans & Tariffs](#australia-energy-plans) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-energy-plans.json)](https://millhousedata.com/australia-energy-plans/) | [Live](https://millhousedata.com/australia-energy-plans/) |
 | [Australia Strikes & Industrial Disputes](#australia-strikes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json)](https://millhousedata.com/australia-strikes/) | [Live](https://millhousedata.com/australia-strikes/) |
 | [Australia Transit & Rail Alerts](#australia-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-transit-alerts.json)](https://millhousedata.com/australia-transit-alerts/) | [Live](https://millhousedata.com/australia-transit-alerts/) |
 
@@ -54,6 +55,23 @@
 - `https://www.rfs.nsw.gov.au/feeds/fdrToban.xml`
 
 **Field Gotcha:** Filter out `cap.contact` staff emails and structural fires (`Building`/`STRUCTURE`); Queensland `www.fire.qld.gov.au` is behind Incapsula (use the S3 `bushfireAlert.json` feed).
+
+### <a id="australia-energy-plans"></a>Australia Energy Plans & Tariffs
+
+[![Australia Energy Plans & Tariffs](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-energy-plans.json)](https://millhousedata.com/australia-energy-plans/)
+
+- **Live Tracker:** https://millhousedata.com/australia-energy-plans/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Australian Energy Regulator (AER) / Consumer Data Right** — [AER / Consumer Data Right Energy Product Reference Data (Rule 2.3 & 2.6(1))](https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary`
+
+**Field Gotcha:** CDR Register `x-v: 2`, plan list `x-v: 1`, plan detail `x-v: 3`; multiply residential rates by `1.10` for 10% GST (solar FiT is GST-exempt); never use CDR trademark/logo or `logoUri`.
 
 ### <a id="australia-strikes"></a>Australia Strikes & Industrial Disputes
 

@@ -3,14 +3,14 @@
 [![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-A verified, field-tested directory of **151 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (219 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+A verified, field-tested directory of **155 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (224 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
 - **Remote MCP Server (Claude & ChatGPT Connectors):** [`https://millhousedata.com/mcp`](https://millhousedata.com/mcp) · **Agent Skill:** [`skills/millhouse-calculators/SKILL.md`](skills/millhouse-calculators/SKILL.md)
 - **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
 - **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
-- **Live Shields.io Status Badges for all 151 trackers:** [`BADGES.md`](BADGES.md)
+- **Live Shields.io Status Badges for all 155 trackers:** [`BADGES.md`](BADGES.md)
 
 ---
 
@@ -27,15 +27,15 @@ Millhouse Data exposes a keyless, read-only Streamable HTTP MCP server at **`htt
 
 | Country / Scope | Code | Trackers |
 |---|---|---:|
-| [United States](countries/united-states.md) | `US` | 28 |
+| [United States](countries/united-states.md) | `US` | 29 |
 | [Italy](countries/italy.md) | `IT` | 23 |
-| [France](countries/france.md) | `FR` | 20 |
-| [United Kingdom](countries/united-kingdom.md) | `GB` | 15 |
+| [France](countries/france.md) | `FR` | 21 |
+| [United Kingdom](countries/united-kingdom.md) | `GB` | 16 |
 | [World & Global](countries/world.md) | `XX` | 11 |
 | [Germany](countries/germany.md) | `DE` | 9 |
 | [Canada](countries/canada.md) | `CA` | 7 |
 | [Spain](countries/spain.md) | `ES` | 6 |
-| [Australia](countries/australia.md) | `AU` | 4 |
+| [Australia](countries/australia.md) | `AU` | 5 |
 | [Finland](countries/finland.md) | `FI` | 3 |
 | [Norway](countries/norway.md) | `NO` | 3 |
 | [Poland](countries/poland.md) | `PL` | 3 |
@@ -58,7 +58,7 @@ Millhouse Data exposes a keyless, read-only Streamable HTTP MCP server at **`htt
 
 | Topic | Trackers | Live Hub |
 |---|---:|---|
-| [Energy & Fuel](topics/energy-fuel.md) | 10 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
+| [Energy & Fuel](topics/energy-fuel.md) | 14 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
 | [Schools & Colleges](topics/schools-colleges.md) | 6 | [Official School Rankings, Exam Scores, Colleges & Salaries](https://millhousedata.com/schools-colleges/) |
 | [Flights, Rail & Strikes](topics/flights-trains-strikes.md) | 36 | [Live Flight Delays, Train Status & Strike Trackers](https://millhousedata.com/flights-trains-strikes/) |
 | [Weather & Earthquakes](topics/weather-earthquakes.md) | 34 | [Live Earthquakes, Weather Warnings, Floods & Snow Trackers](https://millhousedata.com/weather-earthquakes/) |
@@ -95,7 +95,7 @@ All trackers expose a cached Shields.io endpoint (`/badges/<slug>.json`, refresh
 [![Australia Bushfires Tracker](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bushfires.json)](https://millhousedata.com/bushfires/)
 ```
 ```markdown
-[![Australia Strikes & Industrial Disputes](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-strikes.json)](https://millhousedata.com/australia-strikes/)
+[![Australia Energy Plans & Tariffs](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/australia-energy-plans.json)](https://millhousedata.com/australia-energy-plans/)
 ```
 
 ---

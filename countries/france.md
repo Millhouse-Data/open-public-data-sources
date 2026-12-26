@@ -23,6 +23,7 @@
 | [Qualité de l'eau du robinet en France](#eau) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/eau.json)](https://millhousedata.com/eau/) | [Live](https://millhousedata.com/eau/) |
 | [Rappels de produits (RappelConso)](#rappels) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/rappels.json)](https://millhousedata.com/rappels/) | [Live](https://millhousedata.com/rappels/) |
 | [Risques naturels par commune en France](#risques-naturels) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/risques-naturels.json)](https://millhousedata.com/risques-naturels/) | [Live](https://millhousedata.com/risques-naturels/) |
+| [Tarifs électricité et gaz en France](#tarifs-energie) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tarifs-energie.json)](https://millhousedata.com/tarifs-energie/) | [Live](https://millhousedata.com/tarifs-energie/) |
 | [Vigilance Météo-France & qualité de l'air](#vigilance) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/vigilance.json)](https://millhousedata.com/vigilance/) | [Live](https://millhousedata.com/vigilance/) |
 
 ---
@@ -356,6 +357,25 @@
 **Keyless Endpoints / Feeds:**
 - `https://www.georisques.gouv.fr/api/v1`
 - `https://geo.api.gouv.fr`
+
+### <a id="tarifs-energie"></a>Tarifs électricité et gaz en France
+
+[![Tarifs électricité et gaz en France](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/tarifs-energie.json)](https://millhousedata.com/tarifs-energie/)
+
+- **Live Tracker:** https://millhousedata.com/tarifs-energie/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `hourly` · **Language:** `fr` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://www.etalab.gouv.fr/licence-ouverte-open-licence/`
+
+**Primary Sources:**
+- **Commission de régulation de l'énergie (CRE)** — [Tarifs réglementés de vente d'électricité et Prix Repère Gaz (Open Data CRE)](https://www.data.gouv.fr/fr/organizations/commission-de-regulation-de-lenergie/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+- **Eurostat** — [Prix de l'électricité et du gaz pour les ménages (nrg_pc_204, nrg_pc_202)](https://ec.europa.eu/eurostat) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/`
+- `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{dataset}?format=JSON&lang=EN&geo=FR&geo=EU27_2020&geo=DE&geo=IT&geo=ES&nrg_cons={fascia}&unit=KWH&tax=I_TAX&tax=X_TAX&currency=EUR&sinceTimePeriod={dal}`
+
+**Field Gotcha:** Use CRE Open Data CSV/XLSX (`cre.fr`) rather than `energie-info.fr` (forbids commercial/affiliate use) or third-party `data.gouv.fr` mirrors; avoid `/*?tx_solr*`.
 
 ### <a id="vigilance"></a>Vigilance Météo-France & qualité de l'air
 

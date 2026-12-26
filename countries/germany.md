@@ -144,6 +144,7 @@
 
 **Primary Sources:**
 - **Bundesnetzagentur** — [Marktdaten SMARD](https://www.smard.de/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Eurostat** — [Electricity and gas prices (nrg_pc_204, nrg_pc_202, prc_hicp_minr)](https://ec.europa.eu/eurostat/) (`https://creativecommons.org/licenses/by/4.0/`)
 
 **Keyless Endpoints / Feeds:**
 - `https://www.smard.de/app/chart_data`

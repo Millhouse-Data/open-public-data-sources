@@ -18,6 +18,7 @@
 | [US Colleges & Universities](#us-colleges) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-colleges.json)](https://millhousedata.com/us-colleges/) | [Live](https://millhousedata.com/us-colleges/) |
 | [US Cost of Living & Salary Purchasing Power](#us-cost-of-living) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-cost-of-living.json)](https://millhousedata.com/us-cost-of-living/) | [Live](https://millhousedata.com/us-cost-of-living/) |
 | [US Drought Monitor & Reservoir Levels](#us-drought) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-drought.json)](https://millhousedata.com/us-drought/) | [Live](https://millhousedata.com/us-drought/) |
+| [US Electric & Gas Bills by State & Utility](#us-energy-bills) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-energy-bills.json)](https://millhousedata.com/us-energy-bills/) | [Live](https://millhousedata.com/us-energy-bills/) |
 | [US Fair Market Rents by State, County & ZIP Code (HUD)](#us-rent-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-rent-prices.json)](https://millhousedata.com/us-rent-prices/) | [Live](https://millhousedata.com/us-rent-prices/) |
 | [US House Prices by State & Metro Area](#us-house-prices) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-house-prices.json)](https://millhousedata.com/us-house-prices/) | [Live](https://millhousedata.com/us-house-prices/) |
 | [US Metro & Bus Transit Alerts](#us-metro-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-metro-transit-alerts.json)](https://millhousedata.com/us-metro-transit-alerts/) | [Live](https://millhousedata.com/us-metro-transit-alerts/) |
@@ -296,6 +297,31 @@
 - `https://waterservices.usgs.gov/nwis/iv/`
 
 **Field Gotcha:** USDM `/data/` PNG/GIF maps are disallowed in `robots.txt`; use `usdmdataservices.unl.edu` REST JSON/CSV.
+
+### <a id="us-energy-bills"></a>US Electric & Gas Bills by State & Utility
+
+[![US Electric & Gas Bills by State & Utility](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-energy-bills.json)](https://millhousedata.com/us-energy-bills/)
+
+- **Live Tracker:** https://millhousedata.com/us-energy-bills/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **U.S. Energy Information Administration (EIA)** — [Electric Power Monthly (Tables 5.6.A & 5.6.B)](https://www.eia.gov/electricity/monthly/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **U.S. Energy Information Administration (EIA)** — [Form EIA-861 Annual & EIA-861M Monthly Electric Power Industry Data](https://www.eia.gov/electricity/data/eia861/) (`https://creativecommons.org/licenses/by/4.0/`)
+- **U.S. Energy Information Administration (EIA)** — [Natural Gas Residential Prices & Weekly Heating Oil / Propane](https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_dmcf_m.htm) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www.eia.gov/electricity/monthly/xls/table_5_06_a.xlsx`
+- `https://www.eia.gov/electricity/monthly/xls/table_5_06_b.xlsx`
+- `https://www.eia.gov/electricity/data/eia861/`
+- `https://www.eia.gov/electricity/data/eia861m/`
+- `https://www.eia.gov/dnav/ng/xls/NG_PRI_SUM_A_EPG0_PRS_DMCF_M.xls`
+- `https://www.eia.gov/dnav/pet/xls/PET_PRI_WFR_A_EPD2F_PRS_DPGAL_W.xls`
+- `https://www.eia.gov/dnav/pet/xls/PET_PRI_WFR_A_EPLLPA_PRS_DPGAL_W.xls`
+
+**Field Gotcha:** Never fetch `/*archive/` paths on `eia.gov` (`robots.txt` Disallow) or keyless-blocked `api.eia.gov`; `dnav` `.xls` files require `xlrd` (BIFF8).
 
 ### <a id="us-rent-prices"></a>US Fair Market Rents by State, County & ZIP Code (HUD)
 
