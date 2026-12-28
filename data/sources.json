@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 155,
+    "trackers": 158,
     "countries": 26,
-    "primary_sources": 224
+    "primary_sources": 227
   },
   "trackers": [
     {
@@ -678,6 +678,29 @@
       "field_gotcha": ""
     },
     {
+      "slug": "chasse-abonnements",
+      "name": "Chasse aux abonnements : prélèvements et hausses de prix",
+      "country": "FR",
+      "language": "fr",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/chasse-abonnements/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/chasse-abonnements.json",
+      "badge_endpoint": "https://millhousedata.com/badges/chasse-abonnements.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Résilier un contrat de prestation de services à tacite reconduction",
+          "editore": "Service Public",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33991",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
       "slug": "villes-france",
       "name": "Comparateur villes France : loyers, fibre, eau, risques et coût de la vie",
       "country": "FR",
@@ -1259,6 +1282,29 @@
           "nome": "Kündigungsschutzgesetz (§ 1a, § 10) und Einkommensteuergesetz (§ 32a, § 34)",
           "editore": "Bundesministerium der Justiz, gesetze-im-internet.de",
           "url": "https://www.gesetze-im-internet.de/estg/__34.html",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
+    },
+    {
+      "slug": "abo-finder",
+      "name": "Abo-Finder: Abos und Preiserhöhungen im Kontoauszug finden",
+      "country": "DE",
+      "language": "de",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/abo-finder/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abo-finder.json",
+      "badge_endpoint": "https://millhousedata.com/badges/abo-finder.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Bürgerliches Gesetzbuch (§ 309 Nr. 9, § 312k) und TKG § 56",
+          "editore": "gesetze-im-internet.de",
+          "url": "https://www.gesetze-im-internet.de/bgb/__312k.html",
           "licenza": ""
         }
       ],
@@ -4998,6 +5044,29 @@
         "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata{anno}.txt"
       ],
       "field_gotcha": "USNO API v4.0.1 (`aa.usno.navy.mil/api/`) may return `5xx` on some future 2027 queries — use a circuit breaker."
+    },
+    {
+      "slug": "subscription-finder",
+      "name": "Subscription Finder: Recurring Charges and Price Rises",
+      "country": "XX",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/subscription-finder/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/subscription-finder.json",
+      "badge_endpoint": "https://millhousedata.com/badges/subscription-finder.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Cancelling a phone, TV, internet or mobile contract",
+          "editore": "Citizens Advice",
+          "url": "https://www.citizensadvice.org.uk/consumer/phone-internet-downloads-or-tv/cancelling-a-phone-tv-internet-or-mobile-contract/",
+          "licenza": ""
+        }
+      ],
+      "keyless_endpoints": [],
+      "field_gotcha": ""
     }
   ]
 }

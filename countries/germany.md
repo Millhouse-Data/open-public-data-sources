@@ -5,6 +5,7 @@
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
 | [Abfindungsrechner: Abfindung brutto und netto berechnen](#abfindungsrechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abfindungsrechner.json)](https://millhousedata.com/abfindungsrechner/) | [Live](https://millhousedata.com/abfindungsrechner/) |
+| [Abo-Finder: Abos und Preiserhöhungen im Kontoauszug finden](#abo-finder) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abo-finder.json)](https://millhousedata.com/abo-finder/) | [Live](https://millhousedata.com/abo-finder/) |
 | [Amtliche Wetterwarnungen Deutschland (DWD)](#wetterwarnungen) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/wetterwarnungen.json)](https://millhousedata.com/wetterwarnungen/) | [Live](https://millhousedata.com/wetterwarnungen/) |
 | [EU-Etiketten-Decoder: E-Nummern, INCI & Identitätskennzeichen](#etiketten-decoder) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/etiketten-decoder.json)](https://millhousedata.com/etiketten-decoder/) | [Live](https://millhousedata.com/etiketten-decoder/) |
 | [Immobilien-Rechner Deutschland: Kaufnebenkosten & Mietpreisbremse](#immobilien-rechner) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/immobilien-rechner.json)](https://millhousedata.com/immobilien-rechner/) | [Live](https://millhousedata.com/immobilien-rechner/) |
@@ -27,6 +28,21 @@
 
 **Primary Sources:**
 - **Bundesministerium der Justiz, gesetze-im-internet.de** — [Kündigungsschutzgesetz (§ 1a, § 10) und Einkommensteuergesetz (§ 32a, § 34)](https://www.gesetze-im-internet.de/estg/__34.html)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
+
+### <a id="abo-finder"></a>Abo-Finder: Abos und Preiserhöhungen im Kontoauszug finden
+
+[![Abo-Finder: Abos und Preiserhöhungen im Kontoauszug finden](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/abo-finder.json)](https://millhousedata.com/abo-finder/)
+
+- **Live Tracker:** https://millhousedata.com/abo-finder/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `de` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **gesetze-im-internet.de** — [Bürgerliches Gesetzbuch (§ 309 Nr. 9, § 312k) und TKG § 56](https://www.gesetze-im-internet.de/bgb/__312k.html)
 
 **Keyless Endpoints / Feeds:**
 - Derived from primary source catalog above

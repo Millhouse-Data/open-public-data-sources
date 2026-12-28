@@ -15,6 +15,7 @@
 | [Local Browser File Tools: GPX/FIT Inspector & EXIF Metadata Cleaner](#file-tools) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/file-tools.json)](https://millhousedata.com/file-tools/) | [Live](https://millhousedata.com/file-tools/) |
 | [Rocket Launches Today & Schedule](#rocket-launches) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/rocket-launches.json)](https://millhousedata.com/rocket-launches/) | [Live](https://millhousedata.com/rocket-launches/) |
 | [Sky Calendar](#sky-calendar) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/sky-calendar.json)](https://millhousedata.com/sky-calendar/) | [Live](https://millhousedata.com/sky-calendar/) |
+| [Subscription Finder: Recurring Charges and Price Rises](#subscription-finder) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/subscription-finder.json)](https://millhousedata.com/subscription-finder/) | [Live](https://millhousedata.com/subscription-finder/) |
 
 ---
 
@@ -225,3 +226,18 @@
 - `https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata{anno}.txt`
 
 **Field Gotcha:** USNO API v4.0.1 (`aa.usno.navy.mil/api/`) may return `5xx` on some future 2027 queries — use a circuit breaker.
+
+### <a id="subscription-finder"></a>Subscription Finder: Recurring Charges and Price Rises
+
+[![Subscription Finder: Recurring Charges and Price Rises](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/subscription-finder.json)](https://millhousedata.com/subscription-finder/)
+
+- **Live Tracker:** https://millhousedata.com/subscription-finder/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Citizens Advice** — [Cancelling a phone, TV, internet or mobile contract](https://www.citizensadvice.org.uk/consumer/phone-internet-downloads-or-tv/cancelling-a-phone-tv-internet-or-mobile-contract/)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above

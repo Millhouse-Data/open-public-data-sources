@@ -7,6 +7,7 @@
 | [Alertes et avis de cybersécurité (CERT-FR)](#alertes-cyber) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/alertes-cyber.json)](https://millhousedata.com/alertes-cyber/) | [Live](https://millhousedata.com/alertes-cyber/) |
 | [Bornes de recharge en France](#bornes) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/bornes.json)](https://millhousedata.com/bornes/) | [Live](https://millhousedata.com/bornes/) |
 | [Calculateurs travail France : rupture, préavis et grille indiciaire](#calculateurs-travail) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/calculateurs-travail.json)](https://millhousedata.com/calculateurs-travail/) | [Live](https://millhousedata.com/calculateurs-travail/) |
+| [Chasse aux abonnements : prélèvements et hausses de prix](#chasse-abonnements) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/chasse-abonnements.json)](https://millhousedata.com/chasse-abonnements/) | [Live](https://millhousedata.com/chasse-abonnements/) |
 | [Comparateur villes France : loyers, fibre, eau, risques et coût de la vie](#villes-france) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/villes-france.json)](https://millhousedata.com/villes-france/) | [Live](https://millhousedata.com/villes-france/) |
 | [Décodeur étiquettes UE : additifs E, INCI et estampille CE](#decodeur-etiquettes) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/decodeur-etiquettes.json)](https://millhousedata.com/decodeur-etiquettes/) | [Live](https://millhousedata.com/decodeur-etiquettes/) |
 | [Fibre, 4G/5G et pannes réseau mobile en France](#fibre-mobile) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/fibre-mobile.json)](https://millhousedata.com/fibre-mobile/) | [Live](https://millhousedata.com/fibre-mobile/) |
@@ -73,6 +74,21 @@
 
 **Primary Sources:**
 - **République française** — [Code du travail — Légifrance](https://www.legifrance.gouv.fr/) (`https://www.etalab.gouv.fr/licence-ouverte-open-licence/`)
+
+**Keyless Endpoints / Feeds:**
+- Derived from primary source catalog above
+
+### <a id="chasse-abonnements"></a>Chasse aux abonnements : prélèvements et hausses de prix
+
+[![Chasse aux abonnements : prélèvements et hausses de prix](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/chasse-abonnements.json)](https://millhousedata.com/chasse-abonnements/)
+
+- **Live Tracker:** https://millhousedata.com/chasse-abonnements/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `fr` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Service Public** — [Résilier un contrat de prestation de services à tacite reconduction](https://www.service-public.gouv.fr/particuliers/vosdroits/F33991)
 
 **Keyless Endpoints / Feeds:**
 - Derived from primary source catalog above
