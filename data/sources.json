@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 158,
+    "trackers": 162,
     "countries": 26,
-    "primary_sources": 227
+    "primary_sources": 229
   },
   "trackers": [
     {
@@ -318,6 +318,55 @@
         "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/menu.aspx?lang=eng"
       ],
       "field_gotcha": "Legacy `data.tc.gc.ca` API returns HTTP `500`; use `opendatatc.tc.canada.ca/vrdb_full_monthly.csv` + `vrdb_60days_daily.csv`."
+    },
+    {
+      "slug": "canada-energy-bills",
+      "name": "Canada Energy Bills by Province",
+      "country": "CA",
+      "language": "en",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/canada-energy-bills/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-energy-bills.json",
+      "badge_endpoint": "https://millhousedata.com/badges/canada-energy-bills.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Table 25-10-0021-01: Electric power, electric utilities and industry, annual supply and disposition",
+          "editore": "Statistics Canada",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002101",
+          "licenza": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+        },
+        {
+          "nome": "Table 25-10-0086-01: Natural gas supply and disposition, monthly",
+          "editore": "Statistics Canada",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008601",
+          "licenza": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+        },
+        {
+          "nome": "Table 18-10-0001-01: Monthly average retail prices for gasoline and fuel oil, by geography",
+          "editore": "Statistics Canada",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101",
+          "licenza": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+        },
+        {
+          "nome": "Table 18-10-0004-01: Consumer Price Index, monthly, not seasonally adjusted",
+          "editore": "Statistics Canada",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+          "licenza": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+        },
+        {
+          "nome": "Table 18-10-0204-01: Electric power selling price index, monthly",
+          "editore": "Statistics Canada",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810020401",
+          "licenza": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://www150.statcan.gc.ca/n1/tbl/csv/{tabella}-eng.zip"
+      ],
+      "field_gotcha": "Use the static ZIPs on `www150.statcan.gc.ca/n1/tbl/csv/` with `If-Modified-Since` and a 2 s `Crawl-delay` (loose `.csv` files are disallowed); `18-10-0204` covers business customers, not households."
     },
     {
       "slug": "canada-recalls",
@@ -2639,6 +2688,31 @@
       "field_gotcha": ""
     },
     {
+      "slug": "energiekosten-nederland",
+      "name": "Energiekosten Nederland",
+      "country": "NL",
+      "language": "nl",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/energiekosten-nederland/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/energiekosten-nederland.json",
+      "badge_endpoint": "https://millhousedata.com/badges/energiekosten-nederland.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Gemiddelde energietarieven voor consumenten (85592NED)",
+          "editore": "Centraal Bureau voor de Statistiek (CBS)",
+          "url": "https://dataportal.cbs.nl/detail/CBS/85592NED",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://datasets.cbs.nl/odata/v1/CBS/85592NED"
+      ],
+      "field_gotcha": "Use `datasets.cbs.nl/odata/v1/CBS/85592NED`, never `opendata.cbs.nl` (`robots.txt` Disallow); CBS publishes one average for fixed and variable contracts together."
+    },
+    {
       "slug": "ov-storingen",
       "name": "OV-storingen & treinen in Nederland",
       "country": "NL",
@@ -2745,6 +2819,37 @@
         "https://api.met.no/weatherapi/metalerts/2.0/current.json?lang=en"
       ],
       "field_gotcha": "MET Norway requires an identifying `User-Agent` and off-the-hour cron scheduling (never `:00`)."
+    },
+    {
+      "slug": "strompris-norge",
+      "name": "Strømpris Norge",
+      "country": "NO",
+      "language": "no",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/strompris-norge/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/strompris-norge.json",
+      "badge_endpoint": "https://millhousedata.com/badges/strompris-norge.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Tabell 14491: Kraftpriser i sluttbrukermarkedet, etter kontraktstype",
+          "editore": "Statistisk sentralbyrå (SSB)",
+          "url": "https://www.ssb.no/statbank/table/14491",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "nome": "Tabell 09387: Kraftpris, nettleie og avgifter for husholdninger",
+          "editore": "Statistisk sentralbyrå (SSB)",
+          "url": "https://www.ssb.no/statbank/table/09387",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.ssb.no/api/v0/no/table"
+      ],
+      "field_gotcha": "SSB PxWeb allows 30 requests per minute; in table `09387` the `NorgesPris` series is the average support, not the price."
     },
     {
       "slug": "trafikk",
@@ -3147,6 +3252,31 @@
         "https://datos.gob.es/es/catalogo/e00130502-incidencias-de-trafico-srti-en-formato-lod-datex-ii1"
       ],
       "field_gotcha": ""
+    },
+    {
+      "slug": "elpris-sverige",
+      "name": "Elpris Sverige",
+      "country": "SE",
+      "language": "sv",
+      "hub": "energy-fuel",
+      "tracker_url": "https://millhousedata.com/elpris-sverige/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elpris-sverige.json",
+      "badge_endpoint": "https://millhousedata.com/badges/elpris-sverige.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "Energipriser på naturgas och el (EN0301A)",
+          "editore": "Statistiska centralbyrån (SCB)",
+          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__EN__EN0301__EN0301A/",
+          "licenza": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://api.scb.se/OV0104/v1/doris/sv/ssd/EN/EN0301/EN0301A"
+      ],
+      "field_gotcha": "SCB PxWeb often times out on the first request: retry, and stay under 10 requests per 10 s; `EN0301A` has contract shares for 7 types but prices for 5."
     },
     {
       "slug": "namn-sverige",

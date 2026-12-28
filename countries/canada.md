@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Canada Baby Names: Official Rankings & History (StatCan)](#canada-baby-names) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-baby-names.json)](https://millhousedata.com/canada-baby-names/) | [Live](https://millhousedata.com/canada-baby-names/) |
 | [Canada Car & Vehicle Recalls](#canada-car-recalls) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-car-recalls.json)](https://millhousedata.com/canada-car-recalls/) | [Live](https://millhousedata.com/canada-car-recalls/) |
+| [Canada Energy Bills by Province](#canada-energy-bills) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-energy-bills.json)](https://millhousedata.com/canada-energy-bills/) | [Live](https://millhousedata.com/canada-energy-bills/) |
 | [Canada Food & Product Recalls](#canada-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-recalls.json)](https://millhousedata.com/canada-recalls/) | [Live](https://millhousedata.com/canada-recalls/) |
 | [Canada Transit & Subway Alerts](#canada-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-transit-alerts.json)](https://millhousedata.com/canada-transit-alerts/) | [Live](https://millhousedata.com/canada-transit-alerts/) |
 | [Canada Weather Alerts & Air Quality](#canada-weather-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-weather-alerts.json)](https://millhousedata.com/canada-weather-alerts/) | [Live](https://millhousedata.com/canada-weather-alerts/) |
@@ -47,6 +48,27 @@
 - `https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/menu.aspx?lang=eng`
 
 **Field Gotcha:** Legacy `data.tc.gc.ca` API returns HTTP `500`; use `opendatatc.tc.canada.ca/vrdb_full_monthly.csv` + `vrdb_60days_daily.csv`.
+
+### <a id="canada-energy-bills"></a>Canada Energy Bills by Province
+
+[![Canada Energy Bills by Province](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/canada-energy-bills.json)](https://millhousedata.com/canada-energy-bills/)
+
+- **Live Tracker:** https://millhousedata.com/canada-energy-bills/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Statistics Canada** — [Table 25-10-0021-01: Electric power, electric utilities and industry, annual supply and disposition](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002101) (`https://www.statcan.gc.ca/en/terms-conditions/open-licence`)
+- **Statistics Canada** — [Table 25-10-0086-01: Natural gas supply and disposition, monthly](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008601) (`https://www.statcan.gc.ca/en/terms-conditions/open-licence`)
+- **Statistics Canada** — [Table 18-10-0001-01: Monthly average retail prices for gasoline and fuel oil, by geography](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101) (`https://www.statcan.gc.ca/en/terms-conditions/open-licence`)
+- **Statistics Canada** — [Table 18-10-0004-01: Consumer Price Index, monthly, not seasonally adjusted](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401) (`https://www.statcan.gc.ca/en/terms-conditions/open-licence`)
+- **Statistics Canada** — [Table 18-10-0204-01: Electric power selling price index, monthly](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810020401) (`https://www.statcan.gc.ca/en/terms-conditions/open-licence`)
+
+**Keyless Endpoints / Feeds:**
+- `https://www150.statcan.gc.ca/n1/tbl/csv/{tabella}-eng.zip`
+
+**Field Gotcha:** Use the static ZIPs on `www150.statcan.gc.ca/n1/tbl/csv/` with `If-Modified-Since` and a 2 s `Crawl-delay` (loose `.csv` files are disallowed); `18-10-0204` covers business customers, not households.
 
 ### <a id="canada-recalls"></a>Canada Food & Product Recalls
 

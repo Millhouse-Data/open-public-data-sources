@@ -3,14 +3,14 @@
 [![Millhouse Data Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/network.json)](https://millhousedata.com/api-status/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-A verified, field-tested directory of **158 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (227 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
+A verified, field-tested directory of **162 official government, transit, weather, safety, education, and scientific open-data feeds** across **26 countries & global scopes** (229 primary agencies) that work **without API keys** and are verified for **commercial reuse**.
 
 - **Live Feed Health & Freshness Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
 - **Live Network Catalog JSON:** [millhousedata.com/network-data.json](https://millhousedata.com/network-data.json)
 - **Remote MCP Server (Claude & ChatGPT Connectors):** [`https://millhousedata.com/mcp`](https://millhousedata.com/mcp) · **Agent Skill:** [`skills/millhouse-calculators/SKILL.md`](skills/millhouse-calculators/SKILL.md)
 - **Machine-Readable Sources Metadata:** [`data/sources.json`](data/sources.json)
 - **Field Gotchas (`robots.txt`, WAF `403`, rate limits, GDPR):** [`GOTCHAS.md`](GOTCHAS.md)
-- **Live Shields.io Status Badges for all 158 trackers:** [`BADGES.md`](BADGES.md)
+- **Live Shields.io Status Badges for all 162 trackers:** [`BADGES.md`](BADGES.md)
 
 ---
 
@@ -33,22 +33,22 @@ Millhouse Data exposes a keyless, read-only Streamable HTTP MCP server at **`htt
 | [United Kingdom](countries/united-kingdom.md) | `GB` | 16 |
 | [World & Global](countries/world.md) | `XX` | 12 |
 | [Germany](countries/germany.md) | `DE` | 10 |
-| [Canada](countries/canada.md) | `CA` | 7 |
+| [Canada](countries/canada.md) | `CA` | 8 |
 | [Spain](countries/spain.md) | `ES` | 6 |
 | [Australia](countries/australia.md) | `AU` | 5 |
+| [Norway](countries/norway.md) | `NO` | 4 |
 | [Finland](countries/finland.md) | `FI` | 3 |
-| [Norway](countries/norway.md) | `NO` | 3 |
 | [Poland](countries/poland.md) | `PL` | 3 |
+| [Sweden](countries/sweden.md) | `SE` | 3 |
 | [Austria](countries/austria.md) | `AT` | 2 |
 | [Hong Kong](countries/hong-kong.md) | `HK` | 2 |
 | [Ireland](countries/ireland.md) | `IE` | 2 |
-| [Sweden](countries/sweden.md) | `SE` | 2 |
+| [Netherlands](countries/netherlands.md) | `NL` | 2 |
 | [Switzerland](countries/switzerland.md) | `CH` | 2 |
 | [Belgium](countries/belgium.md) | `BE` | 1 |
 | [Czechia](countries/czechia.md) | `CZ` | 1 |
 | [Japan](countries/japan.md) | `JP` | 1 |
 | [Mexico](countries/mexico.md) | `MX` | 1 |
-| [Netherlands](countries/netherlands.md) | `NL` | 1 |
 | [New Zealand](countries/new-zealand.md) | `NZ` | 1 |
 | [Portugal](countries/portugal.md) | `PT` | 1 |
 | [Singapore](countries/singapore.md) | `SG` | 1 |
@@ -58,7 +58,7 @@ Millhouse Data exposes a keyless, read-only Streamable HTTP MCP server at **`htt
 
 | Topic | Trackers | Live Hub |
 |---|---:|---|
-| [Energy & Fuel](topics/energy-fuel.md) | 14 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
+| [Energy & Fuel](topics/energy-fuel.md) | 18 | [Live Fuel Prices, Energy Tariffs & EV Charging Trackers](https://millhousedata.com/energy-fuel/) |
 | [Schools & Colleges](topics/schools-colleges.md) | 6 | [Official School Rankings, Exam Scores, Colleges & Salaries](https://millhousedata.com/schools-colleges/) |
 | [Flights, Rail & Strikes](topics/flights-trains-strikes.md) | 36 | [Live Flight Delays, Train Status & Strike Trackers](https://millhousedata.com/flights-trains-strikes/) |
 | [Weather & Earthquakes](topics/weather-earthquakes.md) | 34 | [Live Earthquakes, Weather Warnings, Floods & Snow Trackers](https://millhousedata.com/weather-earthquakes/) |

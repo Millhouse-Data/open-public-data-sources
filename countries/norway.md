@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [Navn i Norge: Offisiell navnestatistikk (SSB 1880–2025)](#navn-norge) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/navn-norge.json)](https://millhousedata.com/navn-norge/) | [Live](https://millhousedata.com/navn-norge/) |
 | [Norway Weather & Marine Alerts](#norway-weather-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/norway-weather-alerts.json)](https://millhousedata.com/norway-weather-alerts/) | [Live](https://millhousedata.com/norway-weather-alerts/) |
+| [Strømpris Norge](#strompris-norge) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/strompris-norge.json)](https://millhousedata.com/strompris-norge/) | [Live](https://millhousedata.com/strompris-norge/) |
 | [Trafikkmeldinger og avvik i Norge](#trafikk) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/trafikk.json)](https://millhousedata.com/trafikk/) | [Live](https://millhousedata.com/trafikk/) |
 
 ---
@@ -41,6 +42,24 @@
 - `https://api.met.no/weatherapi/metalerts/2.0/current.json?lang=en`
 
 **Field Gotcha:** MET Norway requires an identifying `User-Agent` and off-the-hour cron scheduling (never `:00`).
+
+### <a id="strompris-norge"></a>Strømpris Norge
+
+[![Strømpris Norge](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/strompris-norge.json)](https://millhousedata.com/strompris-norge/)
+
+- **Live Tracker:** https://millhousedata.com/strompris-norge/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `no` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Statistisk sentralbyrå (SSB)** — [Tabell 14491: Kraftpriser i sluttbrukermarkedet, etter kontraktstype](https://www.ssb.no/statbank/table/14491) (`https://creativecommons.org/licenses/by/4.0/`)
+- **Statistisk sentralbyrå (SSB)** — [Tabell 09387: Kraftpris, nettleie og avgifter for husholdninger](https://www.ssb.no/statbank/table/09387) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.ssb.no/api/v0/no/table`
+
+**Field Gotcha:** SSB PxWeb allows 30 requests per minute; in table `09387` the `NorgesPris` series is the average support, not the price.
 
 ### <a id="trafikk"></a>Trafikkmeldinger og avvik i Norge
 

@@ -4,10 +4,28 @@
 
 | Observatory | Schedule | Live Badge | Tracker |
 |---|---|---|---|
+| [Elpris Sverige](#elpris-sverige) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elpris-sverige.json)](https://millhousedata.com/elpris-sverige/) | [Live](https://millhousedata.com/elpris-sverige/) |
 | [Namn på nyfödda i Sverige: Skatteverkets statistik](#namn-sverige) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/namn-sverige.json)](https://millhousedata.com/namn-sverige/) | [Live](https://millhousedata.com/namn-sverige/) |
 | [Trafikstörningar Stockholm (SL)](#stockholm-trafik) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/stockholm-trafik.json)](https://millhousedata.com/stockholm-trafik/) | [Live](https://millhousedata.com/stockholm-trafik/) |
 
 ---
+
+### <a id="elpris-sverige"></a>Elpris Sverige
+
+[![Elpris Sverige](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/elpris-sverige.json)](https://millhousedata.com/elpris-sverige/)
+
+- **Live Tracker:** https://millhousedata.com/elpris-sverige/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `sv` · **Topic Hub:** [energy-fuel](../topics/energy-fuel.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **Statistiska centralbyrån (SCB)** — [Energipriser på naturgas och el (EN0301A)](https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__EN__EN0301__EN0301A/) (`https://creativecommons.org/licenses/by/4.0/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://api.scb.se/OV0104/v1/doris/sv/ssd/EN/EN0301/EN0301A`
+
+**Field Gotcha:** SCB PxWeb often times out on the first request: retry, and stay under 10 requests per 10 s; `EN0301A` has contract shares for 7 types but prices for 5.
 
 ### <a id="namn-sverige"></a>Namn på nyfödda i Sverige: Skatteverkets statistik
 
