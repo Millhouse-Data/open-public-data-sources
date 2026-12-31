@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [California Roads & Passes](#california-roads) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/california-roads.json)](https://millhousedata.com/california-roads/) | [Live](https://millhousedata.com/california-roads/) |
 | [NYC Subway & Transit Service Alerts](#nyc-subway-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-subway-alerts.json)](https://millhousedata.com/nyc-subway-alerts/) | [Live](https://millhousedata.com/nyc-subway-alerts/) |
+| [NYC Work Without a Permit Violations](#nyc-building-violations) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-building-violations.json)](https://millhousedata.com/nyc-building-violations/) | [Live](https://millhousedata.com/nyc-building-violations/) |
 | [Restaurant Health Inspections: NYC, Chicago & Seattle](#us-restaurant-inspections) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-restaurant-inspections.json)](https://millhousedata.com/us-restaurant-inspections/) | [Live](https://millhousedata.com/us-restaurant-inspections/) |
 | [Seattle & King County Transit Alerts](#seattle-transit-alerts) | `hourly` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/seattle-transit-alerts.json)](https://millhousedata.com/seattle-transit-alerts/) | [Live](https://millhousedata.com/seattle-transit-alerts/) |
 | [U.S. Food Recalls Today](#us-food-recalls) | `daily` | [![Status](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/us-food-recalls.json)](https://millhousedata.com/us-food-recalls/) | [Live](https://millhousedata.com/us-food-recalls/) |
@@ -77,6 +78,25 @@
 - `https://www.mta.info/developers`
 
 **Field Gotcha:** MTA GTFS-RT requires zero MTA graphic IP (never use registered circular/diamond line bullets).
+
+### <a id="nyc-building-violations"></a>NYC Work Without a Permit Violations
+
+[![NYC Work Without a Permit Violations](https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-building-violations.json)](https://millhousedata.com/nyc-building-violations/)
+
+- **Live Tracker:** https://millhousedata.com/nyc-building-violations/
+- **Status Monitor:** [millhousedata.com/api-status/](https://millhousedata.com/api-status/)
+- **Schedule:** `daily` · **Language:** `en` · **Topic Hub:** [housing-money](../topics/housing-money.md)
+- **Output License:** `https://creativecommons.org/licenses/by/4.0/`
+
+**Primary Sources:**
+- **NYC Department of Buildings (DOB) — NYC Open Data** — [DOB ECB Violations](https://data.cityofnewyork.us/Housing-Development/DOB-ECB-Violations/6bgk-3dad) (`https://opendata.cityofnewyork.us/overview/`)
+- **NYC Department of Buildings (DOB) — NYC Open Data** — [DOB NOW: Build – Job Application Filings](https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Job-Application-Filings/w9ak-ipjd) (`https://opendata.cityofnewyork.us/overview/`)
+- **NYC Department of City Planning (DCP) — NYC Open Data** — [Primary Land Use Tax Lot Output (PLUTO)](https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks) (`https://opendata.cityofnewyork.us/overview/`)
+
+**Keyless Endpoints / Feeds:**
+- `https://data.cityofnewyork.us/resource/6bgk-3dad.json`
+- `https://data.cityofnewyork.us/resource/w9ak-ipjd.json`
+- `https://data.cityofnewyork.us/resource/64uk-42ks.json`
 
 ### <a id="us-restaurant-inspections"></a>Restaurant Health Inspections: NYC, Chicago & Seattle
 

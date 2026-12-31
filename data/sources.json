@@ -5,9 +5,9 @@
   "network_data_url": "https://millhousedata.com/network-data.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "counts": {
-    "trackers": 162,
+    "trackers": 163,
     "countries": 26,
-    "primary_sources": 229
+    "primary_sources": 231
   },
   "trackers": [
     {
@@ -3941,6 +3941,45 @@
         "https://www.mta.info/developers"
       ],
       "field_gotcha": "MTA GTFS-RT requires zero MTA graphic IP (never use registered circular/diamond line bullets)."
+    },
+    {
+      "slug": "nyc-building-violations",
+      "name": "NYC Work Without a Permit Violations",
+      "country": "US",
+      "language": "en",
+      "hub": "housing-money",
+      "tracker_url": "https://millhousedata.com/nyc-building-violations/",
+      "status_url": "https://millhousedata.com/api-status/",
+      "badge_url": "https://img.shields.io/endpoint?url=https://millhousedata.com/badges/nyc-building-violations.json",
+      "badge_endpoint": "https://millhousedata.com/badges/nyc-building-violations.json",
+      "schedule": "daily",
+      "output_license": "https://creativecommons.org/licenses/by/4.0/",
+      "sources": [
+        {
+          "nome": "DOB ECB Violations",
+          "editore": "NYC Department of Buildings (DOB) — NYC Open Data",
+          "url": "https://data.cityofnewyork.us/Housing-Development/DOB-ECB-Violations/6bgk-3dad",
+          "licenza": "https://opendata.cityofnewyork.us/overview/"
+        },
+        {
+          "nome": "DOB NOW: Build – Job Application Filings",
+          "editore": "NYC Department of Buildings (DOB) — NYC Open Data",
+          "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Job-Application-Filings/w9ak-ipjd",
+          "licenza": "https://opendata.cityofnewyork.us/overview/"
+        },
+        {
+          "nome": "Primary Land Use Tax Lot Output (PLUTO)",
+          "editore": "NYC Department of City Planning (DCP) — NYC Open Data",
+          "url": "https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks",
+          "licenza": "https://opendata.cityofnewyork.us/overview/"
+        }
+      ],
+      "keyless_endpoints": [
+        "https://data.cityofnewyork.us/resource/6bgk-3dad.json",
+        "https://data.cityofnewyork.us/resource/w9ak-ipjd.json",
+        "https://data.cityofnewyork.us/resource/64uk-42ks.json"
+      ],
+      "field_gotcha": ""
     },
     {
       "slug": "us-restaurant-inspections",
