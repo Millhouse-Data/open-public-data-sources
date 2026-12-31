@@ -7,7 +7,7 @@
   "counts": {
     "trackers": 163,
     "countries": 26,
-    "primary_sources": 231
+    "primary_sources": 232
   },
   "trackers": [
     {
@@ -4690,10 +4690,17 @@
           "editore": "USDA Natural Resources Conservation Service (NRCS), National Water and Climate Center",
           "url": "https://wcc.sc.egov.usda.gov/awdbRestApi/swagger-ui/index.html",
           "licenza": "https://www.usda.gov/policies-and-links"
+        },
+        {
+          "nome": "Global Historical Climatology Network - Daily (GHCN-Daily), Version 3 — fallback for SNOTEL stations",
+          "editore": "NOAA National Centers for Environmental Information (NCEI)",
+          "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+          "licenza": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
       "keyless_endpoints": [
-        "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1"
+        "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1",
+        "https://www.ncei.noaa.gov/access/services/data/v1"
       ],
       "field_gotcha": ""
     },

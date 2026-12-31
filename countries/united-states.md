@@ -477,9 +477,11 @@
 
 **Primary Sources:**
 - **USDA Natural Resources Conservation Service (NRCS), National Water and Climate Center** — [Air and Water Database (AWDB) REST API — SNOTEL network](https://wcc.sc.egov.usda.gov/awdbRestApi/swagger-ui/index.html) (`https://www.usda.gov/policies-and-links`)
+- **NOAA National Centers for Environmental Information (NCEI)** — [Global Historical Climatology Network - Daily (GHCN-Daily), Version 3 — fallback for SNOTEL stations](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) (`https://creativecommons.org/publicdomain/zero/1.0/`)
 
 **Keyless Endpoints / Feeds:**
 - `https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1`
+- `https://www.ncei.noaa.gov/access/services/data/v1`
 
 ### <a id="us-strikes"></a>US Strikes & Union Contract Expirations
 
