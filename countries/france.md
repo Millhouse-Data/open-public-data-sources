@@ -356,6 +356,7 @@
 - `https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json`
 - `https://rappel.conso.gouv.fr/`
 - `https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits`
+- `https://millhousedata.com/rappels/rappels-2026-en-chiffres/`
 
 ### <a id="risques-naturels"></a>Risques naturels par commune en France
 

@@ -1210,7 +1210,8 @@
         "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces",
         "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json",
         "https://rappel.conso.gouv.fr/",
-        "https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits"
+        "https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits",
+        "https://millhousedata.com/rappels/rappels-2026-en-chiffres/"
       ],
       "field_gotcha": ""
     },
@@ -4263,7 +4264,8 @@
         "https://www.nhtsa.gov/recalls",
         "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
         "https://static.nhtsa.gov/nhtsa/downloads/Safercar/Safercar_data.csv",
-        "https://api.nhtsa.gov/SafetyRatings"
+        "https://api.nhtsa.gov/SafetyRatings",
+        "https://millhousedata.com/recalls/2026-recalls-in-numbers/"
       ],
       "field_gotcha": ""
     },
